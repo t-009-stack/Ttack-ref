@@ -1,0 +1,1135 @@
+{
+  "category": {
+    "id": "food",
+    "title": "Food",
+    "symbol": "fork.knife"
+  },
+  "guides": [
+    {
+      "id": "fridge-power-cut",
+      "title": "Food in a power cut",
+      "summary": "Keep the doors shut. Fridge food lasts 4 hours, a full freezer 48 hours.",
+      "symbol": "refrigerator.fill",
+      "urgent": false,
+      "keywords": [
+        "fridge",
+        "freezer",
+        "power cut",
+        "power outage",
+        "blackout",
+        "spoiled food",
+        "food safe",
+        "how long does food last",
+        "thawed",
+        "meat off",
+        "milk",
+        "refrigerator",
+        "eggs"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How long closed doors help",
+          "columns": [
+            "Where",
+            "Time"
+          ],
+          "rows": [
+            [
+              "Fridge",
+              "4 hours"
+            ],
+            [
+              "Freezer, full",
+              "48 hours"
+            ],
+            [
+              "Freezer, half full",
+              "24 hours"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "As soon as the power goes",
+          "items": [
+            {
+              "text": "Write down the time."
+            },
+            {
+              "text": "Keep the doors closed. Tape a note on them."
+            },
+            {
+              "text": "Push frozen food together so it stays cold longer."
+            },
+            {
+              "text": "After 4 hours, move meat, milk, leftovers and medicine to a cool box with ice."
+            },
+            {
+              "text": "Eat in this order: fridge first, then freezer, then dry and canned food."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Food above 4 °C (40 °F) for 2 hours or more",
+          "columns": [
+            "Throw away",
+            "Usually fine"
+          ],
+          "rows": [
+            [
+              "Meat, poultry, fish, eggs, tofu",
+              "Butter, hard cheese in one piece"
+            ],
+            [
+              "Milk, yogurt, soft cheese",
+              "Whole fresh fruit and vegetables"
+            ],
+            [
+              "Cooked rice, pasta, beans, soup, leftovers",
+              "Bread, jam, peanut butter"
+            ],
+            [
+              "Cut fruit and salad",
+              "Ketchup, mustard, soy sauce, pickles"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When the power is back",
+          "items": [
+            {
+              "text": "Check a thermometer in the fridge. At 4 °C (40 °F) or below, the food is safe."
+            },
+            {
+              "text": "Frozen food with ice crystals inside, or still fridge cold: cook it or freeze it again."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never taste food to test it. Bad food can look, smell and taste normal. Boiling it doesn't remove every poison. If in doubt, throw it out."
+        },
+        {
+          "type": "tip",
+          "text": "It is freezing outside? Freeze water in containers outdoors and put that ice in the fridge. Don't leave the food itself outside, because sun and animals spoil it."
+        }
+      ],
+      "related": [
+        "food-stock-two-weeks",
+        "cooking-without-power",
+        "power-outage",
+        "preserving-food"
+      ],
+      "sources": [
+        {
+          "name": "CDC: keep food safe after an emergency",
+          "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        },
+        {
+          "name": "Ready.gov: food",
+          "url": "https://www.ready.gov/food"
+        }
+      ]
+    },
+    {
+      "id": "food-stock-two-weeks",
+      "title": "Stock food for 2 weeks",
+      "summary": "Build a 2 week store from food you already eat. No cooking needed first.",
+      "symbol": "list.clipboard.fill",
+      "urgent": false,
+      "tool": "rations",
+      "keywords": [
+        "stockpile",
+        "prepping",
+        "food storage",
+        "two weeks",
+        "pantry",
+        "supplies",
+        "shopping list",
+        "long life",
+        "emergency food",
+        "rations",
+        "bulk",
+        "shelf life"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "One adult, 14 days, about 2,000 to 2,300 kcal a day",
+          "columns": [
+            "Food",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Rice, pasta, oats, crackers",
+              "5 kg (11 lb)"
+            ],
+            [
+              "Canned beans, lentils, chickpeas",
+              "8 cans"
+            ],
+            [
+              "Canned fish or meat",
+              "8 cans"
+            ],
+            [
+              "Canned vegetables and tomatoes",
+              "10 cans"
+            ],
+            [
+              "Canned or dried fruit",
+              "6 cans or 1 kg (2 lb)"
+            ],
+            [
+              "Oil",
+              "0.5 liter (1 pint)"
+            ],
+            [
+              "Nuts or peanut butter",
+              "1 kg (2 lb)"
+            ],
+            [
+              "Milk powder or long life milk",
+              "0.5 kg or 5 liters (1 lb or 5 quarts)"
+            ],
+            [
+              "Sugar, honey, chocolate",
+              "1 kg (2 lb)"
+            ],
+            [
+              "Salt, tea, coffee, spices, stock cubes",
+              "what you like"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "How to change the amounts",
+          "text": "An average man needs about 2,500 kcal a day and an average woman 2,000. Children need less, hard work and cold need more. The list is our own estimate from typical pack labels. Put your numbers in the Supplies tool."
+        },
+        {
+          "type": "steps",
+          "title": "Build it step by step",
+          "items": [
+            {
+              "text": "Start with 3 days of food you can eat cold, straight from the can."
+            },
+            {
+              "text": "Every time you shop, buy 2 or 3 extra items you already use."
+            },
+            {
+              "text": "Keep a manual can opener with the food."
+            },
+            {
+              "text": "Put new food at the back and eat from the front."
+            },
+            {
+              "text": "Store it dry, cool and dark, in closed boxes that mice can't chew."
+            },
+            {
+              "text": "Check dates twice a year."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Don't forget",
+          "items": [
+            {
+              "text": "Baby food and ready-to-feed formula"
+            },
+            {
+              "text": "Food for allergies, diabetes and other diets"
+            },
+            {
+              "text": "Pet food"
+            },
+            {
+              "text": "Fuel and matches to cook with, and extra water to boil rice and pasta"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't eat from cans that bulge, leak, are deeply dented or rusted through, or spurt when opened. Throw them away closed. They can hold botulism."
+        }
+      ],
+      "related": [
+        "rationing",
+        "how-much-water",
+        "cooking-without-power",
+        "fridge-power-cut",
+        "pets"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: food",
+          "url": "https://www.ready.gov/food"
+        },
+        {
+          "name": "NHS: understanding calories",
+          "url": "https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/"
+        },
+        {
+          "name": "CDC: home-canned foods and botulism",
+          "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        }
+      ]
+    },
+    {
+      "id": "cooking-without-power",
+      "title": "Cook without power",
+      "summary": "Cook outside, never indoors on charcoal, gas camping stoves or generators.",
+      "symbol": "frying.pan.fill",
+      "urgent": false,
+      "keywords": [
+        "cook without electricity",
+        "camping stove",
+        "bbq",
+        "barbecue",
+        "grill",
+        "charcoal",
+        "gas stove",
+        "no power cooking",
+        "boil water",
+        "heat food",
+        "fire cooking",
+        "alcohol stove"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "Charcoal and camping stoves make carbon monoxide. It has no smell and kills in minutes. Use them only outdoors, at least 6 m (20 ft) from doors, windows and vents. Not in a garage, tent or car, not even with the door open."
+        },
+        {
+          "type": "list",
+          "title": "What you can use",
+          "items": [
+            {
+              "text": "Outdoors: camping stove, gas or charcoal barbecue, wood fire"
+            },
+            {
+              "text": "Indoors: a fireplace or wood stove with a working chimney"
+            },
+            {
+              "text": "Indoors: a fixed gas cooker lit with a match, only for cooking, with a window open and a CO alarm. Don't light it if you smell gas or after an earthquake"
+            },
+            {
+              "text": "No flame: food from the can, cold"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Heat food in a can",
+          "items": [
+            {
+              "text": "Open the can and take off the paper label."
+            },
+            {
+              "text": "Stand it in a pan of hot water, or next to the fire. Stir."
+            },
+            {
+              "text": "Never heat a closed can. It can burst."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Save fuel",
+          "items": [
+            {
+              "text": "Soak rice, beans and pasta before you cook. Cut food small."
+            },
+            {
+              "text": "Use a lid and a wind shield."
+            },
+            {
+              "text": "Bring rice or pasta to a full boil for a few minutes, turn off the flame and wrap the closed pot in towels or a sleeping bag for 30 to 60 minutes. Keep cloth away from the flame."
+            },
+            {
+              "text": "Cook one hot meal a day for everyone together."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Dry red kidney beans are poisonous until they are boiled hard. Soak them for at least 5 hours, throw that water away and boil them in fresh water for 30 minutes before you wrap the pot."
+        },
+        {
+          "type": "table",
+          "title": "Cooked enough",
+          "columns": [
+            "Food",
+            "Inside temperature"
+          ],
+          "rows": [
+            [
+              "Poultry, leftovers",
+              "74 °C (165 °F)"
+            ],
+            [
+              "Ground meat, egg dishes",
+              "71 °C (160 °F)"
+            ],
+            [
+              "Fish",
+              "63 °C (145 °F), or it flakes easily"
+            ],
+            [
+              "Whole cuts of beef, pork, lamb",
+              "63 °C (145 °F), then rest 3 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Eat what you cook within 2 hours. In heat over 32 °C (90 °F), within 1 hour."
+        }
+      ],
+      "related": [
+        "carbon-monoxide",
+        "start-fire",
+        "fridge-power-cut",
+        "food-stock-two-weeks"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: food",
+          "url": "https://www.ready.gov/food"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "US EPA: power outages and indoor air",
+          "url": "https://www.epa.gov/emergencies-iaq/power-outages-and-indoor-air-quality-iaq"
+        },
+        {
+          "name": "FDA: safe food handling and cooking temperatures",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        },
+        {
+          "name": "Kansas State University: cooking dry beans safely",
+          "url": "https://www.k-state.edu/news/you-asked-it/articles/2017/10/cooking-dry-beans-safely.html"
+        }
+      ]
+    },
+    {
+      "id": "rationing",
+      "title": "Ration food",
+      "summary": "Count what you have and set a daily amount. Save on food before you save on water.",
+      "symbol": "chart.bar.fill",
+      "urgent": false,
+      "tool": "rations",
+      "keywords": [
+        "ration",
+        "rationing",
+        "food running out",
+        "hungry",
+        "starving",
+        "starvation",
+        "calories",
+        "make food last",
+        "share food",
+        "no food"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Make a plan today",
+          "items": [
+            {
+              "text": "Write down all food and how many calories it has. The label shows kcal per 100 g or per serving."
+            },
+            {
+              "text": "Add up the kcal and divide by people and by days. That is your daily amount."
+            },
+            {
+              "text": "Eat food that spoils first."
+            },
+            {
+              "text": "Plan for longer than you think you need. You can always eat more later."
+            },
+            {
+              "text": "Let one trusted person hand out food at fixed times. Write it down."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Daily energy (the tight levels are our own estimate)",
+          "columns": [
+            "Level",
+            "Per adult"
+          ],
+          "rows": [
+            [
+              "Normal, man",
+              "2,500 kcal"
+            ],
+            [
+              "Normal, woman",
+              "2,000 kcal"
+            ],
+            [
+              "Tight, with rest",
+              "1,500 kcal"
+            ],
+            [
+              "Short emergency only",
+              "1,000 kcal"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Energy in 100 g (3.5 oz), typical labels",
+          "columns": [
+            "Food",
+            "kcal"
+          ],
+          "rows": [
+            [
+              "Oil, fat",
+              "850 to 900"
+            ],
+            [
+              "Nuts, peanut butter",
+              "600"
+            ],
+            [
+              "Chocolate, cookies",
+              "500"
+            ],
+            [
+              "Dry rice, pasta, flour, oats, sugar",
+              "350 to 400"
+            ],
+            [
+              "Canned beans",
+              "80 to 120"
+            ],
+            [
+              "Canned vegetables",
+              "20 to 40"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Give more to",
+          "items": [
+            {
+              "text": "Children, pregnant and breastfeeding people"
+            },
+            {
+              "text": "Sick people who are getting better"
+            },
+            {
+              "text": "People doing heavy work or working in the cold"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "No water, no eating. If you have almost nothing to drink, eat very little. Digesting food uses water."
+        },
+        {
+          "type": "text",
+          "title": "What to expect",
+          "text": "A healthy adult can live for weeks with very little food, but only days without water. In the first days hunger, headache and bad mood are normal. Rest, stay warm and move slowly."
+        },
+        {
+          "type": "warning",
+          "text": "After more than 5 days with almost no food, start again slowly with small meals over several days. A big meal can upset the salts in the blood and stop the heart. Get medical help for this if you can."
+        }
+      ],
+      "related": [
+        "food-stock-two-weeks",
+        "how-much-water",
+        "preserving-food",
+        "foraging-rules"
+      ],
+      "sources": [
+        {
+          "name": "NHS: understanding calories",
+          "url": "https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/"
+        },
+        {
+          "name": "Ready.gov: water",
+          "url": "https://www.ready.gov/water"
+        },
+        {
+          "name": "Ready.gov: food",
+          "url": "https://www.ready.gov/food"
+        },
+        {
+          "name": "BMJ: refeeding syndrome",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440847/"
+        }
+      ]
+    },
+    {
+      "id": "foraging-rules",
+      "title": "Foraging rules",
+      "summary": "Only eat what you know for certain. No app or rule can make a plant safe.",
+      "symbol": "leaf.fill",
+      "urgent": false,
+      "keywords": [
+        "forage",
+        "foraging",
+        "wild plants",
+        "berries",
+        "mushrooms",
+        "edible",
+        "eat plants",
+        "wild food",
+        "nettle",
+        "seaweed",
+        "roots",
+        "acorns",
+        "poisonous"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "This app can't tell you if a plant is safe. A photo match or an AI answer is a guess. Some plants and mushrooms kill in a single meal."
+        },
+        {
+          "type": "list",
+          "title": "Rules",
+          "items": [
+            {
+              "text": "Eat it only if you have known the plant for years or an expert next to you is certain."
+            },
+            {
+              "text": "Check every part: leaf, stem, flower, smell, place and season. One wrong sign means no."
+            },
+            {
+              "text": "Only pick what is fresh and clean. Not next to roads, factories, sprayed fields or where dogs go."
+            },
+            {
+              "text": "Wash it with safe water and cook it."
+            },
+            {
+              "text": "Try a small amount first, one new plant a day. Even safe plants upset some people."
+            },
+            {
+              "text": "Never feed wild plants to small children, pregnant or sick people."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Leave these alone without expert knowledge",
+          "items": [
+            {
+              "text": "All wild mushrooms. Cooking doesn't destroy the deadliest poisons"
+            },
+            {
+              "text": "Plants with white umbrella flowers. Hemlock looks like wild carrot and parsley"
+            },
+            {
+              "text": "Bulbs, white or yellow berries, and bean pods"
+            },
+            {
+              "text": "Anything that smells of bitter almonds, or has milky juice"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Wrong ideas",
+          "items": [
+            {
+              "text": "\"Animals eat it, so it is safe.\" Not true"
+            },
+            {
+              "text": "\"Cooking makes it safe.\" Not true for many poisons"
+            },
+            {
+              "text": "\"It tastes fine.\" Deadly mushrooms can taste good"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Is it worth it?",
+          "text": "Leaves give almost no energy. You can live for weeks with little food, so a risky plant is a bad trade. Fish, eggs, nuts you know and stored food give far more."
+        },
+        {
+          "type": "steps",
+          "title": "Someone ate something unknown",
+          "items": [
+            {
+              "text": "Call your poison center or emergency number, even if they feel fine."
+            },
+            {
+              "text": "Keep a piece of the plant or mushroom and any vomit."
+            },
+            {
+              "text": "Don't make them vomit. Mushroom poisoning can start with stomach pain, seem to get better, and then destroy the liver."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "poisoning",
+        "fishing-trapping",
+        "rationing",
+        "grow-food-fast"
+      ],
+      "sources": [
+        {
+          "name": "Oregon Poison Center: mushroom safety",
+          "url": "https://ohsu.edu/sites/default/files/2024-11/OPCMushroomSafety2024.pdf"
+        },
+        {
+          "name": "UNSW: the dangers of foraging",
+          "url": "https://www.unsw.edu.au/newsroom/news/2026/07/a-food-scientist-explains-the-dangers-of-food-foraging"
+        },
+        {
+          "name": "NHS: poisoning",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        }
+      ]
+    },
+    {
+      "id": "fishing-trapping",
+      "title": "Fishing and small game",
+      "summary": "Let nets, lines and traps work while you rest. Cook everything through.",
+      "symbol": "fish.fill",
+      "urgent": false,
+      "keywords": [
+        "fish",
+        "fishing",
+        "hook",
+        "hunting",
+        "trap",
+        "snare",
+        "rabbit",
+        "game",
+        "catch food",
+        "meat",
+        "shellfish",
+        "mussels",
+        "bait",
+        "net",
+        "gutting"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Know the law",
+          "text": "Fishing, hunting and traps are controlled almost everywhere, and many snares are illegal and cruel. Use this only in a real emergency or with a license."
+        },
+        {
+          "type": "steps",
+          "title": "Fishing",
+          "items": [
+            {
+              "text": "Fish at dawn and dusk, near shade, inflows, rocks and fallen trees."
+            },
+            {
+              "text": "Use what lives there as bait: worms, insects, small fish parts."
+            },
+            {
+              "text": "Set several lines tied to a branch over the water. Check them often."
+            },
+            {
+              "text": "No hook: bend a safety pin or cut a thorn. Tie it on fishing line, or a thread pulled from strong cord."
+            },
+            {
+              "text": "Kill the fish quickly with a hard blow on the head."
+            },
+            {
+              "text": "Gut it at once, rinse it, keep it cool and eat it the same day."
+            },
+            {
+              "text": "Cook it until it is no longer see-through and flakes easily, 63 °C (145 °F)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Throw a fish away if",
+          "items": [
+            {
+              "text": "It smells sour or like ammonia"
+            },
+            {
+              "text": "The eyes are sunken and cloudy, or the flesh stays dented when you press it"
+            },
+            {
+              "text": "It was already dead, or the water is polluted"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't collect mussels, clams or oysters. They can hold a nerve poison that you can't see or taste, and cooking doesn't destroy it. Don't eat puffer fish or strange reef fish."
+        },
+        {
+          "type": "steps",
+          "title": "Small animals",
+          "items": [
+            {
+              "text": "Place traps on fresh tracks, near burrows, and check them at least once a day."
+            },
+            {
+              "text": "Leave alone any animal that acts strange, is slow or was found dead."
+            },
+            {
+              "text": "Wear gloves to skin and gut it. Keep the gut away from the meat."
+            },
+            {
+              "text": "White spots on the liver: don't eat it. Bury it and wash your hands."
+            },
+            {
+              "text": "Cook until no pink is left, 74 °C (165 °F)."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Fish and rabbit are lean. If you eat almost only lean meat for weeks you will get sick. Add fat, plants or any starch you have."
+        }
+      ],
+      "related": [
+        "preserving-food",
+        "foraging-rules",
+        "make-water-safe",
+        "wounds-infection"
+      ],
+      "sources": [
+        {
+          "name": "FDA: serving seafood safely",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+        },
+        {
+          "name": "FDA: safe food handling and cooking temperatures",
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "name": "Missouri Department of Conservation: rabbit safety and health",
+          "url": "https://mdc.mo.gov/hunting-trapping/species/rabbit/rabbit-safety-health"
+        },
+        {
+          "name": "Washington State Department of Health: paralytic shellfish poison",
+          "url": "https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish/illnesses/biotoxins/paralytic-shellfish-poisoning"
+        }
+      ]
+    },
+    {
+      "id": "preserving-food",
+      "title": "Preserve food without a fridge",
+      "summary": "Dry it, or salt and ferment it. Can low-acid food only in a pressure canner.",
+      "symbol": "archivebox.fill",
+      "urgent": false,
+      "keywords": [
+        "preserve",
+        "preserving",
+        "dry food",
+        "dehydrate",
+        "salt",
+        "curing",
+        "canning",
+        "jars",
+        "botulism",
+        "jerky",
+        "smoking meat",
+        "sauerkraut",
+        "ferment",
+        "pickling",
+        "no fridge"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "Botulism can kill. You can't see, smell or taste it. Vegetables, beans, meat and fish in jars are safe only from a pressure canner. A boiling water bath is not enough for them."
+        },
+        {
+          "type": "steps",
+          "title": "Dry fruit, vegetables and herbs",
+          "items": [
+            {
+              "text": "Use only fresh clean food. Slice it thin and even, about 5 mm (¼ in)."
+            },
+            {
+              "text": "Dip vegetables in boiling water for 2 to 3 minutes, then cool them."
+            },
+            {
+              "text": "Lay the slices apart on racks. Dry them at about 60 °C (140 °F) in an oven with the door open a little, or in hot dry sun with a net against insects."
+            },
+            {
+              "text": "Fruit is ready when it bends and has no wet spots. Vegetables are ready when they snap."
+            },
+            {
+              "text": "Put fruit loosely in a jar for 7 to 10 days and shake it daily. Drops inside mean: dry it more."
+            },
+            {
+              "text": "Store it in closed jars, cool and dark. It keeps 4 to 12 months. Throw away anything with mold."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Dry meat (jerky)",
+          "items": [
+            {
+              "text": "Cut lean meat into strips no thicker than 6 mm (¼ in). Remove all fat."
+            },
+            {
+              "text": "Boil the strips in salty marinade for 5 minutes. This kills germs before drying. The inside must reach 71 °C (160 °F)."
+            },
+            {
+              "text": "Dry at 60 °C (140 °F) until a strip cracks but doesn't break when you bend it."
+            },
+            {
+              "text": "Keep it in a closed container. Eat it within 2 weeks."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Ferment cabbage",
+          "items": [
+            {
+              "text": "Shred the cabbage. Mix 2.3 kg (5 lb) with 3 tablespoons of salt without iodine. Don't use less salt."
+            },
+            {
+              "text": "Press it into a clean jar or food-safe tub until juice covers it."
+            },
+            {
+              "text": "Weigh it down so nothing touches the air. Cover it with a cloth."
+            },
+            {
+              "text": "Keep it at 21 to 24 °C (70 to 75 °F) for 3 to 4 weeks. Skim off scum."
+            },
+            {
+              "text": "Then keep it cold. Pink, slimy or moldy cabbage goes in the trash."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Eat home-canned food safely",
+          "items": [
+            {
+              "text": "Don't open jars that bulge, leak or spurt. Never taste to check."
+            },
+            {
+              "text": "Boil home-canned vegetables, beans, meat and fish for 10 minutes before you taste them. Add 1 minute for every 300 m (1,000 ft) above 300 m."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Salting and smoking meat",
+          "text": "Salt slows germs, but home curing of whole meat needs exact recipes and cold storage. Without them, dry thin strips or cook and eat the meat fresh."
+        }
+      ],
+      "related": [
+        "fridge-power-cut",
+        "fishing-trapping",
+        "grow-food-fast",
+        "food-stock-two-weeks"
+      ],
+      "sources": [
+        {
+          "name": "National Center for Home Food Preservation: storing dried food",
+          "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods/"
+        },
+        {
+          "name": "National Center for Home Food Preservation: drying",
+          "url": "https://nchfp.uga.edu/how/dry/"
+        },
+        {
+          "name": "National Center for Home Food Preservation: jerky",
+          "url": "https://nchfp.uga.edu/how/dry/jerky/"
+        },
+        {
+          "name": "National Center for Home Food Preservation: sauerkraut",
+          "url": "https://nchfp.uga.edu/how/ferment/recipes/sauerkraut/"
+        },
+        {
+          "name": "CDC: home-canned foods and botulism",
+          "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
+        },
+        {
+          "name": "National Center for Home Food Preservation: safe canning",
+          "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/"
+        }
+      ]
+    },
+    {
+      "id": "grow-food-fast",
+      "title": "Grow food fast",
+      "summary": "Sprouts in days, radishes in 4 weeks, potatoes in 3 months. Start now.",
+      "symbol": "carrot.fill",
+      "urgent": false,
+      "keywords": [
+        "grow food",
+        "garden",
+        "seeds",
+        "vegetables",
+        "sprouts",
+        "radish",
+        "lettuce",
+        "potatoes",
+        "beans",
+        "planting",
+        "balcony",
+        "container garden",
+        "self sufficient"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How long until you eat",
+          "columns": [
+            "Plant",
+            "Time"
+          ],
+          "rows": [
+            [
+              "Sprouts from mung beans or lentils",
+              "3 to 6 days, any season, indoors"
+            ],
+            [
+              "Radishes",
+              "4 to 6 weeks"
+            ],
+            [
+              "Loose-leaf lettuce",
+              "4 to 6 weeks in warm weather"
+            ],
+            [
+              "Dwarf beans",
+              "8 to 10 weeks"
+            ],
+            [
+              "Early potatoes",
+              "from 12 weeks"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Sprouts in a jar",
+          "items": [
+            {
+              "text": "Use seeds sold for eating or sprouting. Garden seeds can be treated with poison. Never sprout tomato, potato or kidney beans."
+            },
+            {
+              "text": "Soak them in twice as much safe water for 12 to 16 hours."
+            },
+            {
+              "text": "Drain. Cover the jar with cloth and lay it on its side at room temperature."
+            },
+            {
+              "text": "Rinse with safe water and drain 2 to 4 times a day."
+            },
+            {
+              "text": "Cook them through before eating. Warm wet jars also grow germs."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Radishes and lettuce",
+          "items": [
+            {
+              "text": "Use loose damp soil in a sunny spot or a pot at least 15 cm (6 in) deep."
+            },
+            {
+              "text": "Sow about 1 cm (½ in) deep. Cover, water gently and keep it damp."
+            },
+            {
+              "text": "Pull out extra seedlings so radishes stand 2 to 3 cm (1 in) apart."
+            },
+            {
+              "text": "Pick lettuce leaf by leaf from the outside. It grows back."
+            },
+            {
+              "text": "Sow a little more every 2 weeks."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Potatoes",
+          "items": [
+            {
+              "text": "Use healthy potatoes with buds. Let them sprout in light for a few weeks if you have time."
+            },
+            {
+              "text": "After hard frost is over, plant them 15 cm (6 in) deep, 30 cm (1 ft) apart, in rows 60 cm (2 ft) apart. One per 30 cm (12 in) pot."
+            },
+            {
+              "text": "Pile soil around the stems as they grow."
+            },
+            {
+              "text": "Water in dry weather. Dig them up when the plants flower or turn yellow."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't eat green potatoes or their leaves, stems and berries. They are poisonous. Never use fresh human waste as fertilizer."
+        },
+        {
+          "type": "text",
+          "title": "Be realistic",
+          "text": "A small garden gives vitamins and variety, not enough calories. Potatoes and beans give the most energy for the space. Save dry seeds from your best plants for next year."
+        }
+      ],
+      "related": [
+        "preserving-food",
+        "rationing",
+        "foraging-rules",
+        "toilet-without-water"
+      ],
+      "sources": [
+        {
+          "name": "University of Nebraska: growing edible sprouts at home",
+          "url": "https://lancaster.unl.edu/growing-edible-sprouts-home/"
+        },
+        {
+          "name": "Royal Horticultural Society: radishes",
+          "url": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own"
+        },
+        {
+          "name": "Royal Horticultural Society: lettuce",
+          "url": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+        },
+        {
+          "name": "Royal Horticultural Society: French beans",
+          "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own"
+        },
+        {
+          "name": "Royal Horticultural Society: potatoes",
+          "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own"
+        }
+      ]
+    }
+  ]
+}

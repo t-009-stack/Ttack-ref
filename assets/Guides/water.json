@@ -1,0 +1,902 @@
+{
+  "category": {
+    "id": "water",
+    "title": "Water",
+    "symbol": "drop.fill"
+  },
+  "guides": [
+    {
+      "id": "make-water-safe",
+      "title": "Make water safe to drink",
+      "summary": "Boil it 1 minute. No fuel: 2 drops of plain 5 to 6% bleach per liter, wait 30 minutes.",
+      "symbol": "drop.triangle.fill",
+      "urgent": false,
+      "keywords": [
+        "purify water",
+        "dirty water",
+        "boil",
+        "bleach",
+        "chlorine",
+        "tablets",
+        "iodine",
+        "filter",
+        "drink river water",
+        "safe water",
+        "sodis",
+        "disinfect",
+        "clean water",
+        "lifestraw",
+        "parasites",
+        "giardia",
+        "tap water unsafe"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "Nothing here removes fuel, pesticides, salt or poison. If water smells of fuel or chemicals, has a strange color or an oily film, use another source."
+        },
+        {
+          "type": "steps",
+          "title": "Clear it first",
+          "items": [
+            {
+              "text": "Let cloudy water stand until the dirt sinks."
+            },
+            {
+              "text": "Pour the clear part through a clean cloth, paper towel or coffee filter. This makes it clearer, not safe. Now treat it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Best: boil it",
+          "items": [
+            {
+              "text": "Bring it to a rolling boil. That means big bubbles that don't stop when you stir."
+            },
+            {
+              "text": "Keep it boiling for 1 minute. Above 2,000 m (6,500 ft): 3 minutes."
+            },
+            {
+              "text": "Let it cool by itself, covered."
+            },
+            {
+              "text": "Flat taste: pour it back and forth between two clean cups."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Not sure how high you are? Boil for 3 minutes. The US CDC says 3 minutes above 2,000 m. The US EPA already says so from about 1,500 m (5,000 ft)."
+        },
+        {
+          "type": "steps",
+          "title": "No fuel: household bleach",
+          "items": [
+            {
+              "text": "Use plain, unscented bleach. The label should say 5 to 9% sodium hypochlorite (weaker: see below) and it should be less than 1 year old. No scents, no color-safe bleach, no added cleaners."
+            },
+            {
+              "text": "Add the drops in the table. Cloudy, colored or very cold water: use twice as much."
+            },
+            {
+              "text": "Stir and wait at least 30 minutes."
+            },
+            {
+              "text": "Smell it. It should smell faintly of chlorine. If not, add the same dose again and wait 15 more minutes. Still no smell: find other water."
+            },
+            {
+              "text": "Smell too strong: leave it open for a few hours or pour it between clean containers."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bleach dose for clear water",
+          "columns": [
+            "Water",
+            "5 to 6% bleach",
+            "8.25% bleach"
+          ],
+          "rows": [
+            [
+              "1 liter (1 quart)",
+              "2 drops",
+              "2 drops"
+            ],
+            [
+              "4 liters (1 gallon)",
+              "8 drops",
+              "6 drops"
+            ],
+            [
+              "8 liters (2 gallons)",
+              "16 drops",
+              "12 drops"
+            ],
+            [
+              "15 liters (4 gallons)",
+              "1.6 ml (⅓ teaspoon)",
+              "1.2 ml (¼ teaspoon)"
+            ],
+            [
+              "30 liters (8 gallons)",
+              "3.3 ml (⅔ teaspoon)",
+              "2.5 ml (½ teaspoon)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Weak bleach",
+          "text": "In many countries bleach is weaker. For 1 liter of clear water: 10 drops of 1% bleach, 4 drops of 2.5% or 3 drops of 4%. In between, take the dose for the weaker one. If the label gives no strength, boil instead."
+        },
+        {
+          "type": "steps",
+          "title": "Water tablets",
+          "items": [
+            {
+              "text": "Follow the packet exactly. Brands differ in dose and waiting time."
+            },
+            {
+              "text": "Iodine: not for pregnant people, people with thyroid problems, or longer than a few weeks."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Filter",
+          "items": [
+            {
+              "text": "Choose one marked 1 micron absolute or smaller for parasites, and 0.3 micron or smaller for bacteria."
+            },
+            {
+              "text": "Most filters don't stop viruses. Filter first, then add bleach or a tablet, or boil."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Only sunlight: SODIS",
+          "items": [
+            {
+              "text": "Fill clean, clear, colorless PET bottles of 2 liters or less. You should be able to read print through the full bottle."
+            },
+            {
+              "text": "Lay them flat in full sun for 6 hours, best on metal or a dark roof. More than half clouded: 2 days in a row."
+            },
+            {
+              "text": "It doesn't work on days of steady rain. Drink from the same bottle."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Bleach and most tablets are weak against the parasite Cryptosporidium. If you can boil, boil."
+        }
+      ],
+      "related": [
+        "finding-water",
+        "home-water-sources",
+        "storing-water",
+        "diarrhea-dehydration"
+      ],
+      "sources": [
+        {
+          "name": "CDC: make water safe in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/index.html"
+        },
+        {
+          "name": "US EPA: emergency disinfection of drinking water",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+        },
+        {
+          "name": "WHO/WEDC: emergency treatment of drinking water",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf"
+        },
+        {
+          "name": "SODIS: how the method is applied",
+          "url": "https://www.sodis.ch/methode/anwendung/index_EN.html"
+        }
+      ]
+    },
+    {
+      "id": "how-much-water",
+      "title": "How much water you need",
+      "summary": "Plan 4 liters (1 gallon) per person per day. Never skip drinking to save it.",
+      "symbol": "waterbottle.fill",
+      "urgent": false,
+      "tool": "water",
+      "keywords": [
+        "how much water",
+        "ration water",
+        "gallon per day",
+        "liters",
+        "thirsty",
+        "drinking amount",
+        "water needs",
+        "water for two weeks",
+        "children water"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Water per person per day",
+          "columns": [
+            "Use",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Drinking",
+              "2 to 3 liters (2 to 3 quarts)"
+            ],
+            [
+              "Drinking, cooking and basic washing",
+              "4 liters (1 gallon)"
+            ],
+            [
+              "Heat, hard work, fever, breastfeeding",
+              "up to double"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Water to store at 4 liters a day",
+          "columns": [
+            "People",
+            "3 days",
+            "2 weeks"
+          ],
+          "rows": [
+            [
+              "1",
+              "12 liters (3 gal)",
+              "56 liters (14 gal)"
+            ],
+            [
+              "2",
+              "24 liters (6 gal)",
+              "112 liters (28 gal)"
+            ],
+            [
+              "4",
+              "48 liters (12 gal)",
+              "224 liters (56 gal)"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When water is short",
+          "items": [
+            {
+              "text": "Drink what you need today. Look for more tomorrow. Don't ration drinking water unless officials tell you to."
+            },
+            {
+              "text": "Need less instead: stay in the shade, rest in the heat, move in the cool hours."
+            },
+            {
+              "text": "Eat less if there is little to drink, above all salty, dry and high-protein food."
+            },
+            {
+              "text": "Wash with a damp cloth. Reuse wash water to flush the toilet."
+            },
+            {
+              "text": "Give drinks first to babies, pregnant people, old and sick people."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "You drink enough if",
+          "items": [
+            {
+              "text": "Your urine is pale yellow"
+            },
+            {
+              "text": "You go to the toilet several times a day"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never drink sea water, urine, alcohol or car radiator water. They make you dry out faster or poison you."
+        },
+        {
+          "type": "text",
+          "title": "Pets",
+          "text": "Store about 4 liters (1 gallon) a day for a large dog. A cat or small dog needs much less."
+        }
+      ],
+      "related": [
+        "storing-water",
+        "finding-water",
+        "diarrhea-dehydration",
+        "rationing"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: water",
+          "url": "https://www.ready.gov/water"
+        },
+        {
+          "name": "CDC: emergency water supply",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+        },
+        {
+          "name": "WHO/WEDC: how much water is needed in emergencies",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-09-how-much-water-is-needed.pdf"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        },
+        {
+          "name": "NHS: dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration/"
+        }
+      ]
+    },
+    {
+      "id": "storing-water",
+      "title": "Store water at home",
+      "summary": "Fill clean food-grade containers now. Replace the water every 6 months.",
+      "symbol": "cylinder.fill",
+      "urgent": false,
+      "tool": "water",
+      "keywords": [
+        "store water",
+        "water storage",
+        "jerrycan",
+        "barrel",
+        "bottles",
+        "tank",
+        "expiry",
+        "how long does water last",
+        "bathtub",
+        "stockpile water"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Fill your own containers",
+          "items": [
+            {
+              "text": "Use food-grade containers with a tight lid that don't break.",
+              "detail": "Never use one that held chemicals. Milk jugs are hard to clean and leak."
+            },
+            {
+              "text": "Wash with soap and rinse."
+            },
+            {
+              "text": "Mix 5 ml (1 teaspoon) of plain 5 to 9% bleach into 1 liter (1 quart) of water. With 2.5% bleach, use 10 ml. Shake it so it touches every part inside. Wait 30 seconds and pour it out."
+            },
+            {
+              "text": "Let the container air dry, or rinse it with safe water."
+            },
+            {
+              "text": "Fill it with safe tap water and close it. Don't touch the inside of the lid."
+            },
+            {
+              "text": "Write \"drinking water\" and the date on it."
+            },
+            {
+              "text": "Keep it at 10 to 21 °C (50 to 70 °F), out of the sun and away from fuel and pesticides."
+            },
+            {
+              "text": "Replace the water every 6 months."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "A storm or outage is coming",
+          "items": [
+            {
+              "text": "Fill every clean pot, bottle and jug first."
+            },
+            {
+              "text": "Then fill the bathtub and buckets for washing and flushing. Don't drink bathtub water without treating it."
+            },
+            {
+              "text": "Freeze some bottles, three quarters full. They keep the freezer cold and give water later."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "A small child can drown in a bathtub or bucket. Keep the door closed."
+        },
+        {
+          "type": "tip",
+          "text": "Shop-bought bottled water is the easiest supply. Keep it closed and use it by the date on the label."
+        },
+        {
+          "type": "list",
+          "title": "Take water without making it dirty",
+          "items": [
+            {
+              "text": "Pour it, or use a tap or a clean ladle. Don't dip hands or cups in."
+            },
+            {
+              "text": "Use a container with a narrow neck."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "how-much-water",
+        "make-water-safe",
+        "home-water-sources"
+      ],
+      "sources": [
+        {
+          "name": "CDC: emergency water supply",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+        },
+        {
+          "name": "Ready.gov: water",
+          "url": "https://www.ready.gov/water"
+        },
+        {
+          "name": "CDC: how to find water in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
+        }
+      ]
+    },
+    {
+      "id": "home-water-sources",
+      "title": "Hidden water in your home",
+      "summary": "Taps dry? Use the water heater, ice, cans and the toilet tank.",
+      "symbol": "house.fill",
+      "urgent": false,
+      "keywords": [
+        "no tap water",
+        "water heater",
+        "boiler",
+        "hot water tank",
+        "toilet tank",
+        "cistern",
+        "ice",
+        "pipes",
+        "water cut off",
+        "no running water",
+        "drain pipes"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Before you start",
+          "items": [
+            {
+              "text": "Told that pipes or sewers are damaged, or water is unsafe: close the main water valve. This keeps clean water in and dirty water out."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Drain the water heater",
+          "items": [
+            {
+              "text": "Turn off the electricity at the breaker, or close the gas."
+            },
+            {
+              "text": "Let it cool. The water can scald you."
+            },
+            {
+              "text": "Close the cold water inlet to the tank."
+            },
+            {
+              "text": "Put a clean container under the drain tap at the bottom."
+            },
+            {
+              "text": "Open a hot tap in the house to let air in. Then open the drain tap."
+            },
+            {
+              "text": "Throw away the first muddy water."
+            },
+            {
+              "text": "Refill the tank before you switch the heat back on. Heating an empty tank ruins it. If you turned off gas, let a professional restart it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Drain the pipes",
+          "items": [
+            {
+              "text": "Open the highest tap in the house a little. This lets air in."
+            },
+            {
+              "text": "Collect the water from the lowest tap."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Safe to use",
+          "items": [
+            {
+              "text": "Ice cubes made from safe water"
+            },
+            {
+              "text": "Liquid from canned fruit and vegetables"
+            },
+            {
+              "text": "Water from the toilet tank, not the bowl, only if there is no cleaner or blue tablet in it. Treat it first"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Don't drink",
+          "items": [
+            {
+              "text": "Radiators and heating systems"
+            },
+            {
+              "text": "Toilet bowl"
+            },
+            {
+              "text": "Water beds"
+            },
+            {
+              "text": "Pools and spas. The chemicals are too strong. Use them for washing and flushing"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Treat any water you are not sure about. Boiling is best."
+        }
+      ],
+      "related": [
+        "make-water-safe",
+        "how-much-water",
+        "storing-water",
+        "toilet-without-water"
+      ],
+      "sources": [
+        {
+          "name": "CDC: how to find water in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
+        },
+        {
+          "name": "Ready.gov: water",
+          "url": "https://www.ready.gov/water"
+        }
+      ]
+    },
+    {
+      "id": "finding-water",
+      "title": "Find water outdoors",
+      "summary": "Go downhill, take flowing water, and treat every drop before drinking.",
+      "symbol": "water.waves",
+      "urgent": false,
+      "tool": "map-water",
+      "keywords": [
+        "find water",
+        "water source",
+        "river",
+        "spring",
+        "stream",
+        "lake",
+        "well",
+        "desert",
+        "thirsty",
+        "lost no water",
+        "dew",
+        "snow",
+        "melt ice",
+        "dig"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Look for it",
+          "items": [
+            {
+              "text": "Check the offline map for springs, wells, taps, streams and drinking fountains."
+            },
+            {
+              "text": "Go down. Water collects in valleys, at the foot of cliffs and in rocky hollows."
+            },
+            {
+              "text": "Look for a line of green plants or trees in dry land. Listen for running water at night."
+            },
+            {
+              "text": "Look for animal tracks that come together, and for birds and insects at dawn and dusk."
+            },
+            {
+              "text": "Search in the cool hours. In heat you can sweat out more than you find."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "What to pick",
+          "columns": [
+            "Source",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Spring or fast clear stream",
+              "Best choice. Take it upstream of farms, roads and houses"
+            ],
+            [
+              "Rain",
+              "Good. Treat it if it touched a roof"
+            ],
+            [
+              "Lake or pond",
+              "Take it away from the edge and from green scum"
+            ],
+            [
+              "Snow and ice",
+              "Melt it first. Then treat it"
+            ],
+            [
+              "Puddle, ditch, flood water",
+              "Last choice. May hold sewage and fuel"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Collect more",
+          "items": [
+            {
+              "text": "Dew: drag a clean cloth through grass before sunrise and wring it out."
+            },
+            {
+              "text": "Dry stream bed: dig about 30 cm (1 ft) at the outside of a bend. If the ground gets wet, dig a little deeper and let it fill."
+            },
+            {
+              "text": "Snow: put a little water in the pot first, then add snow bit by bit."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Clear water is not safe water. Treat all of it. The only exception: you are in danger of dying of thirst and can't treat it. Then drink. Sickness comes later and can be treated."
+        },
+        {
+          "type": "warning",
+          "text": "Don't drink sea water. Don't use water near mines, factories or dead animals, or with a colorful scum like paint. Boiling doesn't remove those poisons."
+        },
+        {
+          "type": "warning",
+          "text": "Don't eat snow for water when you are cold. It cools your body."
+        }
+      ],
+      "related": [
+        "make-water-safe",
+        "collecting-rain",
+        "how-much-water",
+        "lost"
+      ],
+      "sources": [
+        {
+          "name": "CDC: how to find water in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
+        },
+        {
+          "name": "CDC: make water safe in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/index.html"
+        },
+        {
+          "name": "US National Weather Service: during a winter storm",
+          "url": "https://www.weather.gov/safety/winter-during"
+        },
+        {
+          "name": "WHO/WEDC: emergency treatment of drinking water",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-05-emergency-treatment-of-drinking-water-at-the-point-of-use.pdf"
+        }
+      ]
+    },
+    {
+      "id": "collecting-rain",
+      "title": "Collect rain water",
+      "summary": "Spread a clean sheet, skip the first dirty minutes, then treat it.",
+      "symbol": "cloud.rain.fill",
+      "urgent": false,
+      "keywords": [
+        "rain",
+        "rainwater",
+        "rain barrel",
+        "roof water",
+        "tarp",
+        "catch rain",
+        "gutter",
+        "collect water"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Quick method",
+          "items": [
+            {
+              "text": "Tie a clean tarp or plastic sheet by the corners, with one side lower."
+            },
+            {
+              "text": "Put a clean container under the low point."
+            },
+            {
+              "text": "Let the first few minutes of rain wash the sheet. Then collect."
+            },
+            {
+              "text": "Put out every clean pot and bowl too, away from trees and roofs."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "From a roof",
+          "items": [
+            {
+              "text": "Let the first rain run off. It carries dust, bird droppings and leaves."
+            },
+            {
+              "text": "Lead the gutter pipe into a clean covered barrel through a cloth or fine mesh."
+            },
+            {
+              "text": "Cover it tightly to keep out insects, animals and children."
+            },
+            {
+              "text": "Treat it before drinking: boil it, or use bleach or a tablet."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "How much rain gives",
+          "columns": [
+            "Surface",
+            "10 mm (0.4 in) of rain"
+          ],
+          "rows": [
+            [
+              "2 × 3 m (6 × 10 ft) tarp",
+              "about 60 liters (16 gal)"
+            ],
+            [
+              "50 m² (540 sq ft) roof",
+              "about 400 to 500 liters (105 to 130 gal)"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't drink rain that ran over an old lead, asbestos, tar or treated wood roof. Use it for flushing and washing. After nuclear fallout, heavy ash or a chemical release, don't collect rain at all."
+        },
+        {
+          "type": "tip",
+          "text": "1 mm of rain on 1 square meter is 1 liter. So 1 inch on 1 square foot is a little over half a gallon."
+        }
+      ],
+      "related": [
+        "make-water-safe",
+        "storing-water",
+        "nuclear-explosion",
+        "volcano"
+      ],
+      "sources": [
+        {
+          "name": "CDC: how to find water in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
+        },
+        {
+          "name": "CDC: make water safe in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/index.html"
+        },
+        {
+          "name": "Ready.gov: radiation emergencies",
+          "url": "https://www.ready.gov/radiation"
+        }
+      ]
+    },
+    {
+      "id": "flood-well-water",
+      "title": "Wells and tap water after a disaster",
+      "summary": "Don't drink from a flooded well. Use bottled or boiled water until tested.",
+      "symbol": "water.waves",
+      "urgent": false,
+      "keywords": [
+        "well",
+        "borehole",
+        "flooded well",
+        "boil water notice",
+        "tap water brown",
+        "contaminated",
+        "sewage",
+        "private well",
+        "water after flood"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "Stay away from a well pump that is or was flooded. It can shock you. Turn off its power only from a dry place."
+        },
+        {
+          "type": "steps",
+          "title": "Tap water",
+          "items": [
+            {
+              "text": "Listen for official advice: \"boil\" means boil. \"Do not drink\" means boiling isn't enough."
+            },
+            {
+              "text": "No information, or it looks or smells strange: use bottled or treated water for drinking, cooking, brushing teeth, ice and baby formula."
+            },
+            {
+              "text": "When it is declared safe, run each cold tap for a few minutes. Throw away old ice."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Flooded well",
+          "items": [
+            {
+              "text": "Don't drink, cook or wash dishes with it."
+            },
+            {
+              "text": "Let a well professional check the pump and wiring, clean and disinfect the well."
+            },
+            {
+              "text": "After disinfecting, the chlorine must stay in the well and pipes for at least 12 hours. Then flush it out until the smell is gone. Don't flush it into a stream or septic tank."
+            },
+            {
+              "text": "Test the water for bacteria 7 to 10 days later. Use other water until the test is clean."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Flood water can hold",
+          "items": [
+            {
+              "text": "Sewage, which gives you diarrhea"
+            },
+            {
+              "text": "Fuel, farm chemicals and metals. No home method removes them"
+            },
+            {
+              "text": "Glass, nails and live power lines"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Wash your hands with safe water and soap after touching anything that was in flood water."
+        }
+      ],
+      "related": [
+        "make-water-safe",
+        "flood",
+        "home-water-sources",
+        "waste-disease"
+      ],
+      "sources": [
+        {
+          "name": "CDC: disinfect wells after an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html"
+        },
+        {
+          "name": "US EPA: private wells after a flood",
+          "url": "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood"
+        },
+        {
+          "name": "CDC: make water safe in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/about/index.html"
+        },
+        {
+          "name": "CDC: keep food safe after an emergency",
+          "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+        }
+      ]
+    }
+  ]
+}

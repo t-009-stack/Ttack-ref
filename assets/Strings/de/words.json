@@ -1,0 +1,6 @@
+{
+"stop": ["der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "eines", "ist", "sind", "war", "bin", "bist", "sein", "wird", "werden", "habe", "hab", "hast", "hat", "haben", "tun", "tue", "macht", "mache", "machen", "mach", "kann", "kannst", "können", "muss", "müssen", "soll", "sollte", "darf", "will", "möchte", "ich", "du", "er", "sie", "es", "wir", "ihr", "man", "mir", "mich", "uns", "mein", "meine", "meinen", "wie", "was", "wo", "wann", "warum", "wer", "wen", "wem", "welche", "welcher", "welches", "womit", "in", "im", "an", "am", "auf", "zu", "zum", "zur", "von", "vom", "bei", "für", "mit", "aus", "um", "und", "oder", "wenn", "ob", "bitte", "mal", "denn", "gibt"],
+"openers": ["und", "aber", "oder", "dann", "also", "auch", "außerdem", "sonst", "danach", "noch"],
+"pointers": ["es", "das", "dies", "diese", "dieser", "dieses", "diesen", "diesem", "sie", "ihn", "ihm", "ihnen", "er", "davon", "damit", "dafür", "dagegen", "dazu", "daraus", "dabei", "darauf", "darin", "danach", "denen"],
+"back": ["was ist mit", "wie ist es mit", "wie sieht es aus mit", "wie sieht es mit", "wie steht es mit", "und was ist mit", "und wenn", "und bei", "und wie", "was wenn", "was ist wenn", "was aber wenn", "gilt das auch"]
+}

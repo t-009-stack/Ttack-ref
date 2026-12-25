@@ -1,0 +1,6 @@
+{
+"stop":["a", "i", "o", "u", "w", "z", "we", "ze", "do", "na", "od", "po", "za", "dla", "przy", "przed", "pod", "nad", "bez", "przez", "między", "około", "oraz", "albo", "lub", "czy", "co", "jak", "kiedy", "gdzie", "dlaczego", "czemu", "kto", "kogo", "komu", "czym", "jaki", "jaka", "jakie", "który", "która", "które", "ile", "jest", "są", "być", "był", "była", "było", "będzie", "mam", "masz", "ma", "mieć", "mogę", "możesz", "może", "można", "trzeba", "należy", "powinienem", "powinnam", "robić", "zrobić", "ja", "mnie", "mi", "mój", "moja", "moje", "ty", "ci", "się", "jeśli", "jeżeli", "gdy", "żeby", "aby", "proszę", "nie", "to"],
+"openers":["a", "i", "ale", "więc", "potem", "także", "też", "oraz", "albo", "lub", "czyli"],
+"pointers":["tego", "temu", "tym", "ten", "ta", "tę", "tej", "te", "tych", "tymi", "on", "ona", "ono", "oni", "one", "go", "jego", "jej", "nią", "niej", "nim", "nich", "ich", "nimi"],
+"back":["a co z", "a co jeśli", "a jeśli", "a jeżeli", "a jak", "a gdy", "a kiedy", "a gdzie", "a ile", "a dla", "a dlaczego", "co z", "co dalej", "co potem", "co wtedy", "i co", "no dobrze", "jeszcze jedno"]
+}

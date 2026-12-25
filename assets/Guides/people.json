@@ -1,0 +1,1578 @@
+{
+  "category": {
+    "id": "people",
+    "title": "People and planning",
+    "symbol": "person.3.fill"
+  },
+  "guides": [
+    {
+      "id": "family-plan",
+      "title": "Family plan and meeting points",
+      "summary": "Agree on three meeting points and one contact far away. Write it down.",
+      "symbol": "person.3.fill",
+      "urgent": false,
+      "keywords": [
+        "family plan",
+        "meeting point",
+        "emergency contact",
+        "plan",
+        "separated",
+        "find family",
+        "communication plan",
+        "kids school",
+        "reunite"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Agree on this tonight",
+          "items": [
+            {
+              "text": "Meeting point 1: near your door, for a fire. For example a tree or lamp post."
+            },
+            {
+              "text": "Meeting point 2: in your area, if you can't get home. For example a library or church."
+            },
+            {
+              "text": "Meeting point 3: outside your town, if you must leave."
+            },
+            {
+              "text": "One contact person far away. Everyone texts that person if you lose each other."
+            },
+            {
+              "text": "Who fetches the children, and who does it if that person can't. Tell the school."
+            },
+            {
+              "text": "Who helps old relatives, neighbors and pets."
+            },
+            {
+              "text": "How long you wait, and what you do then."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Write it down",
+          "items": [
+            {
+              "text": "Put it on one page: names, birthdays, phone numbers, addresses, medicines, meeting points."
+            },
+            {
+              "text": "Give a card to everyone, also to children. Put one in every bag and car."
+            },
+            {
+              "text": "Teach children their full name, address, a phone number and your emergency number."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Know your home",
+          "items": [
+            {
+              "text": "Draw two ways out of each room."
+            },
+            {
+              "text": "Show everyone how to turn off power, gas and water."
+            },
+            {
+              "text": "Show where the first aid kit, extinguisher, torch and go-bags are."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Practice",
+          "items": [
+            {
+              "text": "Do a fire drill twice a year, once at night."
+            },
+            {
+              "text": "Try to text the contact person and walk to meeting point 2."
+            },
+            {
+              "text": "Look at the plan again every 6 months."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Ask: what can happen here? Flood, fire, storm, quake, long power cut? Plan for the two most likely first."
+        }
+      ],
+      "related": [
+        "go-bag",
+        "children-cope",
+        "evacuate",
+        "talking-no-network",
+        "older-disabled"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        },
+        {
+          "name": "US Fire Administration: escape plans",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        }
+      ]
+    },
+    {
+      "id": "go-bag",
+      "title": "Go-bag",
+      "summary": "One bag per person, ready by the door, light enough to carry for an hour.",
+      "symbol": "backpack.fill",
+      "urgent": false,
+      "keywords": [
+        "go bag",
+        "bug out bag",
+        "evacuation bag",
+        "grab bag",
+        "emergency bag",
+        "72 hour kit",
+        "what to pack",
+        "survival kit",
+        "backpack",
+        "bugout"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Pack first",
+          "items": [
+            {
+              "text": "Water 1 to 2 liters (quarts) and tablets or a filter"
+            },
+            {
+              "text": "Food that needs no cooking for 3 days"
+            },
+            {
+              "text": "Medicine for at least 7 days, and glasses"
+            },
+            {
+              "text": "First aid kit"
+            },
+            {
+              "text": "Copies of papers, cash in small notes, keys"
+            },
+            {
+              "text": "Phone cable, power bank, written phone numbers"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Stay warm and dry",
+          "items": [
+            {
+              "text": "Rain jacket, warm layer, hat, gloves"
+            },
+            {
+              "text": "Change of socks and underwear, strong shoes"
+            },
+            {
+              "text": "Foil blanket or light sleeping bag"
+            },
+            {
+              "text": "Two large strong trash bags"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Tools",
+          "items": [
+            {
+              "text": "Headlamp and spare batteries"
+            },
+            {
+              "text": "Small battery radio"
+            },
+            {
+              "text": "Whistle, lighter, knife or multi-tool, tape, cord"
+            },
+            {
+              "text": "Paper map, pen, notebook"
+            },
+            {
+              "text": "N95 or FFP2 masks, work gloves"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Hygiene",
+          "items": [
+            {
+              "text": "Toilet paper, hand gel, soap, toothbrush"
+            },
+            {
+              "text": "Pads or tampons, wet wipes"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "If you need it",
+          "items": [
+            {
+              "text": "Baby: ready-to-feed formula, bottles, diapers, carrier"
+            },
+            {
+              "text": "Pet: leash, food, vaccination papers"
+            },
+            {
+              "text": "Hearing aid batteries, contact lens fluid, spare inhaler or adrenaline pen"
+            },
+            {
+              "text": "A toy or book for each child"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Test it",
+          "items": [
+            {
+              "text": "Weigh it. A good limit is one fifth of your body weight, less if you aren't fit."
+            },
+            {
+              "text": "Walk with it for an hour. Take out what you didn't need."
+            },
+            {
+              "text": "Check food, water, medicine, batteries and clothes sizes every 6 months."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Leave the bag behind if you must run from fire, water or collapse. No bag is worth your life."
+        },
+        {
+          "type": "tip",
+          "text": "Most disasters mean staying at home. Build your 2 week home store as well."
+        }
+      ],
+      "related": [
+        "evacuate",
+        "family-plan",
+        "first-aid-kit",
+        "save-documents",
+        "food-stock-two-weeks"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        },
+        {
+          "name": "Ready.gov: evacuation",
+          "url": "https://www.ready.gov/evacuation"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        }
+      ]
+    },
+    {
+      "id": "children-cope",
+      "title": "Help children cope",
+      "summary": "Stay calm, tell the truth in short words, keep routines, give small jobs.",
+      "symbol": "teddybear.fill",
+      "urgent": false,
+      "keywords": [
+        "children",
+        "kids",
+        "scared child",
+        "nightmares",
+        "explain",
+        "toddler",
+        "teenager",
+        "talk to kids",
+        "fear",
+        "child crying"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Right now",
+          "items": [
+            {
+              "text": "Get down to their height. Speak slowly. Hold them if they want it."
+            },
+            {
+              "text": "Say what is happening in one or two true sentences."
+            },
+            {
+              "text": "Say what you are doing to keep them safe."
+            },
+            {
+              "text": "Don't promise what you can't know. Say: \"I am with you. We have a plan.\""
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The next days",
+          "items": [
+            {
+              "text": "Keep fixed times for food, play, washing and sleep."
+            },
+            {
+              "text": "Let them ask. Answer only what they ask. \"I don't know\" is a good answer."
+            },
+            {
+              "text": "Turn off news and scary pictures."
+            },
+            {
+              "text": "Give small jobs: count torches, feed the cat, draw signs."
+            },
+            {
+              "text": "Let them play, draw and move. It is how they work through fear."
+            },
+            {
+              "text": "Keep families together if you can. Say when you leave and when you come back."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "What you may see",
+          "columns": [
+            "Age",
+            "Common signs"
+          ],
+          "rows": [
+            [
+              "Under 6",
+              "Clinging, crying, wetting the bed"
+            ],
+            [
+              "6 to 12",
+              "Tummy ache, anger, trouble sleeping, same questions"
+            ],
+            [
+              "Teenagers",
+              "Silent, angry, takes risks, feels guilty"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "This is normal",
+          "text": "Most children get better within weeks when they feel safe again. Don't punish it. Comfort them and carry on."
+        },
+        {
+          "type": "warning",
+          "text": "Get help if a child stops eating or speaking, talks about dying or hurting themselves, or doesn't get better after about a month."
+        },
+        {
+          "type": "tip",
+          "text": "Children copy you. Take five slow breaths before you talk to them."
+        }
+      ],
+      "related": [
+        "panic-stress",
+        "family-plan",
+        "pets",
+        "dealing-with-death"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: helping children cope",
+          "url": "https://www.ready.gov/kids/helping-children-cope"
+        },
+        {
+          "name": "WHO: psychological first aid",
+          "url": "https://www.who.int/publications/i/item/9789241548205"
+        }
+      ]
+    },
+    {
+      "id": "older-disabled",
+      "title": "Older and disabled people",
+      "summary": "Plan for power, medicine, moving and a helper. Do it with them.",
+      "symbol": "figure.walk",
+      "urgent": false,
+      "keywords": [
+        "elderly",
+        "old people",
+        "grandparents",
+        "disabled",
+        "wheelchair",
+        "oxygen",
+        "dialysis",
+        "deaf",
+        "blind",
+        "dementia",
+        "hearing aid",
+        "home care",
+        "mobility"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Plan together",
+          "items": [
+            {
+              "text": "Ask: what can't you do without for one day, one week?"
+            },
+            {
+              "text": "Find at least three helpers who live near. Give one a key and show them the medicine and devices."
+            },
+            {
+              "text": "Agree how to call for help if the phone is dead: a bell, a cloth in the window, a daily knock."
+            },
+            {
+              "text": "Plan how to leave the building without a lift."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Prepare",
+          "items": [
+            {
+              "text": "Medicine for at least 1 to 2 weeks, with a list of names, doses and times."
+            },
+            {
+              "text": "Extra glasses, hearing aid batteries, stick, special food."
+            },
+            {
+              "text": "Powered devices: ask the supplier about batteries. Tell the power company that you depend on power."
+            },
+            {
+              "text": "Oxygen or dialysis: know a second place that can treat you and ask for the emergency diet plan."
+            },
+            {
+              "text": "A manual wheelchair as a spare. A tire repair set."
+            },
+            {
+              "text": "Medical bracelet or card."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a heat wave or cold spell",
+          "items": [
+            {
+              "text": "Visit or call twice a day. Old people often don't feel thirst, heat or cold."
+            },
+            {
+              "text": "Feel the hands, neck and belly. Is the room cool or warm enough? Is there an empty glass?"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When you help",
+          "items": [
+            {
+              "text": "Ask first: \"How can I best help you?\" Then do it their way."
+            },
+            {
+              "text": "Deaf: face them, use light, write."
+            },
+            {
+              "text": "Blind: say who you are, offer your arm, describe the way."
+            },
+            {
+              "text": "Dementia: short sentences, calm voice, one familiar person, never alone."
+            },
+            {
+              "text": "Wheelchair: keep the chair with the person."
+            },
+            {
+              "text": "Service animals stay with their person."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "family-plan",
+        "staying-warm-home",
+        "extreme-heat",
+        "power-outage",
+        "caring-for-sick"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: older adults",
+          "url": "https://www.ready.gov/older-adults"
+        },
+        {
+          "name": "Ready.gov: people with disabilities",
+          "url": "https://www.ready.gov/people-disabilities"
+        },
+        {
+          "name": "FDA: safe drug use after a natural disaster",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Pets and farm animals",
+      "summary": "Take them with you. Pack food, water, leash and papers now.",
+      "symbol": "dog.fill",
+      "urgent": false,
+      "keywords": [
+        "dog",
+        "cat",
+        "pet",
+        "animals",
+        "horse",
+        "chickens",
+        "pet food",
+        "evacuation pets",
+        "carrier",
+        "microchip",
+        "livestock"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Pack for your pet",
+          "items": [
+            {
+              "text": "Food and water for at least 3 days, better 2 weeks at home. Bowls and can opener."
+            },
+            {
+              "text": "Medicine and vaccination papers in a waterproof bag."
+            },
+            {
+              "text": "Collar with tag, strong leash or harness, carrier."
+            },
+            {
+              "text": "A photo of you together. It proves the pet is yours."
+            },
+            {
+              "text": "Litter, bags, blanket, a toy."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Before",
+          "items": [
+            {
+              "text": "Have them microchipped. Keep your phone number up to date."
+            },
+            {
+              "text": "Put a second phone number on the tag: a friend far away."
+            },
+            {
+              "text": "Get cats used to the carrier. Leave it open and feed them in it."
+            },
+            {
+              "text": "Find friends, hotels or shelters that take animals. Many public shelters take only service animals."
+            },
+            {
+              "text": "Agree with a neighbor who takes them if you aren't home."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "During",
+          "items": [
+            {
+              "text": "Bring them inside early. Scared animals hide and bolt."
+            },
+            {
+              "text": "Never leave them tied up or locked in when you leave."
+            },
+            {
+              "text": "Keep dogs on a leash, cats in the carrier."
+            },
+            {
+              "text": "After fallout or chemicals: wash them with soap and water. Wear gloves and a mask."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Farm animals",
+          "items": [
+            {
+              "text": "Move them early. If you can't, open the field to high ground and put out feed and water for days."
+            },
+            {
+              "text": "Mark them with your phone number, with paint or a tag."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't risk your life in fire or water for an animal. Tell the rescuers where it is."
+        },
+        {
+          "type": "warning",
+          "text": "Chocolate, onions, grapes, raisins and human pain medicine poison dogs and cats."
+        }
+      ],
+      "related": [
+        "evacuate",
+        "go-bag",
+        "bites-stings",
+        "flood"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: pets and animals",
+          "url": "https://www.ready.gov/pets"
+        },
+        {
+          "name": "Ready.gov: radiation emergencies",
+          "url": "https://www.ready.gov/radiation"
+        }
+      ]
+    },
+    {
+      "id": "panic-stress",
+      "title": "Panic and stress",
+      "summary": "Breathe in for 5, out for 5. Keep going for 5 minutes. It will pass.",
+      "symbol": "heart.text.square.fill",
+      "urgent": false,
+      "keywords": [
+        "panic",
+        "panic attack",
+        "anxiety",
+        "stress",
+        "can't breathe",
+        "scared",
+        "hyperventilating",
+        "calm down",
+        "breathing exercise",
+        "fear",
+        "overwhelmed",
+        "can't sleep",
+        "depressed",
+        "suicide"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Slow your breathing",
+          "items": [
+            {
+              "text": "Sit or stand with both feet on the floor. Loosen tight clothes."
+            },
+            {
+              "text": "Breathe in through your nose while you count to 5."
+            },
+            {
+              "text": "Without holding your breath, let it out through your mouth while you count to 5."
+            },
+            {
+              "text": "Go on for at least 5 minutes. Can't reach 5? Count to 3."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Come back to now",
+          "items": [
+            {
+              "text": "Say aloud 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste."
+            },
+            {
+              "text": "Hold something cold or push your feet into the floor."
+            },
+            {
+              "text": "Tell yourself: this is panic. It feels awful, but it doesn't kill and it passes. Most attacks last 5 to 20 minutes."
+            },
+            {
+              "text": "Do one small useful thing: fill a bottle, fold a blanket."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Help someone else",
+          "items": [
+            {
+              "text": "Take them to a quiet place. Stay with them and speak calmly."
+            },
+            {
+              "text": "Breathe slowly with them."
+            },
+            {
+              "text": "Don't let them breathe into a paper bag. It can be dangerous."
+            },
+            {
+              "text": "Listen. Don't push them to talk. Ask what they need and help with it: water, warmth, a call."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Get through hard weeks",
+          "items": [
+            {
+              "text": "Sleep and eat at fixed times. Drink water, not alcohol."
+            },
+            {
+              "text": "News twice a day, no more."
+            },
+            {
+              "text": "Take turns. Everyone needs a break."
+            },
+            {
+              "text": "Talk with someone every day."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "First chest pain, or pain that spreads to the arm or jaw, blue lips or a faint can be the heart or lungs. Call your emergency number."
+        },
+        {
+          "type": "warning",
+          "text": "If you or someone else thinks about suicide: don't stay alone, tell someone now, and call your emergency number or a crisis line. Ask directly. It doesn't make it worse. Put medicine and weapons out of reach."
+        }
+      ],
+      "related": [
+        "breathing-trouble",
+        "heart-attack",
+        "children-cope",
+        "dealing-with-death"
+      ],
+      "sources": [
+        {
+          "name": "NHS: breathing exercises for stress",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+        },
+        {
+          "name": "NHS: panic disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
+        },
+        {
+          "name": "St John Ambulance: hyperventilation",
+          "url": "https://www.sja.org.uk/first-aid-advice/hyperventilation/"
+        },
+        {
+          "name": "WHO: psychological first aid",
+          "url": "https://www.who.int/publications/i/item/9789241548205"
+        }
+      ]
+    },
+    {
+      "id": "neighbors",
+      "title": "Work with neighbors",
+      "summary": "Meet early, list skills and needs, share jobs, check on each other daily.",
+      "symbol": "hands.clap.fill",
+      "urgent": false,
+      "keywords": [
+        "neighbours",
+        "neighbors",
+        "community",
+        "group",
+        "mutual aid",
+        "teamwork",
+        "share",
+        "organise",
+        "organize",
+        "leader",
+        "conflict"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "First day",
+          "items": [
+            {
+              "text": "Knock on doors. Ask: \"Is everyone OK? What do you need?\""
+            },
+            {
+              "text": "Look first for people who live alone, old and sick people, families with babies."
+            },
+            {
+              "text": "Meet at a fixed place and time every day. Keep it under 20 minutes."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Make two lists",
+          "items": [
+            {
+              "text": "What people can do: nurse, electrician, cook, mechanic, radio, languages."
+            },
+            {
+              "text": "What people need: medicine, insulin, power for devices, baby food, help to move."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Share the work",
+          "items": [
+            {
+              "text": "Give each job to two people: water, food, first aid, news, children, safety."
+            },
+            {
+              "text": "Cook together. It saves fuel and lifts the mood."
+            },
+            {
+              "text": "Hang a board at the door: news with time and source, tasks, help wanted."
+            },
+            {
+              "text": "Share tools. Write down who lent what."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Keep the peace",
+          "items": [
+            {
+              "text": "Agree on a few clear rules. The same for all."
+            },
+            {
+              "text": "Let people finish speaking. Decide small things fast and big things together."
+            },
+            {
+              "text": "Rest in shifts. Tired people fight."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Tell only people you trust how much food, fuel or cash you have. Never let one person collect everyone's papers or money."
+        },
+        {
+          "type": "tip",
+          "text": "The best time to start is now, with a coffee. In most disasters neighbors are the first who help, long before rescue teams."
+        }
+      ],
+      "related": [
+        "home-security",
+        "family-plan",
+        "rumors-scams",
+        "older-disabled"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: get involved",
+          "url": "https://www.ready.gov/get-involved"
+        },
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        }
+      ]
+    },
+    {
+      "id": "home-security",
+      "title": "Security at home",
+      "summary": "Lock up, look occupied, don't show supplies, and don't fight for things.",
+      "symbol": "lock.fill",
+      "urgent": false,
+      "keywords": [
+        "security",
+        "burglar",
+        "looters",
+        "protect home",
+        "lock",
+        "defend",
+        "break in",
+        "thief",
+        "safe",
+        "guns",
+        "intruder"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Make it harder",
+          "items": [
+            {
+              "text": "Lock doors and windows, also when you are in. Close the garage and shed."
+            },
+            {
+              "text": "Put a strong bar or wedge at the door at night."
+            },
+            {
+              "text": "Close curtains before you switch a light on. In a dark street your house shines."
+            },
+            {
+              "text": "Keep ladders and tools locked away."
+            },
+            {
+              "text": "Let the house look used: move the bin, clear the path, park the car facing out."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Don't be a target",
+          "items": [
+            {
+              "text": "Cook without strong smells going outside, and keep generators quiet, chained and away from the street."
+            },
+            {
+              "text": "Don't post or tell strangers what you have."
+            },
+            {
+              "text": "Put your trash out so packets don't show."
+            },
+            {
+              "text": "Do outside jobs in pairs and by day."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Someone is at the door",
+          "items": [
+            {
+              "text": "Don't open. Speak through the door or a window upstairs. Ask for name and reason."
+            },
+            {
+              "text": "Check with the company if they say they come from gas, power or aid. Real helpers wait."
+            },
+            {
+              "text": "Say \"we\", even if you are alone."
+            },
+            {
+              "text": "You want to help: put food or water outside, not in the hall."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Someone breaks in",
+          "items": [
+            {
+              "text": "Get out if you can. If not, lock yourself in a room with a phone, be quiet and call for help."
+            },
+            {
+              "text": "Give them what they want. Don't block their way out."
+            },
+            {
+              "text": "Remember face, clothes and direction. Don't follow."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Weapons in a scared house hurt the family most often. If you own one, lock it up, unloaded, away from children, and follow the law."
+        },
+        {
+          "type": "text",
+          "title": "How likely is it?",
+          "text": "Most people help each other after disasters. Panic and looting are rarer than films and rumors say. Good neighbors are the best protection."
+        }
+      ],
+      "related": [
+        "neighbors",
+        "civil-unrest",
+        "rumors-scams",
+        "evacuate"
+      ],
+      "sources": [
+        {
+          "name": "US FTC: scams after disasters",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scams-after-weather-emergencies-and-natural-disasters"
+        },
+        {
+          "name": "Ready.gov: get involved",
+          "url": "https://www.ready.gov/get-involved"
+        },
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        }
+      ]
+    },
+    {
+      "id": "rumors-scams",
+      "title": "Rumors and scams",
+      "summary": "Stop, check two official sources, pay nobody in a hurry.",
+      "symbol": "exclamationmark.bubble.fill",
+      "urgent": false,
+      "keywords": [
+        "scam",
+        "fake news",
+        "rumour",
+        "rumor",
+        "fraud",
+        "donation",
+        "fake",
+        "phishing",
+        "misinformation",
+        "contractor",
+        "price",
+        "deepfake",
+        "trust"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Check news",
+          "items": [
+            {
+              "text": "Stop when something makes you angry or scared. That is how fakes spread."
+            },
+            {
+              "text": "Who says it? When? How do they know?"
+            },
+            {
+              "text": "Look for the same news in two sources: official radio, civil protection, weather service, a known newspaper."
+            },
+            {
+              "text": "Old photos and AI videos are common. Look for date, place, weather, signs."
+            },
+            {
+              "text": "Not sure: don't pass it on."
+            },
+            {
+              "text": "Tell others what you know and what you don't know."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Signs of a scam",
+          "items": [
+            {
+              "text": "You must decide now"
+            },
+            {
+              "text": "Pay by gift card, crypto, wire transfer or cash up front"
+            },
+            {
+              "text": "Someone asks for a password, code or card number"
+            },
+            {
+              "text": "A link in a text about refunds, aid or your account"
+            },
+            {
+              "text": "Help from an office costs a fee. Real disaster aid doesn't"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Repairs after a disaster",
+          "items": [
+            {
+              "text": "Get two or three written offers."
+            },
+            {
+              "text": "Ask for identity card, license and insurance. Take a photo."
+            },
+            {
+              "text": "Don't sign empty or unclear papers."
+            },
+            {
+              "text": "Pay a small part first and the rest when the work is done."
+            },
+            {
+              "text": "Don't hand over your insurance money."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Donations",
+          "items": [
+            {
+              "text": "Give to groups you already know. Type the address yourself."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "It happened to you",
+          "items": [
+            {
+              "text": "Call the bank at once. Block cards. Change passwords."
+            },
+            {
+              "text": "Save messages and numbers. Report it to the police. No shame: these people are professionals."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Real emergency alerts on phones don't ask for money or passwords."
+        }
+      ],
+      "related": [
+        "internet-outage",
+        "save-documents",
+        "home-security",
+        "neighbors"
+      ],
+      "sources": [
+        {
+          "name": "US FTC: scams after disasters",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scams-after-weather-emergencies-and-natural-disasters"
+        },
+        {
+          "name": "UK NCSC: phishing and scams",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams"
+        },
+        {
+          "name": "UK Government: emergency alerts",
+          "url": "https://www.gov.uk/alerts"
+        }
+      ]
+    },
+    {
+      "id": "evacuate",
+      "title": "Evacuate on foot or by car",
+      "summary": "Leave early, tell someone, take the official route, never through water.",
+      "symbol": "car.fill",
+      "urgent": false,
+      "tool": "map-shelter",
+      "keywords": [
+        "evacuate",
+        "evacuation",
+        "leave home",
+        "escape",
+        "flee",
+        "bug out",
+        "route",
+        "walk",
+        "car",
+        "refugee",
+        "traffic",
+        "fuel",
+        "run away"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Decide",
+          "items": [
+            {
+              "text": "Officials say go: go now. Don't wait to see it."
+            },
+            {
+              "text": "Go by yourself if fire, water or a slope comes near, or the house isn't safe."
+            },
+            {
+              "text": "Nuclear fallout or gas cloud: usually stay in until you are told to go."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Ten minutes to pack",
+          "items": [
+            {
+              "text": "People, pets, medicine, go-bags, papers, phone and charger, water, warm clothes, keys, cash."
+            },
+            {
+              "text": "Unplug things. Leave the fridge on unless it may flood. Turn off water, gas and power only if you are told to or the house is damaged."
+            },
+            {
+              "text": "Close windows, lock the door."
+            },
+            {
+              "text": "Leave a note: when, where, who, phone number."
+            },
+            {
+              "text": "Text your contact person."
+            },
+            {
+              "text": "Ask neighbors who have no car."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "By car",
+          "items": [
+            {
+              "text": "Always keep the tank half full, or the battery above half."
+            },
+            {
+              "text": "Take one car, so you stay together and roads stay free."
+            },
+            {
+              "text": "Follow official routes. Shortcuts can be blocked."
+            },
+            {
+              "text": "Mark two other ways on a paper or offline map."
+            },
+            {
+              "text": "Never drive into water. Stay away from broken wires."
+            },
+            {
+              "text": "Traffic stands still and fire or water comes near: leave the car and go on foot."
+            },
+            {
+              "text": "Stop every 2 hours. Change drivers."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "On foot",
+          "items": [
+            {
+              "text": "Strong shoes, two pairs of socks, long clothes, hat."
+            },
+            {
+              "text": "Go as fast as the slowest. Plan 3 km (2 miles) an hour with children."
+            },
+            {
+              "text": "Rest 10 minutes every hour. Drink. Look at your feet and cover red spots at once."
+            },
+            {
+              "text": "Walk facing the traffic by day. Wear something bright."
+            },
+            {
+              "text": "Put children in the middle. Write your phone number on their arm."
+            },
+            {
+              "text": "Look for shelter 2 hours before dark."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "At a shelter",
+          "items": [
+            {
+              "text": "Register, so your family can find you."
+            },
+            {
+              "text": "Keep medicine, papers and money on your body."
+            },
+            {
+              "text": "Agree on a place to sleep and a meeting point. Never leave children alone."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Go back only when officials say it is safe. Check for gas smell, cracks and wires before you go in."
+        }
+      ],
+      "related": [
+        "go-bag",
+        "family-plan",
+        "reading-map",
+        "pets",
+        "wildfire"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: evacuation",
+          "url": "https://www.ready.gov/evacuation"
+        },
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        },
+        {
+          "name": "US National Weather Service: turn around, don't drown",
+          "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown"
+        }
+      ]
+    },
+    {
+      "id": "caring-for-sick",
+      "title": "Care for a sick person",
+      "summary": "Drinks, clean hands, turn them often, write it down, know the danger signs.",
+      "symbol": "bed.double.fill",
+      "urgent": false,
+      "keywords": [
+        "sick",
+        "ill",
+        "nurse",
+        "caring",
+        "fever",
+        "bedridden",
+        "flu",
+        "home care",
+        "bed sores",
+        "dying",
+        "look after",
+        "patient",
+        "weak"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Every day",
+          "items": [
+            {
+              "text": "Wash your hands before and after you touch them."
+            },
+            {
+              "text": "Give small drinks often. Aim for pale yellow urine."
+            },
+            {
+              "text": "Offer light food they like. Don't force it."
+            },
+            {
+              "text": "Give medicine at fixed times. Write down what, how much and when."
+            },
+            {
+              "text": "Open the window for a few minutes several times a day."
+            },
+            {
+              "text": "Wash face, hands, armpits and private parts daily with warm water. Always wipe from front to back. Uncover only the part you wash."
+            },
+            {
+              "text": "Clean the mouth twice a day with a soft brush."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Can't leave the bed",
+          "items": [
+            {
+              "text": "Change position about every 2 hours: left side, back, right side."
+            },
+            {
+              "text": "Put pillows between knees and under calves, so heels don't touch the bed."
+            },
+            {
+              "text": "Keep the sheet dry and smooth."
+            },
+            {
+              "text": "Look daily at tailbone, hips, heels and elbows. A mark that doesn't fade when you press it is the start of a pressure sore. Keep all weight off it."
+            },
+            {
+              "text": "Move arms and legs gently several times a day."
+            },
+            {
+              "text": "Raise the head and chest for eating and for half an hour afterwards."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "It may be catching",
+          "items": [
+            {
+              "text": "Own room, open window, own toilet or bucket. Masks for both."
+            },
+            {
+              "text": "One healthy caregiver. Not a pregnant or old person."
+            },
+            {
+              "text": "Gloves for blood, stool and vomit. Wash the sheets hot."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Check and write down twice a day",
+          "items": [
+            {
+              "text": "Temperature, breaths in one minute, drinks, urine, pain, awake or confused"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Get medical help for: trouble breathing, blue or gray lips, confusion, can't be woken, seizure, stiff neck, a rash that doesn't fade under a glass, no urine for 12 hours, blood in vomit or stool, or fever that lasts more than 3 days."
+        },
+        {
+          "type": "text",
+          "title": "Someone is dying and no help can come",
+          "text": "Stay with them, hold their hand and speak softly. Hearing may be there to the end. Don't push food or drink. Wet the lips. Lay them on the side if breathing rattles. Long pauses in breathing and cold hands are normal near the end."
+        },
+        {
+          "type": "tip",
+          "text": "Look after yourself. Sleep in turns, eat, and let someone take over every day."
+        }
+      ],
+      "related": [
+        "medicines-basics",
+        "diarrhea-dehydration",
+        "pandemic",
+        "dealing-with-death"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus: bathing a patient in bed",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000427.htm"
+        },
+        {
+          "name": "NHS: pressure ulcers",
+          "url": "https://www.nhs.uk/conditions/pressure-sores/"
+        },
+        {
+          "name": "NHS: sepsis",
+          "url": "https://www.nhs.uk/conditions/sepsis/"
+        },
+        {
+          "name": "NHS: high temperature in adults",
+          "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+        },
+        {
+          "name": "CDC: personal hygiene in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html"
+        }
+      ]
+    },
+    {
+      "id": "dealing-with-death",
+      "title": "When someone dies and no help can come",
+      "summary": "Be sure, take your time, write down details, keep the body cool.",
+      "symbol": "leaf.fill",
+      "urgent": false,
+      "keywords": [
+        "death",
+        "dead body",
+        "died",
+        "corpse",
+        "funeral",
+        "burial",
+        "grave",
+        "bury",
+        "passed away",
+        "grief",
+        "mourning",
+        "dead"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "title": "First",
+          "text": "You don't have to hurry. Sit with them if you want. A dead person is not dangerous to be near."
+        },
+        {
+          "type": "steps",
+          "title": "Be sure",
+          "items": [
+            {
+              "text": "No answer, no breathing for several minutes, no heartbeat, wide eyes that don't react to light."
+            },
+            {
+              "text": "Very cold people can look dead. If they were in snow or cold water, start CPR and warm them."
+            },
+            {
+              "text": "Call your emergency number or a doctor as soon as any line works. A death must be reported, and police must see a violent or unclear one first."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Write down",
+          "items": [
+            {
+              "text": "Full name, birthday, date, time and place of death, what happened, who was there."
+            },
+            {
+              "text": "Unknown person: take photos of the face, clothes and special marks. Note where you found them."
+            },
+            {
+              "text": "Put the paper in a waterproof bag and tie it to the body. Keep a copy."
+            },
+            {
+              "text": "Keep rings, phone and papers in a bag with the name on it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Care for the body",
+          "items": [
+            {
+              "text": "Wear gloves, and an apron or trash bag. Wash your hands with soap afterwards."
+            },
+            {
+              "text": "Close the eyes and mouth. Straighten arms and legs in the first 2 to 3 hours. Later they become stiff."
+            },
+            {
+              "text": "Wash and dress them if you want. Ask what their faith needs."
+            },
+            {
+              "text": "Wrap them in a sheet, then in plastic or a body bag."
+            },
+            {
+              "text": "Lay them in the coolest room, away from food, sun, children and animals. Decay starts within 12 to 48 hours in heat."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Is it a risk?",
+          "text": "Bodies after accidents and disasters don't cause epidemics. Most germs die within 48 hours. Lime and spraying don't help. Take more care if the person had cholera, Ebola or another dangerous infection: don't wash the body, touch as little as possible, and keep all others away."
+        },
+        {
+          "type": "steps",
+          "title": "A temporary grave, only if no one can collect them for days",
+          "items": [
+            {
+              "text": "Choose a place at least 200 m (660 ft) from wells, streams and drinking water."
+            },
+            {
+              "text": "Dig about 1.5 m (5 ft) deep, above the ground water."
+            },
+            {
+              "text": "One person per grave. Mark it clearly, and write down the exact place, with a photo and GPS."
+            },
+            {
+              "text": "Tell the authorities as soon as you can. They may need to move the grave."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The people left behind",
+          "items": [
+            {
+              "text": "Say the word \"died\". Also to children. \"Asleep\" makes them afraid of sleep."
+            },
+            {
+              "text": "Let everyone say goodbye in their own way. Nobody has to look."
+            },
+            {
+              "text": "Hold a small farewell, even a few minutes."
+            },
+            {
+              "text": "Numb, angry, guilty, tearful: all of this is normal. Eat, sleep and stay together."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Someone who can't go on or wants to die too must not be alone. Get help at once."
+        }
+      ],
+      "related": [
+        "panic-stress",
+        "children-cope",
+        "caring-for-sick",
+        "neighbors"
+      ],
+      "sources": [
+        {
+          "name": "ICRC, PAHO, WHO: management of dead bodies after disasters",
+          "url": "https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/icrc_002_0880.pdf"
+        },
+        {
+          "name": "NHS: grief after bereavement or loss",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/"
+        },
+        {
+          "name": "WHO: psychological first aid",
+          "url": "https://www.who.int/publications/i/item/9789241548205"
+        }
+      ]
+    }
+  ]
+}

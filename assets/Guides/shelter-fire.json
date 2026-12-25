@@ -1,0 +1,1123 @@
+{
+  "category": {
+    "id": "shelter-fire",
+    "title": "Shelter and fire",
+    "symbol": "tent.fill"
+  },
+  "guides": [
+    {
+      "id": "staying-warm-home",
+      "title": "Stay warm with no heating",
+      "summary": "Live in one small room, close the gaps, wear layers, share heat.",
+      "symbol": "house.fill",
+      "urgent": false,
+      "keywords": [
+        "no heating",
+        "cold house",
+        "freezing at home",
+        "keep warm",
+        "heating broken",
+        "boiler",
+        "blankets",
+        "winter",
+        "power cut cold",
+        "heat a room",
+        "draft"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "Never heat a room with an oven, gas cooker, barbecue, camping stove, generator or car. Carbon monoxide kills people in their sleep."
+        },
+        {
+          "type": "steps",
+          "title": "Make one warm room",
+          "items": [
+            {
+              "text": "Choose a small room on the sunny side, with few outside walls. Move everyone and the pets there."
+            },
+            {
+              "text": "Close all other doors. Put rolled towels at the bottom of doors and windows."
+            },
+            {
+              "text": "Hang blankets or curtains over windows and doors. By day, open curtains to the sun."
+            },
+            {
+              "text": "Put rugs, cardboard or blankets on the floor."
+            },
+            {
+              "text": "Put up a tent or a table with blankets inside the room and sleep in it. Leave a gap for air."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Keep your body warm",
+          "items": [
+            {
+              "text": "Wear several thin loose layers, a hat, socks and gloves. Change damp clothes at once."
+            },
+            {
+              "text": "Move a little every hour. Don't work so hard that you sweat."
+            },
+            {
+              "text": "Eat often and drink warm drinks. Avoid alcohol."
+            },
+            {
+              "text": "Sit and sleep close together under shared blankets."
+            },
+            {
+              "text": "Fill a bottle with hot water, wrap it in cloth and hold it. Close it tightly."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you have a safe heater or fireplace",
+          "items": [
+            {
+              "text": "Use a heater made for indoors, on a flat floor, 1 m (3 ft) from anything that burns."
+            },
+            {
+              "text": "Check that the chimney is open. Open a window a little if the heater burns fuel."
+            },
+            {
+              "text": "Never leave it on when you sleep or go out. Have a smoke alarm and a CO alarm."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Protect the pipes",
+          "items": [
+            {
+              "text": "Open cupboards under sinks and let taps drip a little."
+            },
+            {
+              "text": "House freezing for long: close the main valve and drain the pipes."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Shivering, slurred speech, confusion or a cold belly means hypothermia. Babies and old people get cold fast. A room below 18 °C (64 °F) is already risky for them. If you can't keep them warm, go to a warm public shelter early."
+        }
+      ],
+      "related": [
+        "hypothermia",
+        "sleeping-cold",
+        "winter-storm",
+        "carbon-monoxide",
+        "older-disabled"
+      ],
+      "sources": [
+        {
+          "name": "UK Health Security Agency: staying safe in cold weather",
+          "url": "https://www.gov.uk/government/publications/keep-warm-keep-well-leaflet-gives-advice-on-staying-healthy-in-cold-weather/top-tips-for-keeping-warm-and-well-this-winter"
+        },
+        {
+          "name": "Ready.gov: winter weather",
+          "url": "https://www.ready.gov/winter-weather"
+        },
+        {
+          "name": "US Fire Administration: heating safety",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "CDC: preventing hypothermia",
+          "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+        },
+        {
+          "name": "US National Weather Service: during a winter storm",
+          "url": "https://www.weather.gov/safety/winter-during"
+        }
+      ]
+    },
+    {
+      "id": "staying-cool",
+      "title": "Stay cool without power",
+      "summary": "Block the sun by day, open windows at night, wet your skin, drink often.",
+      "symbol": "fan.fill",
+      "urgent": false,
+      "keywords": [
+        "no air conditioning",
+        "ac broken",
+        "hot house",
+        "heat wave",
+        "cool down",
+        "fan",
+        "too hot to sleep",
+        "summer",
+        "keep cool"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Keep the heat out",
+          "items": [
+            {
+              "text": "Close windows, curtains and shutters on the sunny side in the morning. Shade from outside works best."
+            },
+            {
+              "text": "Open windows on two sides at night and early morning when it is cooler outside than inside."
+            },
+            {
+              "text": "Live on the lowest floor, on the shady side."
+            },
+            {
+              "text": "Switch off lights and machines. Cook outside or eat cold food."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Cool your body",
+          "items": [
+            {
+              "text": "Wet your shirt or skin and sit in moving air."
+            },
+            {
+              "text": "Put wet cloths on the neck and wrists. Put your feet in cool water."
+            },
+            {
+              "text": "Take cool showers or wipe down with a damp cloth."
+            },
+            {
+              "text": "Drink water before you feel thirsty. Avoid alcohol."
+            },
+            {
+              "text": "Wear loose, light clothes. Rest in the hottest part of the day."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Look after others",
+          "items": [
+            {
+              "text": "Check babies, old people and sick people at least twice a day."
+            },
+            {
+              "text": "Never leave a person or pet in a parked car, not even for a few minutes."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Above about 32 °C (90 °F) indoors, a fan alone is not enough. It blows hot air at you. Use water on the skin or go to a cooler building, such as a cooling center, library or basement."
+        },
+        {
+          "type": "warning",
+          "text": "Confused, very hot, stumbling or fainting is heat stroke. Cool them with cold water at once."
+        }
+      ],
+      "related": [
+        "heat-stroke",
+        "extreme-heat",
+        "how-much-water",
+        "older-disabled"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: extreme heat",
+          "url": "https://www.ready.gov/heat"
+        },
+        {
+          "name": "UK Health Security Agency: beat the heat",
+          "url": "https://www.gov.uk/government/publications/beat-the-heat-hot-weather-advice/beat-the-heat-staying-safe-in-hot-weather"
+        },
+        {
+          "name": "CDC NIOSH: heat-related illnesses",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+        }
+      ]
+    },
+    {
+      "id": "start-fire",
+      "title": "Start a fire",
+      "summary": "Collect three sizes of dry wood first. Light the smallest from below.",
+      "symbol": "flame.fill",
+      "urgent": false,
+      "keywords": [
+        "make fire",
+        "start fire",
+        "campfire",
+        "matches",
+        "lighter",
+        "tinder",
+        "kindling",
+        "no matches",
+        "ferro rod",
+        "flint",
+        "magnifying glass",
+        "wood"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Choose the place",
+          "items": [
+            {
+              "text": "Bare soil, sand or rock. Clear a circle 3 m (10 ft) wide of grass and leaves."
+            },
+            {
+              "text": "At least 5 m (15 ft) from tents, trees and low branches. Out of the wind."
+            },
+            {
+              "text": "Have water, sand or a shovel ready."
+            },
+            {
+              "text": "No fire at all in a fire ban, strong wind, or dry grass."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Collect before you light",
+          "items": [
+            {
+              "text": "Tinder, two big handfuls: dry grass, bark strips, paper, dry pine needles, fluff."
+            },
+            {
+              "text": "Kindling, a big armful: dead twigs from match thin to finger thick. They must snap, not bend."
+            },
+            {
+              "text": "Fuel: dead wood from wrist thick to arm thick. Collect twice as much as you think you need."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Build and light it",
+          "items": [
+            {
+              "text": "Put down a flat base of dry sticks or bark if the ground is damp."
+            },
+            {
+              "text": "Put a loose ball of tinder on it."
+            },
+            {
+              "text": "Lean the thinnest twigs around it like a tent. Leave a gap on the side where the wind comes from."
+            },
+            {
+              "text": "Light the tinder low down through the gap. Shield it with your body."
+            },
+            {
+              "text": "Blow softly at the base when it glows."
+            },
+            {
+              "text": "Add finger-thick sticks when the thin ones burn, then bigger wood. Don't choke it."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "No match or lighter",
+          "items": [
+            {
+              "text": "Magnifying glass or binocular lens: focus bright sun to a tiny spot on dry fluff"
+            },
+            {
+              "text": "Battery and fine steel wool: touch both poles. It burns at once"
+            },
+            {
+              "text": "Fire steel: scrape sparks into fluffy tinder"
+            },
+            {
+              "text": "Rubbing sticks needs dry wood and much practice. Don't count on it"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Put it out",
+          "items": [
+            {
+              "text": "Pour water on it. Stir. Pour again."
+            },
+            {
+              "text": "Feel it with the back of your hand. Too hot to touch is too hot to leave."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never use petrol (gasoline) or other fuel to light a fire. The vapor explodes. Never make a fire in a tent, a closed shelter or a room without a chimney."
+        }
+      ],
+      "related": [
+        "fire-wet-weather",
+        "cooking-without-power",
+        "emergency-shelter",
+        "signalling-rescue",
+        "wildfire"
+      ],
+      "sources": [
+        {
+          "name": "Smokey Bear: campfire safety",
+          "url": "https://smokeybear.com/campfire-safety"
+        },
+        {
+          "name": "US National Park Service: ten essentials",
+          "url": "https://www.nps.gov/articles/10essentials.htm"
+        },
+        {
+          "name": "CleverHiker: building fires in harsh conditions",
+          "url": "https://www.cleverhiker.com/tutorials/essential-trail-skills-video-series/episode-10-fire-building-in-harsh-conditions/"
+        }
+      ]
+    },
+    {
+      "id": "fire-wet-weather",
+      "title": "Fire in wet weather",
+      "summary": "Split dead wood. The inside is dry. Shave it thin and start very small.",
+      "symbol": "cloud.rain.fill",
+      "urgent": false,
+      "keywords": [
+        "wet wood",
+        "rain fire",
+        "damp",
+        "fire won't light",
+        "birch bark",
+        "everything wet",
+        "feather stick",
+        "start fire in rain"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Find dry material",
+          "items": [
+            {
+              "text": "Look for dead branches that don't lie on the ground: hung up in trees or under thick evergreens."
+            },
+            {
+              "text": "Cut a wrist-thick dead branch. Touch the cut to your cheek. If the middle feels dry, use it."
+            },
+            {
+              "text": "Split it into quarters. Throw away the wet bark and outer wood."
+            },
+            {
+              "text": "Shave the dry inside into a handful of curls as thin as a match or thinner."
+            },
+            {
+              "text": "Split more into sticks as thin as a pencil. Make two big handfuls."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Good wet-weather tinder",
+          "items": [
+            {
+              "text": "Birch bark. It burns even when damp"
+            },
+            {
+              "text": "Lumps of sticky pine resin or resin-rich wood"
+            },
+            {
+              "text": "Cotton balls with petroleum jelly"
+            },
+            {
+              "text": "Candle stub, rubber strip, snack chips, hand sanitizer with alcohol. Put gel on before lighting, never on a flame"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Light it",
+          "items": [
+            {
+              "text": "Work under a tarp or your jacket. Hold it well above the flames, and take it down if it gets hot."
+            },
+            {
+              "text": "Build a platform of split wood on the wet ground."
+            },
+            {
+              "text": "Start with a small candle stub under the shavings. It gives you minutes, a match gives you seconds."
+            },
+            {
+              "text": "Add dry thin sticks one by one. Wait until each burns."
+            },
+            {
+              "text": "Stand damp wood near the fire to dry. Not touching it."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Take more time to prepare than you think. Most wet fires fail because people light them too early."
+        },
+        {
+          "type": "tip",
+          "text": "Keep a lighter in an inside pocket and a second one in a waterproof bag. A cold lighter works again when you warm it in your hand."
+        },
+        {
+          "type": "warning",
+          "text": "Split wood with the knife held away from your body and hands. A deep cut out here is worse than a cold night."
+        }
+      ],
+      "related": [
+        "start-fire",
+        "emergency-shelter",
+        "hypothermia",
+        "sleeping-cold"
+      ],
+      "sources": [
+        {
+          "name": "Scouting magazine: how to start a fire in the rain",
+          "url": "https://scoutingmagazine.org/2011/01/ground-rules-rainy-day-wisdom/"
+        },
+        {
+          "name": "CleverHiker: building fires in harsh conditions",
+          "url": "https://www.cleverhiker.com/tutorials/essential-trail-skills-video-series/episode-10-fire-building-in-harsh-conditions/"
+        },
+        {
+          "name": "Smokey Bear: campfire safety",
+          "url": "https://smokeybear.com/campfire-safety"
+        }
+      ]
+    },
+    {
+      "id": "emergency-shelter",
+      "title": "Emergency shelter outdoors",
+      "summary": "Get out of wind and wet first. Build small, with a thick bed under you.",
+      "symbol": "tent.2.fill",
+      "urgent": false,
+      "keywords": [
+        "build shelter",
+        "survival shelter",
+        "lean to",
+        "debris hut",
+        "tarp",
+        "night outside",
+        "no tent",
+        "stuck outside",
+        "snow cave",
+        "bivouac",
+        "sleep outside"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Before you build",
+          "items": [
+            {
+              "text": "Put on all dry clothes and a hat now, before you are cold."
+            },
+            {
+              "text": "Start at least 2 hours before dark."
+            },
+            {
+              "text": "Look for ready shelter first: car, building, thick trees, rock overhang."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Choose a spot",
+          "items": [
+            {
+              "text": "Flat, dry, out of the wind"
+            },
+            {
+              "text": "Not in a valley bottom, dry river bed or flood area"
+            },
+            {
+              "text": "No dead trees or loose branches above you, no loose rocks"
+            },
+            {
+              "text": "Not under a lone tree if storms are near"
+            },
+            {
+              "text": "Close to an open place where searchers can see you"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "With a tarp, foil blanket or plastic sheet",
+          "items": [
+            {
+              "text": "Tie a cord between two trees at hip height."
+            },
+            {
+              "text": "Hang the sheet over it like a tent. Low and tight, the closed side to the wind."
+            },
+            {
+              "text": "Hold the edges down with stones or logs."
+            },
+            {
+              "text": "Large trash bag: cut a hole for the face and wear it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "With branches and leaves",
+          "items": [
+            {
+              "text": "Lean a long strong pole from a stump or low fork down to the ground. It should be a little longer than you."
+            },
+            {
+              "text": "Lean sticks close together on both sides. The space should just fit your body."
+            },
+            {
+              "text": "Pile on leaves, grass or evergreen branches, as thick as your arm is long. Start at the bottom so rain runs off."
+            },
+            {
+              "text": "Fill the inside with dry leaves and crawl into them. Close the entrance with a bag or more leaves."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "The ground takes your heat faster than the air. Put at least 15 cm (6 in), pressed down, of dry leaves, branches, a rucksack or a rope under you before you sleep."
+        },
+        {
+          "type": "steps",
+          "title": "In deep snow",
+          "items": [
+            {
+              "text": "Dig a trench or a hole at the foot of a tree, just big enough for you."
+            },
+            {
+              "text": "Line the floor with branches. Cover the top with branches and a sheet."
+            },
+            {
+              "text": "Keep an air hole as wide as your fist open and check it often. Snow can close it. Never burn a stove inside."
+            },
+            {
+              "text": "Take off a layer while digging. Sweat makes you freeze later."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark the shelter with something bright so rescuers see it."
+        }
+      ],
+      "related": [
+        "sleeping-cold",
+        "start-fire",
+        "lost",
+        "signalling-rescue",
+        "hypothermia"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "US National Park Service: ten essentials",
+          "url": "https://www.nps.gov/articles/10essentials.htm"
+        },
+        {
+          "name": "New York State DEC: lost in the woods",
+          "url": "https://extapps.dec.ny.gov/docs/legal_protection_pdf/lostinwoods.pdf"
+        },
+        {
+          "name": "CDC: preventing hypothermia",
+          "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+        },
+        {
+          "name": "US National Weather Service: lightning outdoors",
+          "url": "https://www.weather.gov/safety/lightning-outdoors"
+        }
+      ]
+    },
+    {
+      "id": "sleeping-cold",
+      "title": "Sleep in the cold",
+      "summary": "Put more under you than over you. Go to bed warm, dry and fed.",
+      "symbol": "moon.stars.fill",
+      "urgent": false,
+      "keywords": [
+        "cold night",
+        "sleeping bag",
+        "can't sleep cold",
+        "warm at night",
+        "camping cold",
+        "blanket",
+        "freezing at night",
+        "mat"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Before bed",
+          "items": [
+            {
+              "text": "Put 2 or 3 layers under you: mat, cardboard, branches, clothes, rucksack."
+            },
+            {
+              "text": "Change into dry clothes and dry socks. Wear a hat."
+            },
+            {
+              "text": "Eat something fatty or sweet and drink something warm."
+            },
+            {
+              "text": "Go to the toilet. Then move for a few minutes to warm up. Don't sweat."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In bed",
+          "items": [
+            {
+              "text": "Shake up the sleeping bag so it is thick and loose."
+            },
+            {
+              "text": "Put a hot water bottle, well closed and wrapped in a sock, by your belly or between your thighs."
+            },
+            {
+              "text": "Close the bag around the shoulders, but keep your nose and mouth outside. Breath makes the bag wet."
+            },
+            {
+              "text": "Fill empty space with spare clothes."
+            },
+            {
+              "text": "Sleep back to back or hug, with children in the middle."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you wake up cold",
+          "items": [
+            {
+              "text": "Eat a snack. Tense your muscles again and again for a few minutes."
+            },
+            {
+              "text": "Add insulation under you first."
+            },
+            {
+              "text": "Put on dry clothes. Put feet against another person's belly."
+            },
+            {
+              "text": "Get up and move if you can't stop shivering."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "No alcohol. It feels warm but makes you lose heat. Never sleep with a burning stove, barbecue or heater in a tent, car or closed room."
+        },
+        {
+          "type": "warning",
+          "text": "A baby must not sleep under heavy blankets or between tired adults. Hold the baby skin to skin while an adult stays awake."
+        },
+        {
+          "type": "text",
+          "title": "Can I freeze to death if I fall asleep?",
+          "text": "Healthy, dry and wrapped up, shivering normally wakes you. It is dangerous if you are wet, drunk, injured or exhausted, or if shivering has stopped. Then someone must stay awake with you."
+        }
+      ],
+      "related": [
+        "hypothermia",
+        "staying-warm-home",
+        "emergency-shelter",
+        "frostbite"
+      ],
+      "sources": [
+        {
+          "name": "CDC: preventing hypothermia",
+          "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+        },
+        {
+          "name": "NHS: hypothermia",
+          "url": "https://www.nhs.uk/conditions/hypothermia/"
+        },
+        {
+          "name": "UK Health Security Agency: staying safe in cold weather",
+          "url": "https://www.gov.uk/government/publications/keep-warm-keep-well-leaflet-gives-advice-on-staying-healthy-in-cold-weather/top-tips-for-keeping-warm-and-well-this-winter"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "seal-room",
+      "title": "Seal a room",
+      "summary": "Go in, close everything, turn off the air, tape the gaps.",
+      "symbol": "door.left.hand.closed",
+      "urgent": false,
+      "keywords": [
+        "seal room",
+        "shelter in place",
+        "plastic sheeting",
+        "duct tape",
+        "gas outside",
+        "chemical",
+        "smoke",
+        "safe room",
+        "tape windows",
+        "toxic cloud"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "title": "When to do it",
+          "text": "Officials tell you to shelter from a chemical, or you see a cloud or smell something strange outside and can't get away. For radioactive dust, thick walls matter more than tape."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Bring everyone and pets inside. Close and lock windows and doors."
+            },
+            {
+              "text": "Turn off fans, air conditioning and heating that blow air. Close the fireplace."
+            },
+            {
+              "text": "Go to an inside room with few windows. For chemicals choose the highest floor you can, because heavy gases sink."
+            },
+            {
+              "text": "Take water, radio, phone, medicine, a torch and a bucket."
+            },
+            {
+              "text": "Tape plastic sheets over windows, doors and vents. Make each a little bigger than the opening. Tape the corners first, then the edges."
+            },
+            {
+              "text": "Put a wet towel under the door."
+            },
+            {
+              "text": "Listen to the radio. Leave at once if you are told to."
+            },
+            {
+              "text": "When it is over, open everything, go outside and let fresh air in."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "A sealed room has limited air. Plan about 1 square meter (10 sq ft) of floor per person for up to 5 hours. Don't burn candles, stoves or heaters. Leave if you get a headache, feel dizzy or sleepy."
+        },
+        {
+          "type": "steps",
+          "title": "Prepare now",
+          "items": [
+            {
+              "text": "Cut plastic sheets to size and write the window on each. Keep them with a roll of wide tape and scissors."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Against smoke",
+          "text": "You don't need to tape everything. Choose one room, close it, and run an air cleaner with a HEPA filter. Use a N95 or FFP2 mask if you must go out."
+        }
+      ],
+      "related": [
+        "chemical-release",
+        "nuclear-explosion",
+        "wildfire",
+        "radiation-accident"
+      ],
+      "sources": [
+        {
+          "name": "CDC: shelter in place for a chemical emergency",
+          "url": "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
+        },
+        {
+          "name": "FEMA: how long to stay in a sealed room",
+          "url": "https://www.fema.gov/faq/how-long-remain-shelter-place-room"
+        },
+        {
+          "name": "Ready.gov: shelter",
+          "url": "https://www.ready.gov/shelter"
+        },
+        {
+          "name": "Ready.gov: hazardous materials",
+          "url": "https://www.ready.gov/hazmat"
+        },
+        {
+          "name": "US EPA: create a clean room",
+          "url": "https://www.epa.gov/emergencies-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire"
+        }
+      ]
+    },
+    {
+      "id": "toilet-without-water",
+      "title": "Toilet and hygiene without water",
+      "summary": "Two buckets: one for pee, one for poop. Cover it and wash your hands.",
+      "symbol": "toilet.fill",
+      "urgent": false,
+      "keywords": [
+        "toilet",
+        "no water toilet",
+        "can't flush",
+        "bucket toilet",
+        "sewage",
+        "latrine",
+        "poop",
+        "pee",
+        "hygiene",
+        "wash",
+        "period",
+        "diapers",
+        "smell",
+        "outhouse"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "First check",
+          "items": [
+            {
+              "text": "Sewer works but no tap water: pour a bucket of used water, about 6 liters (1.5 gal), into the bowl in one go."
+            },
+            {
+              "text": "Pipes broken or sewage comes up: don't flush. Use buckets."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Two bucket toilet",
+          "items": [
+            {
+              "text": "Take two strong buckets with lids. Mark one \"pee\" and one \"poop\"."
+            },
+            {
+              "text": "Line the poop bucket with two strong trash bags, one in the other. Put a toilet seat or pool noodle on the rim."
+            },
+            {
+              "text": "After each use, cover it with half a cup of sawdust, dry leaves, ash, shredded paper or cat litter. Close the lid."
+            },
+            {
+              "text": "Change the bag before it is half full. Tie it, and keep it closed, away from food, animals and children."
+            },
+            {
+              "text": "Thin the pee with water and pour it on grass or soil, away from water sources."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Wash your hands",
+          "items": [
+            {
+              "text": "Always after the toilet, before food and before touching a wound. Rub with soap for 20 seconds and rinse with safe water."
+            },
+            {
+              "text": "Make a tap: poke a small hole in a bottle near the bottom. Loosen the cap and water runs. Close it and it stops."
+            },
+            {
+              "text": "No soap and water: rub in hand gel with at least 60% alcohol. It doesn't work well on dirty hands."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Outdoors",
+          "items": [
+            {
+              "text": "Go at least 60 m (200 ft) from water, camp and paths."
+            },
+            {
+              "text": "Dig a hole 15 to 20 cm (6 to 8 in) deep. Cover it with soil when done."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Keep clean with one liter",
+          "items": [
+            {
+              "text": "Wipe face, armpits, groin and feet with a damp cloth and soap, in this order"
+            },
+            {
+              "text": "Change underwear and socks daily. Dry your feet"
+            },
+            {
+              "text": "Brush teeth with safe water only"
+            },
+            {
+              "text": "Change pads or tampons every 4 to 8 hours. Wash cloth pads with soap and dry them in the sun"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never mix bleach with urine, vinegar or other cleaners. It makes poison gas."
+        }
+      ],
+      "related": [
+        "waste-disease",
+        "make-water-safe",
+        "diarrhea-dehydration",
+        "caring-for-sick"
+      ],
+      "sources": [
+        {
+          "name": "Oregon State University: sanitation and waste",
+          "url": "https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management"
+        },
+        {
+          "name": "CDC: personal hygiene in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html"
+        },
+        {
+          "name": "US National Park Service: human waste",
+          "url": "https://www.nps.gov/gaar/planyourvisit/human-waste.htm"
+        },
+        {
+          "name": "WHO/WEDC: excreta disposal in emergencies",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-13-planning-for-excreta-disposal-in-emergencies.pdf"
+        }
+      ]
+    },
+    {
+      "id": "waste-disease",
+      "title": "Waste, pests and disease",
+      "summary": "Keep poop, trash and flies away from food and water. Wash your hands.",
+      "symbol": "trash.fill",
+      "urgent": false,
+      "keywords": [
+        "garbage",
+        "trash",
+        "rats",
+        "flies",
+        "mosquitoes",
+        "disease",
+        "cholera",
+        "sewage",
+        "mold",
+        "mould",
+        "infection",
+        "cleaning",
+        "disinfect",
+        "no garbage collection"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Trash",
+          "items": [
+            {
+              "text": "Sort it: food waste, dry trash, dangerous things."
+            },
+            {
+              "text": "Drain wet food waste, wrap it and keep it in a closed bin outside."
+            },
+            {
+              "text": "Bury food waste at least 30 m (100 ft) from any well or stream if nobody collects it."
+            },
+            {
+              "text": "Press cans flat and store them clean."
+            },
+            {
+              "text": "Don't burn plastic, treated wood or batteries. The smoke is poisonous."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Human waste",
+          "items": [
+            {
+              "text": "Keep it in closed double bags or bury it, at least 30 m (100 ft) from water and downhill from wells."
+            },
+            {
+              "text": "Wear gloves. Wash hands after."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Clean up sewage or flood dirt",
+          "items": [
+            {
+              "text": "Wear rubber boots, gloves and eye protection. Keep children out."
+            },
+            {
+              "text": "Wash the surface with soap and hot water first."
+            },
+            {
+              "text": "Disinfect with 1 cup (240 ml) of plain bleach in 20 liters (5 gal) of water. With 2.5% bleach, use twice as much. Keep it wet for at least 1 minute. Let it air dry."
+            },
+            {
+              "text": "Throw away soaked mattresses, pillows, carpets, toys and food."
+            },
+            {
+              "text": "Dry everything within 24 to 48 hours, or mold grows. Open the windows."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Bleach plus ammonia or acid cleaner makes deadly gas. Use one product only, with fresh air."
+        },
+        {
+          "type": "list",
+          "title": "Pests",
+          "items": [
+            {
+              "text": "Mosquitoes: empty standing water every week. Sleep under a net. Cover arms and legs at dusk."
+            },
+            {
+              "text": "Rats and mice: keep food in metal or glass. Close holes."
+            },
+            {
+              "text": "Flies: cover food and toilets."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Signs that disease is spreading",
+          "items": [
+            {
+              "text": "Several people with diarrhea or fever at once"
+            },
+            {
+              "text": "Keep the sick apart, with their own toilet and cup"
+            },
+            {
+              "text": "Treat all water, and stop one person from both caring for the sick and cooking"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "toilet-without-water",
+        "diarrhea-dehydration",
+        "caring-for-sick",
+        "flood-well-water",
+        "pandemic"
+      ],
+      "sources": [
+        {
+          "name": "Oregon State University: sanitation and waste",
+          "url": "https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management"
+        },
+        {
+          "name": "CDC: keep food safe after an emergency",
+          "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+        },
+        {
+          "name": "US EPA: mold cleanup",
+          "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+        },
+        {
+          "name": "CDC: personal hygiene in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html"
+        },
+        {
+          "name": "WHO: diarrhoeal disease",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2771 @@
+{
+  "category": {
+    "id": "disasters",
+    "title": "Disasters",
+    "symbol": "exclamationmark.triangle.fill"
+  },
+  "guides": [
+    {
+      "id": "first-72-hours",
+      "title": "The first 72 hours",
+      "summary": "Safe place, injuries, water, news, then a plan. In this order.",
+      "symbol": "clock.fill",
+      "urgent": false,
+      "keywords": [
+        "what to do first",
+        "emergency",
+        "disaster",
+        "72 hours",
+        "three days",
+        "end of the world",
+        "apocalypse",
+        "start here",
+        "checklist",
+        "shtf",
+        "help"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "First 10 minutes",
+          "items": [
+            {
+              "text": "Get out of danger: fire, water, gas, falling things."
+            },
+            {
+              "text": "Check yourself, then others. Stop heavy bleeding and start CPR where needed."
+            },
+            {
+              "text": "Put on shoes. Take a light, your phone, medicine and warm clothes."
+            },
+            {
+              "text": "Smell gas or see broken wires? Leave and don't switch anything on or off."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "First hour",
+          "items": [
+            {
+              "text": "Fill bottles, pots and the bathtub while the taps still run."
+            },
+            {
+              "text": "Turn on a radio. Look for official alerts. Write down what you learn and when."
+            },
+            {
+              "text": "Decide: stay or go. Stay if the building is safe. Go if officials say so or danger is close."
+            },
+            {
+              "text": "Send one short text to your family: where you are, that you are OK, what you will do."
+            },
+            {
+              "text": "Switch your phone to Battery Saver."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "First day",
+          "items": [
+            {
+              "text": "Count water, food, medicine, batteries and fuel."
+            },
+            {
+              "text": "Close the fridge and note the time."
+            },
+            {
+              "text": "Make one room the living room, warm or cool."
+            },
+            {
+              "text": "Set up a toilet and a place to wash hands."
+            },
+            {
+              "text": "Knock on your neighbors' doors. Check on old, sick and lonely people."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Days 2 and 3",
+          "items": [
+            {
+              "text": "Drink 2 to 3 liters a day and eat regularly."
+            },
+            {
+              "text": "Sleep in turns if you need a watch."
+            },
+            {
+              "text": "Treat all water you aren't sure about."
+            },
+            {
+              "text": "Listen to news at fixed times, for example every 6 hours. Not all day."
+            },
+            {
+              "text": "Write a plan for the next week: water first, then warmth, food, medicine."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "What you can't be without",
+          "columns": [
+            "Need",
+            "You have about"
+          ],
+          "rows": [
+            [
+              "Air",
+              "3 minutes"
+            ],
+            [
+              "Shelter in extreme cold or heat",
+              "3 hours"
+            ],
+            [
+              "Water",
+              "3 days"
+            ],
+            [
+              "Food",
+              "3 weeks"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "About these numbers",
+          "text": "The \"rule of threes\" is a rough memory aid, not a law. It tells you what to solve first."
+        }
+      ],
+      "related": [
+        "power-outage",
+        "how-much-water",
+        "family-plan",
+        "go-bag",
+        "rumors-scams"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        }
+      ]
+    },
+    {
+      "id": "power-outage",
+      "title": "Power outage",
+      "summary": "Unplug devices, keep the fridge shut, use torches not candles.",
+      "symbol": "bolt.slash.fill",
+      "urgent": false,
+      "keywords": [
+        "blackout",
+        "power cut",
+        "no electricity",
+        "lights out",
+        "grid down",
+        "outage",
+        "load shedding",
+        "no power",
+        "long blackout"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "First 15 minutes",
+          "items": [
+            {
+              "text": "Look outside. Is the whole street dark? If only you, check your fuse box."
+            },
+            {
+              "text": "Switch off the cooker, iron and heaters. Unplug TVs and computers. Power can come back with a surge."
+            },
+            {
+              "text": "Leave one lamp on so you see when it returns."
+            },
+            {
+              "text": "Note the time. Keep fridge and freezer closed."
+            },
+            {
+              "text": "Use torches, not candles. Save phone battery."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "First day",
+          "items": [
+            {
+              "text": "Fill water containers. Pumps may stop, also in high buildings."
+            },
+            {
+              "text": "Get news from a battery or car radio."
+            },
+            {
+              "text": "People who need powered medical devices: use the backup now and call the supplier. Go to a hospital or shelter early if there is no backup."
+            },
+            {
+              "text": "Check on neighbors."
+            },
+            {
+              "text": "Know that these may stop: cash machines, card payments, petrol pumps, lifts, electric gates, traffic lights."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "More than a day",
+          "items": [
+            {
+              "text": "Move into one room. Cook outdoors."
+            },
+            {
+              "text": "Eat fridge food first, then freezer food."
+            },
+            {
+              "text": "Charge phones from a car outdoors, a power bank or a solar panel."
+            },
+            {
+              "text": "Medicine from the fridge: replace it after a day without power, unless the label says it is fine. Don't stop a medicine you need to live."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never run a generator, barbecue or camping stove indoors, in a garage or on a balcony. Keep generators at least 6 m (20 ft) from windows. Carbon monoxide kills more people than the dark."
+        },
+        {
+          "type": "tip",
+          "text": "At a crossing with dead traffic lights, stop and look, even if you have the right of way. Better: don't drive."
+        }
+      ],
+      "related": [
+        "fridge-power-cut",
+        "phone-battery-days",
+        "light-no-electricity",
+        "generator-safety",
+        "staying-warm-home"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        },
+        {
+          "name": "American Red Cross: power outage safety",
+          "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "FDA: safe drug use after a natural disaster",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster"
+        }
+      ]
+    },
+    {
+      "id": "earthquake",
+      "title": "Earthquake",
+      "summary": "Drop, cover, hold on. Stay inside until the shaking stops.",
+      "symbol": "waveform.path.ecg",
+      "urgent": true,
+      "keywords": [
+        "earthquake",
+        "earth quake",
+        "quake",
+        "shaking",
+        "tremor",
+        "aftershock",
+        "building shaking",
+        "trapped",
+        "rubble",
+        "collapsed building",
+        "seismic"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Shaking now: drop, cover, hold on. Call for help only after it stops, and only for injuries, fire or gas."
+        },
+        {
+          "type": "steps",
+          "title": "While it shakes",
+          "items": [
+            {
+              "text": "Drop to your hands and knees."
+            },
+            {
+              "text": "Cover your head and neck. Crawl under a strong table. No table: next to an inside wall, away from windows."
+            },
+            {
+              "text": "Hold on to the table leg and move with it."
+            },
+            {
+              "text": "In bed: stay there, face down, pillow over head and neck."
+            },
+            {
+              "text": "Outside: go to an open place away from buildings, trees and wires."
+            },
+            {
+              "text": "In a car: stop away from bridges and buildings, brake on, stay inside."
+            },
+            {
+              "text": "Wheelchair: lock the wheels, bend forward and cover head and neck."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't run outside and don't stand in a doorway. Most people are hurt by falling things and glass."
+        },
+        {
+          "type": "steps",
+          "title": "When it stops",
+          "items": [
+            {
+              "text": "Expect aftershocks. Drop, cover and hold on each time."
+            },
+            {
+              "text": "Put on strong shoes. Check yourself, then others."
+            },
+            {
+              "text": "Smell gas or hear hissing: get everyone out, no switches, no flames. Close the gas valve on the way if it is easy."
+            },
+            {
+              "text": "Damaged building: go out by the stairs, never the lift, and stay out."
+            },
+            {
+              "text": "Near the sea: go to high ground right away if the shaking was strong or long. Don't wait for a warning."
+            },
+            {
+              "text": "Text instead of calling."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you are trapped",
+          "items": [
+            {
+              "text": "Cover your nose and mouth with cloth. Don't light a match."
+            },
+            {
+              "text": "Move as little as possible."
+            },
+            {
+              "text": "Knock on a pipe or wall, three times, again and again. Use a whistle. Shout only as a last choice, because you breathe in dust."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "tsunami",
+        "gas-leak",
+        "severe-bleeding",
+        "signalling-rescue",
+        "first-72-hours"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: earthquakes",
+          "url": "https://www.ready.gov/earthquakes"
+        },
+        {
+          "name": "Earthquake Country Alliance: drop, cover, hold on",
+          "url": "https://www.earthquakecountry.org/dropcoverholdon/"
+        },
+        {
+          "name": "US National Weather Service: during a tsunami",
+          "url": "https://www.weather.gov/safety/tsunami-during"
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "title": "Flood",
+      "summary": "Go to higher ground now. Never walk or drive through moving water.",
+      "symbol": "water.waves",
+      "urgent": true,
+      "keywords": [
+        "flood",
+        "flooding",
+        "flash flood",
+        "water rising",
+        "river burst",
+        "house flooded",
+        "trapped car water",
+        "storm surge",
+        "dam"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if you are trapped by water. Tell them how many you are and how high you are."
+        },
+        {
+          "type": "steps",
+          "title": "Water is coming",
+          "items": [
+            {
+              "text": "Leave at once if you are told to. Go uphill, away from rivers and drains."
+            },
+            {
+              "text": "Time left: turn off power and gas at the main switches with dry hands and dry feet. Move medicine, papers and water up."
+            },
+            {
+              "text": "Don't walk through moving water. 15 cm (6 in) can knock you down."
+            },
+            {
+              "text": "Don't drive through it. 30 cm (1 ft) can carry a car away. Turn around."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Trapped in a building",
+          "items": [
+            {
+              "text": "Go to the highest floor. Take light, phone, water and warm clothes."
+            },
+            {
+              "text": "Don't go into a closed attic. The water can trap you. Get onto the roof only if you must."
+            },
+            {
+              "text": "Signal from a window with a light or bright cloth."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Your car is in water",
+          "items": [
+            {
+              "text": "Belt off, window open, children first, out through the window. Do it in the first minute."
+            },
+            {
+              "text": "Moving water around you and the car stands firm: stay with it, and climb on the roof if water comes in."
+            },
+            {
+              "text": "If you are swept away: on your back, feet first, and steer to a tree or bank."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Water and electricity: stay out of any room where water covers sockets or cables, or where you hear buzzing."
+        },
+        {
+          "type": "steps",
+          "title": "Afterwards",
+          "items": [
+            {
+              "text": "Go back only when officials say so. Look for cracks, gas smell and loose wires first."
+            },
+            {
+              "text": "Take photos of the damage. Wear boots, gloves and a mask."
+            },
+            {
+              "text": "Throw away food that touched flood water, except undamaged cans. Remove the label, wash them, and put them for 15 minutes in 1 cup (240 ml) of bleach per 20 liters (5 gal) of water. With 2.5% bleach, use twice as much."
+            },
+            {
+              "text": "Don't drink tap or well water until it is declared safe."
+            },
+            {
+              "text": "Dry the house within 24 to 48 hours against mold."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "drowning",
+        "flood-well-water",
+        "evacuate",
+        "waste-disease",
+        "electric-shock"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: floods",
+          "url": "https://www.ready.gov/floods"
+        },
+        {
+          "name": "US National Weather Service: during a flood",
+          "url": "https://www.weather.gov/safety/flood-during"
+        },
+        {
+          "name": "US National Weather Service: turn around, don't drown",
+          "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown"
+        },
+        {
+          "name": "CDC: keep food safe after an emergency",
+          "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+        },
+        {
+          "name": "US EPA: mold cleanup",
+          "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "title": "Hurricane and big storm",
+      "summary": "Leave if told to. Otherwise an inside room on the lowest dry floor.",
+      "symbol": "hurricane",
+      "urgent": true,
+      "keywords": [
+        "hurricane",
+        "typhoon",
+        "cyclone",
+        "storm",
+        "tropical storm",
+        "storm surge",
+        "strong wind",
+        "eye of the storm",
+        "windows",
+        "huricane"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for danger to life. During the peak, rescuers may not be able to come."
+        },
+        {
+          "type": "steps",
+          "title": "Days before",
+          "items": [
+            {
+              "text": "Find out if you live in a zone that must evacuate or that can flood from the sea."
+            },
+            {
+              "text": "Get water, food, medicine, cash and fuel for at least 3 days, better 2 weeks."
+            },
+            {
+              "text": "Cover windows with shutters or 16 mm (⅝ in) plywood. Tape doesn't help."
+            },
+            {
+              "text": "Bring in everything the wind can throw."
+            },
+            {
+              "text": "Charge everything. Fill bathtub and pots. Set the fridge to coldest."
+            },
+            {
+              "text": "Go early if you are told to. Roads fill up."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "During the storm",
+          "items": [
+            {
+              "text": "Stay inside, away from windows and glass doors."
+            },
+            {
+              "text": "Go to a small inside room, closet or hallway on the lowest floor that will not flood."
+            },
+            {
+              "text": "Lie under a strong table or a mattress if parts of the house fail."
+            },
+            {
+              "text": "Water comes in: go up, but not into a closed attic."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Sudden calm can be the eye of the storm. The wind comes back from the other side within minutes. Stay inside until officials say it is over."
+        },
+        {
+          "type": "steps",
+          "title": "After the storm",
+          "items": [
+            {
+              "text": "Don't touch wires or anything wet that touches them. Stay at least 10 m (33 ft) away."
+            },
+            {
+              "text": "Don't walk or drive through water."
+            },
+            {
+              "text": "Keep generators outside, 6 m (20 ft) from windows."
+            },
+            {
+              "text": "Wear strong shoes and gloves to clean up. Take care with chain saws and roofs. Many people are hurt after the storm."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "flood",
+        "tornado",
+        "power-outage",
+        "evacuate",
+        "generator-safety"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: hurricanes",
+          "url": "https://www.ready.gov/hurricanes"
+        },
+        {
+          "name": "US National Weather Service: when a hurricane threatens",
+          "url": "https://www.weather.gov/safety/hurricane-action"
+        },
+        {
+          "name": "US National Weather Service: during a flood",
+          "url": "https://www.weather.gov/safety/flood-during"
+        },
+        {
+          "name": "Manitoba Hydro: downed power lines",
+          "url": "https://hydro.mb.ca/safety/downed_power_lines"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tornado",
+      "title": "Tornado",
+      "summary": "Basement or inside room, lowest floor, no windows. Cover your head.",
+      "symbol": "tornado",
+      "urgent": true,
+      "keywords": [
+        "tornado",
+        "twister",
+        "tornadoe",
+        "funnel cloud",
+        "siren",
+        "wind",
+        "trailer",
+        "mobile home",
+        "basement"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Take cover first. Call your emergency number only when it has passed and someone needs help."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Warning on phone, radio or siren"
+            },
+            {
+              "text": "Turning funnel, or dark, often greenish sky"
+            },
+            {
+              "text": "Loud roar like a train"
+            },
+            {
+              "text": "Cloud of dust and flying pieces near the ground"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a building",
+          "items": [
+            {
+              "text": "Go to the basement or storm shelter."
+            },
+            {
+              "text": "No basement: a small inside room or hallway on the lowest floor. Bathroom or closet is good. No windows, no outside walls."
+            },
+            {
+              "text": "Get under a strong table or a mattress. Cover your head and neck with your arms, a helmet or a blanket."
+            },
+            {
+              "text": "Big halls, gyms and shops are weak. Go to a small inside room or toilet."
+            },
+            {
+              "text": "Stay until the warning ends. There may be more than one."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a mobile home, tent or shed",
+          "items": [
+            {
+              "text": "Leave. Go to a strong building. A mobile home is not safe, even tied down."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a car or outside",
+          "items": [
+            {
+              "text": "Drive to the nearest strong building if you have time."
+            },
+            {
+              "text": "No time: stay in the car, belt on, head below the windows, covered with a blanket or arms. Or lie flat in a ditch lower than the road, away from cars and trees, and cover your head."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never shelter under a bridge. The wind gets stronger there. Don't try to outrun a tornado in traffic."
+        }
+      ],
+      "related": [
+        "hurricane",
+        "severe-bleeding",
+        "building-fire",
+        "thunderstorm"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: tornadoes",
+          "url": "https://www.ready.gov/tornadoes"
+        },
+        {
+          "name": "US National Weather Service: during a tornado",
+          "url": "https://www.weather.gov/safety/tornado-during"
+        }
+      ]
+    },
+    {
+      "id": "wildfire",
+      "title": "Wildfire and smoke",
+      "summary": "Leave early. If trapped, get inside, close up, away from outer walls.",
+      "symbol": "flame.fill",
+      "urgent": true,
+      "keywords": [
+        "wildfire",
+        "bushfire",
+        "forest fire",
+        "wild fire",
+        "smoke",
+        "evacuation",
+        "brush fire",
+        "ash",
+        "embers",
+        "burning",
+        "air quality",
+        "mask"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Leave at once if you are told to or if you feel in danger. Call your emergency number if you are trapped and turn on lights so they find you."
+        },
+        {
+          "type": "steps",
+          "title": "Get ready to leave",
+          "items": [
+            {
+              "text": "Pack car, papers, medicine, water, masks and pets. Park facing the road, keys at hand."
+            },
+            {
+              "text": "Wear long cotton or wool clothes, strong shoes, goggles or glasses. No plastic fabrics."
+            },
+            {
+              "text": "Close all windows and doors. Don't lock them. Leave outside lights on."
+            },
+            {
+              "text": "Move curtains and furniture away from windows. Shut off gas."
+            },
+            {
+              "text": "Know two ways out. Drive with lights on, windows closed, air on recirculate."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Trapped in a house",
+          "items": [
+            {
+              "text": "Stay inside, away from outside walls. Close doors and windows."
+            },
+            {
+              "text": "Fill sinks, tubs and buckets. Put wet towels at gaps."
+            },
+            {
+              "text": "The front passes in minutes. Then go out if the house burns, onto ground that is already black."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Trapped in a car",
+          "items": [
+            {
+              "text": "Stop where little can burn, away from trees. Lights on, engine on, windows and vents closed."
+            },
+            {
+              "text": "Get down below the windows. Cover up with a wool blanket or coat."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Trapped on foot",
+          "items": [
+            {
+              "text": "Go to burnt ground, bare rock, a road or water. Never uphill. Fire runs faster up."
+            },
+            {
+              "text": "Lie face down with feet to the fire, in a ditch if there is one. Cover your skin and breathe near the ground."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Smoke, but no fire nearby",
+          "items": [
+            {
+              "text": "Stay inside with windows closed. Choose one clean room without candles, frying or vacuuming."
+            },
+            {
+              "text": "Run an air cleaner with a HEPA filter."
+            },
+            {
+              "text": "Outside, wear a tight N95 or FFP2 mask. Cloth and surgical masks don't stop fine smoke."
+            },
+            {
+              "text": "Asthma, heart disease, pregnant, old or small: leave the area early."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Before the season: clear leaves, dry grass and wood for 9 m (30 ft) around the house."
+        }
+      ],
+      "related": [
+        "evacuate",
+        "burns",
+        "building-fire",
+        "breathing-trouble",
+        "seal-room"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: wildfires",
+          "url": "https://www.ready.gov/wildfires"
+        },
+        {
+          "name": "US EPA: create a clean room",
+          "url": "https://www.epa.gov/emergencies-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire"
+        },
+        {
+          "name": "Ready.gov: home fires",
+          "url": "https://www.ready.gov/home-fires"
+        }
+      ]
+    },
+    {
+      "id": "extreme-heat",
+      "title": "Heat wave",
+      "summary": "Drink, stay out of the sun, cool your skin, check on old people.",
+      "symbol": "sun.max.fill",
+      "urgent": false,
+      "keywords": [
+        "heat wave",
+        "heatwave",
+        "extreme heat",
+        "hot weather",
+        "heat",
+        "summer",
+        "high temperature",
+        "humid",
+        "heat index"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Every day",
+          "items": [
+            {
+              "text": "Drink before you are thirsty. Water most of the time, with salty food or an electrolyte drink if you sweat a lot."
+            },
+            {
+              "text": "Stay out of the sun in the hottest hours. Do hard work early in the morning."
+            },
+            {
+              "text": "Close curtains and windows by day. Open them at night when it is cooler outside."
+            },
+            {
+              "text": "Spend a few hours a day somewhere cool: library, shop, cooling center."
+            },
+            {
+              "text": "Take cool showers. Wet your clothes."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Take care of",
+          "items": [
+            {
+              "text": "People over 65, babies, pregnant people, sick people, people who work outside"
+            },
+            {
+              "text": "People who take water pills or medicine for heart or mood. Ask a doctor, but don't stop medicine by yourself."
+            },
+            {
+              "text": "Pets. If the ground is too hot for your hand, it burns their paws."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Warning signs",
+          "items": [
+            {
+              "text": "Cramps, heavy sweating, dizzy, headache, sick: rest in a cool place and drink"
+            },
+            {
+              "text": "Confused, collapsing, seizure, very hot: heat stroke. Call for help and cool with cold water now"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never leave a child, old person or animal in a parked car. It becomes deadly within minutes, even with a window open."
+        },
+        {
+          "type": "warning",
+          "text": "Fans don't prevent heat illness above about 32 °C (90 °F) indoors. Use water on the skin or go somewhere cooler."
+        }
+      ],
+      "related": [
+        "heat-stroke",
+        "staying-cool",
+        "how-much-water",
+        "power-outage"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: extreme heat",
+          "url": "https://www.ready.gov/heat"
+        },
+        {
+          "name": "UK Health Security Agency: beat the heat",
+          "url": "https://www.gov.uk/government/publications/beat-the-heat-hot-weather-advice/beat-the-heat-staying-safe-in-hot-weather"
+        },
+        {
+          "name": "US National Weather Service: heat illness",
+          "url": "https://www.weather.gov/safety/heat-illness"
+        },
+        {
+          "name": "CDC NIOSH: heat-related illnesses",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+        }
+      ]
+    },
+    {
+      "id": "winter-storm",
+      "title": "Winter storm",
+      "summary": "Stay inside, heat safely, don't shovel too hard, stay with your car.",
+      "symbol": "wind.snow",
+      "urgent": false,
+      "keywords": [
+        "snow storm",
+        "blizzard",
+        "winter storm",
+        "ice storm",
+        "snowed in",
+        "stuck in snow",
+        "car stuck",
+        "freezing rain",
+        "snowstorm",
+        "whiteout",
+        "cold wave"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Before",
+          "items": [
+            {
+              "text": "Stock food, water, medicine, fuel and batteries for at least 3 days."
+            },
+            {
+              "text": "Put in the car: blankets, shovel, water, snacks, flashlight, sand, jumper cables, bright cloth."
+            },
+            {
+              "text": "Seal gaps. Learn to close the water valve in case a pipe bursts."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "At home",
+          "items": [
+            {
+              "text": "Stay inside. Heat one room. Never heat with an oven, and never use a grill or generator inside."
+            },
+            {
+              "text": "Keep vents and the exhaust pipes of heaters free of snow."
+            },
+            {
+              "text": "Clear snow slowly in small loads, with breaks. Heavy shoveling causes heart attacks."
+            },
+            {
+              "text": "Outside: hat, mittens, layers, dry feet. Go in when you start to shiver."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Stuck in a car",
+          "items": [
+            {
+              "text": "Stay in the car. People die walking for help in a snow storm."
+            },
+            {
+              "text": "Tie a bright cloth to the antenna. Turn the inside light on at night when the engine runs."
+            },
+            {
+              "text": "Clear snow from the exhaust pipe. Do it again and again."
+            },
+            {
+              "text": "Run the engine and heater about 10 minutes every hour. Open a window a little on the side away from the wind."
+            },
+            {
+              "text": "Move arms and legs. Sit close together. Put paper, mats and maps between your clothes."
+            },
+            {
+              "text": "Take turns sleeping."
+            },
+            {
+              "text": "Drink melted snow. Don't eat it cold."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Wind makes cold much more dangerous. At -18 °C (0 °F) with wind of 24 km/h (15 mph), skin loses heat as if it were -28 °C (-19 °F) and can freeze within 30 minutes."
+        }
+      ],
+      "related": [
+        "staying-warm-home",
+        "hypothermia",
+        "frostbite",
+        "carbon-monoxide",
+        "heart-attack"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: winter weather",
+          "url": "https://www.ready.gov/winter-weather"
+        },
+        {
+          "name": "US National Weather Service: during a winter storm",
+          "url": "https://www.weather.gov/safety/winter-during"
+        },
+        {
+          "name": "US National Weather Service: wind chill",
+          "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tsunami",
+      "title": "Tsunami",
+      "summary": "Strong quake or sea pulling back: run to high ground now.",
+      "symbol": "water.waves",
+      "urgent": true,
+      "keywords": [
+        "tsunami",
+        "tidal wave",
+        "sunami",
+        "sea going out",
+        "wave",
+        "coast",
+        "earthquake sea",
+        "beach",
+        "ocean retreats"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Don't wait for a warning or a call. Go first."
+        },
+        {
+          "type": "list",
+          "title": "Natural warnings",
+          "items": [
+            {
+              "text": "An earthquake that is strong or lasts long"
+            },
+            {
+              "text": "The sea rises fast or runs out and shows the bottom"
+            },
+            {
+              "text": "A loud roar from the sea"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "During the shaking: drop, cover, hold on."
+            },
+            {
+              "text": "As soon as it stops, go on foot to high ground: at least 30 m (100 ft) up or 1.6 km (1 mile) inland. Follow evacuation signs."
+            },
+            {
+              "text": "Can't get that far: go to the third floor or higher of a strong concrete building."
+            },
+            {
+              "text": "Leave cars behind if the road is blocked."
+            },
+            {
+              "text": "Stay away from rivers and bridges near the sea."
+            },
+            {
+              "text": "In the water: hold on to something that floats."
+            },
+            {
+              "text": "In a boat at sea: stay in deep water and away from the harbor."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "The first wave is often not the biggest. Danger can last many hours, even days. Stay up until officials say it is safe. Never go to look at it."
+        }
+      ],
+      "related": [
+        "earthquake",
+        "evacuate",
+        "flood",
+        "drowning"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: tsunamis",
+          "url": "https://www.ready.gov/tsunamis"
+        },
+        {
+          "name": "US National Weather Service: during a tsunami",
+          "url": "https://www.weather.gov/safety/tsunami-during"
+        }
+      ]
+    },
+    {
+      "id": "volcano",
+      "title": "Volcano and ash",
+      "summary": "Leave the danger zone. In ash fall stay inside, mask on, eyes covered.",
+      "symbol": "mountain.2.fill",
+      "urgent": false,
+      "keywords": [
+        "volcano",
+        "eruption",
+        "ash",
+        "lava",
+        "ash fall",
+        "volcanic",
+        "lahar",
+        "mud flow",
+        "pyroclastic",
+        "sulfur"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Near the volcano",
+          "items": [
+            {
+              "text": "Leave when you are told to. Lava is slow, but hot gas clouds and mud flows are faster than a car."
+            },
+            {
+              "text": "Stay out of river valleys below the volcano. Look upstream before you cross a bridge."
+            },
+            {
+              "text": "Go away sideways to the wind, not under the ash cloud."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Ash is falling",
+          "items": [
+            {
+              "text": "Go inside. Close windows, doors and vents. Put damp towels at gaps."
+            },
+            {
+              "text": "Outside: tight N95 or FFP2 mask, goggles, long clothes. Glasses instead of contact lenses."
+            },
+            {
+              "text": "Take off outside clothes before you come in. Wash skin and eyes with water."
+            },
+            {
+              "text": "Don't drive. Ash makes roads slippery and kills engines. If you must: slowly, windows closed, air on recirculate."
+            },
+            {
+              "text": "Cover water tanks and take rain pipes off them."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Clean up",
+          "items": [
+            {
+              "text": "Wear a mask and goggles. Wet the ash lightly so it doesn't fly. Too much water makes it like cement."
+            },
+            {
+              "text": "Keep ash out of drains."
+            },
+            {
+              "text": "Wash vegetables. Give pets and farm animals clean feed and water."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Wet ash is very heavy and can break a roof. Going up to clear it is dangerous too: people fall. Leave the building if the roof bends or cracks, and let trained people do the work."
+        }
+      ],
+      "related": [
+        "eye-injury",
+        "breathing-trouble",
+        "evacuate",
+        "landslide",
+        "make-water-safe"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: volcanoes",
+          "url": "https://www.ready.gov/volcanoes"
+        },
+        {
+          "name": "USGS: volcanic ash impacts",
+          "url": "https://volcanoes.usgs.gov/volcanic_ash/"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-explosion",
+      "title": "Nuclear explosion and fallout",
+      "summary": "Flash: drop, cover eyes. Then get inside a big building within 10 minutes.",
+      "symbol": "atom",
+      "urgent": true,
+      "tool": "radiation",
+      "keywords": [
+        "nuclear",
+        "nuke",
+        "atomic bomb",
+        "fallout",
+        "radiation",
+        "bomb",
+        "nuclear war",
+        "missile",
+        "shelter",
+        "blast",
+        "mushroom cloud",
+        "radioactive",
+        "iodine"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Don't call and don't go out for family. Get inside, stay inside, stay tuned."
+        },
+        {
+          "type": "steps",
+          "title": "Bright flash or warning",
+          "items": [
+            {
+              "text": "Don't look at it. Drop face down behind a wall or in a ditch. Hands under the body, eyes closed, mouth a little open."
+            },
+            {
+              "text": "Stay down until the blast wave has passed. It can come many seconds after the flash."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Get inside, within 10 minutes",
+          "items": [
+            {
+              "text": "Fallout starts coming down after about 10 minutes near the blast. It looks like sand, ash or dust."
+            },
+            {
+              "text": "Go into the nearest big building of brick or concrete. Best: the basement or the middle of a middle floor, far from the roof and outside walls. Underground garage or metro is good too."
+            },
+            {
+              "text": "Only a car, tent or wooden shed near? They don't protect. Run to something better if you reach it in a few minutes."
+            },
+            {
+              "text": "Close windows and doors. Turn off fans and air conditioning."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "You were outside: get clean",
+          "items": [
+            {
+              "text": "Take off outer clothes and shoes at the door. That removes up to 90% of the dust."
+            },
+            {
+              "text": "Put them in a bag, far from people."
+            },
+            {
+              "text": "Shower with soap and shampoo, without scrubbing. No conditioner. It glues dust to hair."
+            },
+            {
+              "text": "No shower: wipe hands, face, hair and all bare skin with a damp cloth."
+            },
+            {
+              "text": "Blow your nose, wipe eyelids and ears. Put on clean clothes. Brush pets outside the living room and wash them."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Stay inside",
+          "items": [
+            {
+              "text": "At least 24 hours, unless there is fire, collapse, gas or serious injury, or officials tell you to leave."
+            },
+            {
+              "text": "Listen to a battery radio. Officials will say where to go and which way."
+            },
+            {
+              "text": "Eat and drink what was inside: closed packets, bottles, fridge, cupboards."
+            },
+            {
+              "text": "Drink bottled water first, then the water heater or toilet tank, then the tap.",
+              "detail": "Thirst is a bigger risk than traces of dust. Boiling doesn't remove radioactive dust. Tap water is fine for washing."
+            },
+            {
+              "text": "Children are at school: leave them there. Schools shelter them. Going out harms you both."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fallout fades fast: the 7-10 rule",
+          "columns": [
+            "Time after the explosion",
+            "Radiation left"
+          ],
+          "rows": [
+            [
+              "1 hour",
+              "100%"
+            ],
+            [
+              "7 hours",
+              "10%"
+            ],
+            [
+              "2 days (49 hours)",
+              "1%"
+            ],
+            [
+              "2 weeks",
+              "0.1%"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "What the rule means",
+          "text": "Every time you wait 7 times longer, the radiation falls to one tenth. That is why the first day inside saves the most lives. The table counts from the explosion. Another explosion starts the clock again."
+        },
+        {
+          "type": "warning",
+          "text": "Potassium iodide is not an anti-radiation pill. It protects only the thyroid, and only against radioactive iodine. Take it only if officials tell you to. The shelter matters far more."
+        }
+      ],
+      "related": [
+        "radiation-accident",
+        "seal-room",
+        "burns",
+        "home-water-sources",
+        "war-shelling"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: radiation emergencies",
+          "url": "https://www.ready.gov/radiation"
+        },
+        {
+          "name": "FEMA: nuclear detonation, communicating in the aftermath",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_oet_nuclear-detonation-preparedness-communicating-aftermath_052024.pdf"
+        },
+        {
+          "name": "US planning guidance for response to a nuclear detonation",
+          "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-05/documents/planning-guidance-for-response-to-nuclear-detonation-2-edition-final.pdf"
+        },
+        {
+          "name": "US HHS REMM: nuclear explosions",
+          "url": "https://remm.hhs.gov/nuclearexplosion.htm"
+        },
+        {
+          "name": "CDC: radiation emergencies, get inside",
+          "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html"
+        },
+        {
+          "name": "CDC: self-decontaminate after a radiation emergency",
+          "url": "https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html"
+        },
+        {
+          "name": "UK Health Security Agency: remove radioactive material from skin and clothes",
+          "url": "https://www.gov.uk/government/publications/radiation-emergencies-information-for-the-public/how-to-remove-radioactive-material-from-your-skin-and-clothes-self-decontamination-guidance"
+        },
+        {
+          "name": "CDC: potassium iodide",
+          "url": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+        }
+      ]
+    },
+    {
+      "id": "radiation-accident",
+      "title": "Nuclear plant accident",
+      "summary": "Go in, close up, listen. Take iodine tablets only when you are told to.",
+      "symbol": "atom",
+      "urgent": true,
+      "tool": "radiation",
+      "keywords": [
+        "nuclear power plant",
+        "reactor",
+        "meltdown",
+        "chernobyl",
+        "fukushima",
+        "radiation leak",
+        "potassium iodide",
+        "iodine tablets",
+        "ki",
+        "dirty bomb",
+        "radioactive"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Don't call unless someone is in danger of dying. Follow the radio and official alerts."
+        },
+        {
+          "type": "text",
+          "title": "How it differs",
+          "text": "A power plant can't explode like a nuclear bomb. It can let out radioactive dust for hours or days. You often have time, and officials choose between staying in and leaving."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Go inside. Bring children and pets in."
+            },
+            {
+              "text": "Close windows, doors, fireplace and vents. Turn off fans that bring in outside air."
+            },
+            {
+              "text": "Go to the basement or a middle room."
+            },
+            {
+              "text": "Were you outside? Take off outer clothes, bag them, wash skin and hair."
+            },
+            {
+              "text": "Eat only food that was closed or inside. No food from the garden, no fresh local milk until officials allow it."
+            },
+            {
+              "text": "Leave only when and how you are told. Take papers, medicine and iodine tablets if you were given them."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Potassium iodide (KI), one dose, only when officials say so",
+          "columns": [
+            "Age",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Adults over 18, up to 40",
+              "130 mg"
+            ],
+            [
+              "Pregnant or breastfeeding",
+              "130 mg"
+            ],
+            [
+              "Children 3 to 18 years",
+              "65 mg"
+            ],
+            [
+              "1 month to 3 years",
+              "32 mg"
+            ],
+            [
+              "Under 1 month",
+              "16 mg"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Over 40: take it only if officials say so for your age. The risk of side effects is higher and the benefit small. Don't take it if you are allergic to iodine or have certain thyroid diseases. Teenagers over 68 kg (150 lb) take the adult dose."
+        },
+        {
+          "type": "list",
+          "title": "Good to know about KI",
+          "items": [
+            {
+              "text": "It works best from 24 hours before until 4 hours after breathing in radioactive iodine"
+            },
+            {
+              "text": "One dose protects about 24 hours. Take a second one only if you are told to"
+            },
+            {
+              "text": "It protects only the thyroid, not the rest of the body"
+            },
+            {
+              "text": "Table salt, seaweed and iodine for wounds don't work, and wound iodine is poisonous to drink"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "nuclear-explosion",
+        "seal-room",
+        "evacuate",
+        "family-plan"
+      ],
+      "sources": [
+        {
+          "name": "CDC: potassium iodide",
+          "url": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+        },
+        {
+          "name": "CDC: radiation emergencies, get inside",
+          "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html"
+        },
+        {
+          "name": "CDC: self-decontaminate after a radiation emergency",
+          "url": "https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html"
+        },
+        {
+          "name": "Ready.gov: radiation emergencies",
+          "url": "https://www.ready.gov/radiation"
+        },
+        {
+          "name": "US EPA: protecting yourself from radiation",
+          "url": "https://www.epa.gov/radiation/protecting-yourself-radiation"
+        }
+      ]
+    },
+    {
+      "id": "chemical-release",
+      "title": "Chemical leak or gas cloud",
+      "summary": "Get away sideways to the wind and uphill. Undress, rinse with water.",
+      "symbol": "aqi.medium",
+      "urgent": true,
+      "keywords": [
+        "chemical",
+        "gas cloud",
+        "toxic",
+        "spill",
+        "tanker",
+        "factory",
+        "chlorine",
+        "ammonia",
+        "nerve gas",
+        "tear gas",
+        "chemical attack",
+        "smell",
+        "poison gas",
+        "hazmat"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number from a safe distance. Say what you see and smell."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Cloud, strange smell, burning eyes, coughing"
+            },
+            {
+              "text": "Several people or animals fall ill at the same time"
+            },
+            {
+              "text": "Dead birds, fish or insects"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Outside",
+          "items": [
+            {
+              "text": "Cover mouth and nose with cloth. Move away fast."
+            },
+            {
+              "text": "Go across the wind first, then against it. Go uphill. Don't go into low places, basements or underground stations."
+            },
+            {
+              "text": "Can't get away: go into a building and close everything."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Inside, cloud outside",
+          "items": [
+            {
+              "text": "Close windows and doors. Turn off fans, heating and air conditioning."
+            },
+            {
+              "text": "Go up to an inside room with few windows. Seal the gaps with tape and wet towels."
+            },
+            {
+              "text": "Listen to the radio. When it is over, open everything and go out."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Inside, leak in the building",
+          "items": [
+            {
+              "text": "Get out by the way with the cleanest air. Don't touch switches. Don't stop to collect things."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "It touched you",
+          "items": [
+            {
+              "text": "Take off all clothes at once. Cut off things you would pull over your head."
+            },
+            {
+              "text": "Rinse eyes and skin with lots of water for at least 20 minutes. Use soap on the skin. Don't scrub. Burned skin: rinse for about 1 hour, without soap."
+            },
+            {
+              "text": "Take out contact lenses."
+            },
+            {
+              "text": "Put clothes in a bag, close it, and put it in a second one. Don't touch it again."
+            },
+            {
+              "text": "Get medical care, even for mild signs. Tell them it was a chemical before you go in."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't run in to help someone who has collapsed in a cloud or tank. Many rescuers die this way. Call and wait for people with air tanks."
+        }
+      ],
+      "related": [
+        "seal-room",
+        "eye-injury",
+        "breathing-trouble",
+        "burns",
+        "evacuate"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: hazardous materials",
+          "url": "https://www.ready.gov/hazmat"
+        },
+        {
+          "name": "CDC: shelter in place for a chemical emergency",
+          "url": "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
+        },
+        {
+          "name": "NHS: acid and chemical burns",
+          "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/"
+        }
+      ]
+    },
+    {
+      "id": "pandemic",
+      "title": "Pandemic",
+      "summary": "Clean air, masks, clean hands, distance. Stay home when you are ill.",
+      "symbol": "microbe.fill",
+      "urgent": false,
+      "keywords": [
+        "pandemic",
+        "virus",
+        "epidemic",
+        "flu",
+        "covid",
+        "quarantine",
+        "isolation",
+        "infection",
+        "mask",
+        "outbreak",
+        "plague",
+        "disease",
+        "vaccine"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Protect yourself",
+          "items": [
+            {
+              "text": "Follow official advice. It changes as people learn about the disease."
+            },
+            {
+              "text": "Open windows. Meet outside. Avoid full rooms."
+            },
+            {
+              "text": "Wear a tight N95 or FFP2 mask when you share air with others."
+            },
+            {
+              "text": "Wash hands for 20 seconds with soap, or use hand gel with at least 60% alcohol."
+            },
+            {
+              "text": "Keep your distance from people who cough."
+            },
+            {
+              "text": "Get vaccinated when you can."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Someone at home is ill",
+          "items": [
+            {
+              "text": "Give them their own room with an open window, and their own toilet if possible."
+            },
+            {
+              "text": "One healthy person cares for them. Both wear masks in the room."
+            },
+            {
+              "text": "Wash hands every time you leave the room."
+            },
+            {
+              "text": "Don't share cups, towels or bedding. Clean handles, taps and switches daily."
+            },
+            {
+              "text": "Put trash in a closed bag."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Supplies for 2 weeks or more",
+          "items": [
+            {
+              "text": "Food, water, prescription medicine, pain and fever medicine"
+            },
+            {
+              "text": "Masks, soap, hand gel, thermometer, trash bags, bleach"
+            },
+            {
+              "text": "Books, games, a way to call friends"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Get medical help for",
+          "items": [
+            {
+              "text": "Trouble breathing, blue or gray lips"
+            },
+            {
+              "text": "Chest pain"
+            },
+            {
+              "text": "New confusion or can't stay awake"
+            },
+            {
+              "text": "No urine for many hours, or signs of getting worse after getting better"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Be careful with miracle cures. Never drink bleach or take animal medicine. Ask: which health authority says so?"
+        }
+      ],
+      "related": [
+        "caring-for-sick",
+        "rumors-scams",
+        "medicines-basics",
+        "waste-disease"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: pandemics",
+          "url": "https://www.ready.gov/pandemic"
+        },
+        {
+          "name": "CDC: personal hygiene in an emergency",
+          "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html"
+        },
+        {
+          "name": "NHS: high temperature in adults",
+          "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+        }
+      ]
+    },
+    {
+      "id": "war-shelling",
+      "title": "War and shelling",
+      "summary": "Get below ground or behind two walls. Outside, lie flat in a ditch.",
+      "symbol": "shield.fill",
+      "urgent": true,
+      "keywords": [
+        "war",
+        "bombing",
+        "shelling",
+        "air raid",
+        "siren",
+        "missile",
+        "drone",
+        "explosion",
+        "shooting",
+        "rocket",
+        "mine",
+        "unexploded",
+        "grenade",
+        "invasion",
+        "conflict",
+        "artillery"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call for help only from a covered place, after the explosions stop."
+        },
+        {
+          "type": "steps",
+          "title": "Air raid siren",
+          "items": [
+            {
+              "text": "Go to a shelter, basement or underground station at once. Take your go-bag."
+            },
+            {
+              "text": "No shelter near: put two walls between you and the outside. The first wall takes the blast, the second stops the pieces. A hallway or bathroom without windows is best."
+            },
+            {
+              "text": "Sit on the floor against the inner wall. Stay out of lifts and away from glass."
+            },
+            {
+              "text": "Open the shelter door only after the all clear."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Explosions while you are outside",
+          "items": [
+            {
+              "text": "Fall flat at once. Use a ditch, a hole or a curb."
+            },
+            {
+              "text": "Cover your head with your hands. Open your mouth a little and don't press your belly hard to the ground."
+            },
+            {
+              "text": "After a blast, use the pause to move to better cover in short runs."
+            },
+            {
+              "text": "Stay away from cars, glass walls, petrol stations and building entrances."
+            },
+            {
+              "text": "In a car or bus: stop, get out, run away from the road and lie down."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Shooting nearby",
+          "items": [
+            {
+              "text": "Lie down behind something thick: concrete wall, engine block, tree trunk. Wood and car doors don't stop bullets."
+            },
+            {
+              "text": "Crawl away from windows. Turn off lights."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Prepare a home",
+          "items": [
+            {
+              "text": "Tape doesn't stop glass. Put mattresses or shelves in front of windows. Sleep away from them."
+            },
+            {
+              "text": "Keep water, shoes, torch, first aid kit and papers by the bed."
+            },
+            {
+              "text": "Agree where the family goes if a siren sounds."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never touch anything that looks like a bomb, shell, mine or strange toy. Stop, don't move it, go back in your own footprints, mark the place from afar and report it. Stay on hard roads others use."
+        },
+        {
+          "type": "list",
+          "title": "Stay safer among armed people",
+          "items": [
+            {
+              "text": "Hands visible, move slowly, do what you are told"
+            },
+            {
+              "text": "Don't film soldiers or posts, and don't wear army clothes"
+            },
+            {
+              "text": "Carry identity papers. Write name, blood group and a contact on a child's clothes"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "nuclear-explosion",
+        "evacuate",
+        "go-bag",
+        "chest-wound"
+      ],
+      "sources": [
+        {
+          "name": "Chernivtsi National University: bombing and shelling",
+          "url": "https://www.chnu.edu.ua/en/university/the-important/security-in-a-time-of-war/bombing-and-shelling/"
+        },
+        {
+          "name": "Ukrainian Red Cross: mine and explosive risks",
+          "url": "https://redcross.org.ua/en/uncategorized/2024/06/79369/"
+        },
+        {
+          "name": "Ready.gov: explosions",
+          "url": "https://www.ready.gov/explosions"
+        }
+      ]
+    },
+    {
+      "id": "civil-unrest",
+      "title": "Riots and unrest",
+      "summary": "Leave the area early and calmly. At home, stay in and stay quiet.",
+      "symbol": "person.3.fill",
+      "urgent": false,
+      "keywords": [
+        "riot",
+        "civil unrest",
+        "protest",
+        "looting",
+        "mob",
+        "crowd",
+        "crush",
+        "stampede",
+        "police",
+        "curfew",
+        "martial law",
+        "violence",
+        "tear gas"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "You are outside",
+          "items": [
+            {
+              "text": "Leave as soon as the mood changes. Don't watch, film or argue."
+            },
+            {
+              "text": "Walk, don't run. Move to the edge of the crowd, then into a side street or open shop."
+            },
+            {
+              "text": "Avoid police lines, both sides, squares and bridges."
+            },
+            {
+              "text": "Keep hands free, phone away, jacket plain."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a tight crowd",
+          "items": [
+            {
+              "text": "Stay on your feet. Hold your arms in front of your chest to keep room to breathe."
+            },
+            {
+              "text": "Move with the crowd and sideways, step by step, to the edge. Don't push against it."
+            },
+            {
+              "text": "Drop something? Leave it."
+            },
+            {
+              "text": "You fall: curl up on your side, protect your head, and get up as soon as you can."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Tear gas or pepper spray",
+          "items": [
+            {
+              "text": "Move to fresh air against the wind. Don't rub."
+            },
+            {
+              "text": "Rinse your eyes with lots of clean water. Take out contact lenses."
+            },
+            {
+              "text": "Take off outer clothes. Wash skin with soap and water."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "In a car",
+          "items": [
+            {
+              "text": "Turn away before you reach the crowd. Lock doors, close windows."
+            },
+            {
+              "text": "Can't get through: leave the car and walk away."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "At home",
+          "items": [
+            {
+              "text": "Lock doors and close curtains. Stay away from windows on the street side."
+            },
+            {
+              "text": "Keep a radio on. Follow a curfew."
+            },
+            {
+              "text": "Fill water, charge phones, keep shoes and go-bag ready."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Things can be replaced. Don't fight for a shop, a car or a bag."
+        }
+      ],
+      "related": [
+        "home-security",
+        "evacuate",
+        "eye-injury",
+        "rumors-scams"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus: eye emergencies",
+          "url": "https://medlineplus.gov/ency/article/000054.htm"
+        },
+        {
+          "name": "Ready.gov: shelter",
+          "url": "https://www.ready.gov/shelter"
+        },
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        }
+      ]
+    },
+    {
+      "id": "internet-outage",
+      "title": "Internet or cyber outage",
+      "summary": "Use cash, radio and paper. Change passwords only from a clean device.",
+      "symbol": "network.slash",
+      "urgent": false,
+      "keywords": [
+        "internet down",
+        "no internet",
+        "cyberattack",
+        "cyber attack",
+        "hacked",
+        "network down",
+        "no wifi",
+        "bank down",
+        "ransomware",
+        "communication outage",
+        "no signal"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Find out what is down",
+          "items": [
+            {
+              "text": "Restart your router. Try mobile data, then a neighbor's network."
+            },
+            {
+              "text": "Turn on a radio. A big outage will be in the news."
+            },
+            {
+              "text": "Try a phone call and a text. They can work when the internet doesn't."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Live without it",
+          "items": [
+            {
+              "text": "Pay with cash. Keep small notes and coins."
+            },
+            {
+              "text": "Use maps, guides and language packs already on your phone."
+            },
+            {
+              "text": "Agree with family: where we meet and at what time, if nothing works."
+            },
+            {
+              "text": "Write down important phone numbers. Phones die too."
+            },
+            {
+              "text": "Expect trouble with cards, fuel, trains, doctors and pharmacies. Fetch medicine early."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you think you were hacked",
+          "items": [
+            {
+              "text": "Disconnect the device from Wi-Fi."
+            },
+            {
+              "text": "Use a different, clean device to change passwords. Start with e-mail, then bank."
+            },
+            {
+              "text": "Turn on two-step login."
+            },
+            {
+              "text": "Call your bank on the number printed on your card."
+            },
+            {
+              "text": "Report it to the police or your national cyber center."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Scammers use every outage. Don't tap links in messages about payments, refunds or \"restoring your account\". Never tell anyone a code you got by text."
+        },
+        {
+          "type": "tip",
+          "text": "Prepare today: download offline maps and reference books, keep a paper list of contacts, and back up photos and papers to a drive that is not plugged in."
+        }
+      ],
+      "related": [
+        "talking-no-network",
+        "radio-basics",
+        "save-documents",
+        "rumors-scams",
+        "power-outage"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: cybersecurity",
+          "url": "https://www.ready.gov/cybersecurity"
+        },
+        {
+          "name": "UK NCSC: phishing and scams",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        }
+      ]
+    },
+    {
+      "id": "solar-storm",
+      "title": "Solar storm",
+      "summary": "It hurts grids and satellites, not you. Prepare for a long power cut.",
+      "symbol": "sun.dust.fill",
+      "urgent": false,
+      "keywords": [
+        "solar storm",
+        "solar flare",
+        "geomagnetic storm",
+        "emp",
+        "carrington",
+        "aurora",
+        "space weather",
+        "northern lights",
+        "sun storm",
+        "cme"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "title": "What it does",
+          "text": "A big burst from the sun disturbs Earth's magnetic field. It can push strong currents into long power lines, confuse GPS and block shortwave radio. The strongest class, G5, can make parts of the power grid collapse."
+        },
+        {
+          "type": "list",
+          "title": "What it doesn't do",
+          "items": [
+            {
+              "text": "It doesn't hurt people on the ground. The air protects us"
+            },
+            {
+              "text": "It doesn't burn phones, cars or watches. Small things are too short to pick up much current"
+            },
+            {
+              "text": "It doesn't last forever. The storm itself takes hours to a few days. Repairs to the grid could take much longer"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "A warning is out",
+          "items": [
+            {
+              "text": "You usually have about 1 to 3 days for the main cloud. Charge phones, power banks and radios."
+            },
+            {
+              "text": "Fill water containers and the car. Get cash and medicine."
+            },
+            {
+              "text": "Print or download maps. Don't rely on GPS alone."
+            },
+            {
+              "text": "Put off flights over the poles and anything that needs exact GPS."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When it hits",
+          "items": [
+            {
+              "text": "Unplug sensitive electronics. Power can fail and come back with a surge."
+            },
+            {
+              "text": "Switch off what you don't need. It helps the grid."
+            },
+            {
+              "text": "Expect GPS to be wrong and shortwave to be silent for hours, up to 1 or 2 days."
+            },
+            {
+              "text": "Look at the sky away from city light. You may see the aurora far from the poles."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "And an EMP?",
+          "text": "The pulse from a nuclear explosion high above Earth is a different thing. It can damage electronics. Nobody can say exactly how much. The useful preparation is the same: water, food, light, cash and paper."
+        }
+      ],
+      "related": [
+        "power-outage",
+        "internet-outage",
+        "radio-basics",
+        "find-north-stars"
+      ],
+      "sources": [
+        {
+          "name": "NOAA Space Weather Prediction Center: impacts",
+          "url": "https://www.spaceweather.gov/impacts"
+        },
+        {
+          "name": "NOAA space weather scales",
+          "url": "https://www.spaceweather.gov/noaa-scales-explanation"
+        },
+        {
+          "name": "Ready.gov: space weather",
+          "url": "https://www.ready.gov/space-weather"
+        }
+      ]
+    },
+    {
+      "id": "gas-leak",
+      "title": "Gas leak at home",
+      "summary": "Smell gas: no switches, no flames, everyone out, call from outside.",
+      "symbol": "flame.fill",
+      "urgent": true,
+      "keywords": [
+        "gas leak",
+        "smell gas",
+        "rotten eggs",
+        "gas smell",
+        "natural gas",
+        "propane",
+        "hissing",
+        "pipe",
+        "explosion",
+        "stove left on"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Go out first. Then call your gas emergency line or your emergency number from a safe distance."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Don't touch any light switch, plug, doorbell or phone inside. A tiny spark is enough."
+            },
+            {
+              "text": "Put out cigarettes and flames."
+            },
+            {
+              "text": "Get everyone and pets out. Knock on doors, don't ring bells."
+            },
+            {
+              "text": "Leave doors open behind you. Open windows only if they are on your way."
+            },
+            {
+              "text": "Close the gas valve only if it is easy to reach on your way and you know how."
+            },
+            {
+              "text": "Go far from the building, upwind. Call from there."
+            },
+            {
+              "text": "Don't go back in until the gas company says it is safe."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Smell of rotten eggs. The company adds it, because gas has no smell"
+            },
+            {
+              "text": "Hissing near a pipe or appliance"
+            },
+            {
+              "text": "Dust blowing, bubbles in puddles, or dead plants over a pipe outside"
+            },
+            {
+              "text": "Dizzy, headache, sick"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Just the stove?",
+          "text": "A burner that was left on for a moment, with only a weak smell: turn it off, open the windows, use no switches and leave until the smell is gone. Smell comes back or is strong: get out and call."
+        },
+        {
+          "type": "warning",
+          "text": "After an earthquake or flood, don't light anything until you are sure there is no gas. If you closed the main gas valve, only a professional should open it again."
+        },
+        {
+          "type": "tip",
+          "text": "Learn today where your gas valve is and keep the tool next to it."
+        }
+      ],
+      "related": [
+        "carbon-monoxide",
+        "building-fire",
+        "earthquake",
+        "burns"
+      ],
+      "sources": [
+        {
+          "name": "State of Connecticut: if you smell natural gas",
+          "url": "https://portal.ct.gov/PURA/Gas-Pipeline-Safety/What-To-Do-If--You-Smell-Natural-Gas"
+        },
+        {
+          "name": "UK HSE: domestic gas questions",
+          "url": "https://www.hse.gov.uk/gas/domestic/faqs.htm"
+        },
+        {
+          "name": "Ready.gov: earthquakes",
+          "url": "https://www.ready.gov/earthquakes"
+        }
+      ]
+    },
+    {
+      "id": "building-fire",
+      "title": "Building on fire",
+      "summary": "Get out low and fast, close doors, stay out, call from outside.",
+      "symbol": "smoke.fill",
+      "urgent": true,
+      "keywords": [
+        "fire",
+        "house fire",
+        "building fire",
+        "smoke",
+        "trapped by fire",
+        "apartment",
+        "burning",
+        "extinguisher",
+        "smoke alarm",
+        "escape",
+        "pan fire",
+        "oil fire"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get out, then call your emergency number. You may have less than 2 minutes."
+        },
+        {
+          "type": "steps",
+          "title": "Get out",
+          "items": [
+            {
+              "text": "Shout \"Fire!\" and wake everyone. Leave everything."
+            },
+            {
+              "text": "Stay low under the smoke. Crawl."
+            },
+            {
+              "text": "Before you open a door, feel it with the back of your hand. Hot: use another way."
+            },
+            {
+              "text": "Close every door behind you. It slows down fire and smoke."
+            },
+            {
+              "text": "Use stairs, never the lift."
+            },
+            {
+              "text": "Meet at your agreed place and count people."
+            },
+            {
+              "text": "Never go back in. Tell firefighters who is missing."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Trapped",
+          "items": [
+            {
+              "text": "Close the door. Put wet cloth at the gap and over vents."
+            },
+            {
+              "text": "Go to a window. Open it a little if there is no smoke outside. Wave a cloth or light."
+            },
+            {
+              "text": "Call and say exactly which room you are in."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Clothes on fire",
+          "items": [
+            {
+              "text": "Stop, drop, cover your face, roll over and over. Then cool the burn with water for 20 minutes."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Small fire, just started",
+          "items": [
+            {
+              "text": "Fight it only if it is smaller than a waste bin, everyone is leaving, someone called, and the exit is behind you."
+            },
+            {
+              "text": "Extinguisher: pull the pin, aim at the base, squeeze, sweep from side to side."
+            },
+            {
+              "text": "Pan on fire: turn off the heat, slide a lid over it, leave it. Never use water on burning oil."
+            },
+            {
+              "text": "Electric fire: cut the power. No water."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Smoke kills more people than flames. A few breaths can make you pass out."
+        },
+        {
+          "type": "tip",
+          "text": "Smoke alarm on every floor and in every bedroom. Test it every month. Know two ways out of each room and practice twice a year."
+        }
+      ],
+      "related": [
+        "burns",
+        "carbon-monoxide",
+        "gas-leak",
+        "cpr-adult",
+        "light-no-electricity"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: home fires",
+          "url": "https://www.ready.gov/home-fires"
+        },
+        {
+          "name": "US Fire Administration: escape plans",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+        }
+      ]
+    },
+    {
+      "id": "landslide",
+      "title": "Landslide and mudflow",
+      "summary": "Move sideways out of its path, uphill. Don't try to outrun it.",
+      "symbol": "mountain.2.fill",
+      "urgent": true,
+      "keywords": [
+        "landslide",
+        "mudslide",
+        "mud flow",
+        "debris flow",
+        "land slide",
+        "slope",
+        "avalanche",
+        "rocks falling",
+        "hill collapse",
+        "mudslides"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number when you are safe. Warn neighbors."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "New cracks in ground, walls or road"
+            },
+            {
+              "text": "Trees, poles or fences that lean"
+            },
+            {
+              "text": "Doors and windows that suddenly stick"
+            },
+            {
+              "text": "Stream suddenly muddy, or water level drops during rain"
+            },
+            {
+              "text": "Rumbling that gets louder, trees cracking, stones knocking"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Danger is near",
+          "items": [
+            {
+              "text": "Leave early in heavy rain if you live below a steep or burnt slope. Many slides come at night, so stay awake."
+            },
+            {
+              "text": "Get out of the path: go sideways and up, away from the valley and stream."
+            },
+            {
+              "text": "Don't cross a bridge if mud is coming down."
+            },
+            {
+              "text": "In a car: watch for broken road, mud and fallen rocks. Turn back."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "No time to get away",
+          "items": [
+            {
+              "text": "Inside: go to the highest floor, on the side away from the slope. Get under a strong table."
+            },
+            {
+              "text": "Outside: get behind something solid. Curl up tight and protect your head."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Afterwards",
+          "items": [
+            {
+              "text": "Stay away. More slides can follow."
+            },
+            {
+              "text": "Look for injured people from the edge. Don't step into the slide."
+            },
+            {
+              "text": "Report broken gas, power and water lines."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "flood",
+        "evacuate",
+        "volcano",
+        "signalling-rescue"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: landslides and debris flow",
+          "url": "https://www.ready.gov/landslides-debris-flow"
+        }
+      ]
+    },
+    {
+      "id": "thunderstorm",
+      "title": "Thunderstorm and lightning",
+      "summary": "Hear thunder? Get into a building or hard-top car. Wait 30 minutes.",
+      "symbol": "cloud.bolt.rain.fill",
+      "urgent": false,
+      "tool": "lightning",
+      "keywords": [
+        "lightning",
+        "thunder",
+        "thunderstorm",
+        "storm",
+        "lightening",
+        "struck",
+        "hail",
+        "tent storm",
+        "golf",
+        "hiking storm"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Outside",
+          "items": [
+            {
+              "text": "Go into a real building or a car with a metal roof at the first thunder."
+            },
+            {
+              "text": "Shed, tent, bus stop, open car or tree don't protect you."
+            },
+            {
+              "text": "Wait until 30 minutes after the last thunder."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "No shelter",
+          "items": [
+            {
+              "text": "Get down from peaks, ridges and open fields."
+            },
+            {
+              "text": "Leave water, boats and beaches."
+            },
+            {
+              "text": "Stay away from single trees, poles, wire fences and metal things."
+            },
+            {
+              "text": "In a forest, stay near low trees."
+            },
+            {
+              "text": "In a group, spread out so that one strike doesn't hit all."
+            },
+            {
+              "text": "Keep moving to shelter. Don't lie flat."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Crouching doesn't make you safe. It is only a last choice when you can't reach any shelter. Being inside is what saves you."
+        },
+        {
+          "type": "steps",
+          "title": "Inside",
+          "items": [
+            {
+              "text": "Don't touch plugged-in devices, corded phones, or concrete walls and floors."
+            },
+            {
+              "text": "Don't shower, bathe or wash dishes. Lightning runs through pipes."
+            },
+            {
+              "text": "Stay away from windows, doors and the porch."
+            },
+            {
+              "text": "Pull plugs before the storm, not during it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Someone was hit",
+          "items": [
+            {
+              "text": "Touch them. They carry no charge."
+            },
+            {
+              "text": "Not breathing normally: start CPR at once and call for help. Many survive."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "How far away?",
+          "items": [
+            {
+              "text": "Count the seconds from flash to thunder. 3 seconds is about 1 km. 5 seconds is about 1 mile"
+            },
+            {
+              "text": "If you can hear thunder, you are close enough to be hit"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "electric-shock",
+        "cpr-adult",
+        "flood",
+        "tornado",
+        "distance-daylight"
+      ],
+      "sources": [
+        {
+          "name": "US National Weather Service: lightning outdoors",
+          "url": "https://www.weather.gov/safety/lightning-outdoors"
+        },
+        {
+          "name": "US National Weather Service: lightning indoors",
+          "url": "https://www.weather.gov/safety/lightning-indoors"
+        },
+        {
+          "name": "US National Weather Service: lightning myths",
+          "url": "https://www.weather.gov/safety/lightning-myths"
+        },
+        {
+          "name": "US National Weather Service: thunder",
+          "url": "https://www.weather.gov/safety/lightning-science-thunder"
+        },
+        {
+          "name": "Ready.gov: thunderstorms and lightning",
+          "url": "https://www.ready.gov/thunderstorms-lightning"
+        }
+      ]
+    }
+  ]
+}

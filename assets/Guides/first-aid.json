@@ -1,0 +1,3756 @@
+{
+  "category": {
+    "id": "first-aid",
+    "title": "First aid",
+    "symbol": "cross.case.fill"
+  },
+  "guides": [
+    {
+      "id": "cpr-adult",
+      "title": "CPR for an adult",
+      "summary": "Not responding and not breathing normally: push hard and fast on the chest.",
+      "symbol": "heart.fill",
+      "urgent": true,
+      "tool": "cpr",
+      "keywords": [
+        "cpr",
+        "not breathing",
+        "no pulse",
+        "heart stopped",
+        "cardiac arrest",
+        "collapsed",
+        "unconscious",
+        "unresponsive",
+        "dead",
+        "resuscitation",
+        "chest compressions",
+        "defibrillator",
+        "aed",
+        "gasping",
+        "heart atack"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number now and put the phone on speaker. Send someone else for a defibrillator (AED)."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Shake their shoulders and shout.",
+              "detail": "No answer means they are unresponsive. Call for help before you do anything else."
+            },
+            {
+              "text": "Tilt the head back and lift the chin. Look, listen and feel for breathing for up to 10 seconds.",
+              "detail": "Gasping, snoring or slow heavy breaths are not normal breathing. Treat them as not breathing. A short fit can also happen when the heart stops."
+            },
+            {
+              "text": "Lay them flat on their back. Kneel beside the chest.",
+              "detail": "Start on a firm surface if they are already on one. If they are in bed and you can't move them quickly, start there and push deeper."
+            },
+            {
+              "text": "Put the heel of one hand in the center of the chest, on the lower half of the breastbone. Put your other hand on top."
+            },
+            {
+              "text": "Lock your arms straight. Push down 5 to 6 cm (2 to 2.4 in).",
+              "detail": "Let the chest come fully back up after every push. Don't lean on it."
+            },
+            {
+              "text": "Push 100 to 120 times a minute. That is about 2 pushes a second."
+            },
+            {
+              "text": "If you know how, give 2 breaths after every 30 pushes.",
+              "detail": "Tilt the head, lift the chin, pinch the nose, seal your mouth over theirs. Blow for 1 second until the chest rises. If 2 tries don't work, go back to pushing."
+            },
+            {
+              "text": "If you can't or don't want to give breaths, just keep pushing without stopping."
+            },
+            {
+              "text": "Swap with someone every 1 to 2 minutes if you can. Keep the gap as short as possible."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When the AED arrives",
+          "items": [
+            {
+              "text": "Turn it on and do what the voice says."
+            },
+            {
+              "text": "Stick the pads on the bare chest as the pictures show.",
+              "detail": "Dry a wet chest first."
+            },
+            {
+              "text": "Make sure nobody touches the person while it checks the heart or gives a shock."
+            },
+            {
+              "text": "Start pushing again straight after the shock."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Stop only when",
+          "items": [
+            {
+              "text": "The person starts breathing normally, moves or opens their eyes."
+            },
+            {
+              "text": "Trained help takes over."
+            },
+            {
+              "text": "You are too exhausted to go on."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "If you are not sure whether they are breathing normally, start CPR. Doing CPR on someone who didn't need it rarely causes serious harm. Waiting can kill."
+        },
+        {
+          "type": "text",
+          "title": "If help is not coming",
+          "text": "Without a defibrillator and hospital care, CPR alone rarely restarts a heart. It works best after drowning, choking, lightning or severe cold, so keep going longer in those cases. Stopping because you are exhausted is not a failure."
+        }
+      ],
+      "related": [
+        "cpr-child",
+        "drowning",
+        "recovery-position",
+        "heart-attack",
+        "choking",
+        "electric-shock"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: adult basic life support",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+        },
+        {
+          "name": "St John Ambulance: CPR for adults",
+          "url": "https://www.sja.org.uk/first-aid-advice/cpr/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "cpr-child",
+      "title": "CPR for a child or baby",
+      "summary": "Give 5 breaths first, then 30 pushes and 2 breaths. Keep going.",
+      "symbol": "figure.and.child.holdinghands",
+      "urgent": true,
+      "tool": "cpr",
+      "keywords": [
+        "baby not breathing",
+        "child not breathing",
+        "infant cpr",
+        "newborn",
+        "toddler",
+        "baby blue",
+        "limp baby",
+        "child unconscious",
+        "cot death",
+        "resuscitate",
+        "kid collapsed",
+        "rescue breaths"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number on speaker. If you are alone with no phone, do 1 minute of CPR first, then go for help. Carry a baby or small child with you."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Tap them and call their name. For a baby, flick the sole of the foot."
+            },
+            {
+              "text": "Open the airway.",
+              "detail": "Baby under 1: keep the head level, not tipped back, and lift the chin. Child: tilt the head back gently and lift the chin."
+            },
+            {
+              "text": "Check for normal breathing for up to 10 seconds. Gasps don't count."
+            },
+            {
+              "text": "Remove anything you can clearly see in the mouth.",
+              "detail": "Never sweep blindly with your finger. It can push the object deeper."
+            },
+            {
+              "text": "Give 5 breaths, 1 second each. Watch the chest rise.",
+              "detail": "Baby: cover the mouth and nose with your mouth. Child: pinch the nose and cover the mouth. If the chest doesn't rise, move the head slightly and try again."
+            },
+            {
+              "text": "No movement, coughing or normal breathing: push on the chest 30 times. Push on the lower half of the breastbone.",
+              "detail": "Baby: both thumbs side by side, hands wrapped around the chest. If you can't reach around, use the heel of one hand. Child: one hand, or two for a bigger child."
+            },
+            {
+              "text": "Push down at least one third of the chest depth, 100 to 120 times a minute.",
+              "detail": "About 4 cm (1.6 in) for a baby and 5 cm (2 in) for a child. Never more than 6 cm (2.4 in)."
+            },
+            {
+              "text": "Give 2 breaths. Then 30 pushes and 2 breaths again, without stopping."
+            },
+            {
+              "text": "Use an AED as soon as one arrives.",
+              "detail": "Under about 8 years or 25 kg (55 lb), use child mode if it has one. If not, use it as it is. Small child: one pad in the middle of the chest, just to the child's left of the breastbone, and one on the back between the shoulder blades."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Stop only when",
+          "items": [
+            {
+              "text": "The child breathes normally, moves or cries."
+            },
+            {
+              "text": "Trained help takes over."
+            },
+            {
+              "text": "You are too exhausted to go on."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Never done it? Do it anyway. If you can't give breaths, push on the chest. Children need breaths more than adults do, so give them if you can."
+        },
+        {
+          "type": "text",
+          "title": "If you learned it differently",
+          "text": "American courses start with 30 pushes, European ones with 5 breaths. Both are fine. Starting fast matters most."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "choking",
+        "drowning",
+        "recovery-position",
+        "childbirth"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: paediatric basic life support",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines"
+        },
+        {
+          "name": "NHS: how to resuscitate a child",
+          "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-resuscitate-a-child/"
+        },
+        {
+          "name": "St John Ambulance: CPR for children",
+          "url": "https://www.sja.org.uk/first-aid-advice/child-cpr/"
+        },
+        {
+          "name": "St John Ambulance: CPR for babies",
+          "url": "https://www.sja.org.uk/first-aid-advice/baby-cpr/"
+        }
+      ]
+    },
+    {
+      "id": "choking",
+      "title": "Choking",
+      "summary": "Can't cough or speak: 5 hard back blows, then 5 belly thrusts. Repeat.",
+      "symbol": "lungs.fill",
+      "urgent": true,
+      "keywords": [
+        "choke",
+        "chocking",
+        "food stuck",
+        "can't breathe",
+        "cant breathe",
+        "something in throat",
+        "heimlich",
+        "back slaps",
+        "back blows",
+        "abdominal thrusts",
+        "baby choking",
+        "blocked airway"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get someone to call your emergency number while you act. Alone: act first, and call on speaker as you go."
+        },
+        {
+          "type": "steps",
+          "title": "Adult, or child over 1",
+          "items": [
+            {
+              "text": "Ask: \"Are you choking?\" If they can cough or talk, tell them to keep coughing. Do nothing else yet."
+            },
+            {
+              "text": "If they can't cough, speak or breathe, bend them well forward."
+            },
+            {
+              "text": "Hit hard between the shoulder blades with the heel of your hand, up to 5 times. Check the mouth after each one."
+            },
+            {
+              "text": "Still blocked: stand behind them. Make a fist just above the belly button and below the ribs. Hold it with your other hand."
+            },
+            {
+              "text": "Pull sharply in and up, up to 5 times."
+            },
+            {
+              "text": "Keep going: 5 back blows, 5 thrusts, until it comes out or they pass out."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Baby under 1",
+          "items": [
+            {
+              "text": "Lay the baby face down along your forearm, head lower than the chest. Support the head and jaw."
+            },
+            {
+              "text": "Give up to 5 back blows between the shoulder blades with the heel of your hand."
+            },
+            {
+              "text": "Turn the baby face up on your arm, head low."
+            },
+            {
+              "text": "Give up to 5 chest thrusts in the center of the chest, sharper and slower than CPR pushes.",
+              "detail": "Use two thumbs with hands around the chest, or the heel of one hand."
+            },
+            {
+              "text": "Repeat 5 and 5 until it clears."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never give belly thrusts to a baby under 1. They can injure organs. In late pregnancy or if your arms don't reach around, push on the center of the chest instead."
+        },
+        {
+          "type": "steps",
+          "title": "If they pass out",
+          "items": [
+            {
+              "text": "Lower them to the floor. Make sure help has been called."
+            },
+            {
+              "text": "Start CPR. Look in the mouth before each set of breaths and take out only what you can see."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Afterwards",
+          "items": [
+            {
+              "text": "Get a medical check after any belly or chest thrusts. They can cause hidden injury."
+            },
+            {
+              "text": "Also get checked if there is a lasting cough, trouble swallowing or a feeling that something is stuck."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Alone and choking",
+          "text": "Call your emergency number even if you can't talk. Give yourself belly thrusts with your fist, or drop your upper belly hard against the back of a chair."
+        },
+        {
+          "type": "text",
+          "title": "If you learned it differently",
+          "text": "Older American courses taught belly thrusts only. Since 2025 the American Heart Association also teaches 5 back blows first, then 5 thrusts."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "cpr-child",
+        "allergic-reaction"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "NHS: how to stop a child from choking",
+          "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
+        },
+        {
+          "name": "American Heart Association: 2025 CPR and choking update",
+          "url": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival"
+        },
+        {
+          "name": "MedlinePlus: choking, adult or child over 1 year",
+          "url": "https://medlineplus.gov/ency/article/000049.htm"
+        },
+        {
+          "name": "MedlinePlus: thrusts on yourself",
+          "url": "https://medlineplus.gov/ency/article/001983.htm"
+        }
+      ]
+    },
+    {
+      "id": "severe-bleeding",
+      "title": "Severe bleeding",
+      "summary": "Press hard, pack the wound, use a tourniquet on an arm or leg. Don't let go.",
+      "symbol": "drop.fill",
+      "urgent": true,
+      "keywords": [
+        "bleeding",
+        "blood",
+        "bleed out",
+        "hemorrhage",
+        "haemorrhage",
+        "cut artery",
+        "spurting",
+        "gunshot",
+        "stab",
+        "stabbed",
+        "shot",
+        "tourniquet",
+        "turniquet",
+        "amputation",
+        "finger cut off",
+        "deep cut",
+        "won't stop bleeding"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number on speaker. Heavy bleeding can kill in minutes, so press while you call."
+        },
+        {
+          "type": "steps",
+          "title": "Stop the bleeding",
+          "items": [
+            {
+              "text": "Find where the blood comes from. Open or cut the clothing."
+            },
+            {
+              "text": "Press hard on the wound with both hands and the cleanest cloth you have. Lean your weight on it.",
+              "detail": "Wear gloves or put a plastic bag over your hands if you can do it at once."
+            },
+            {
+              "text": "Deep wound: stuff gauze or clean cloth right down into it, then press on top.",
+              "detail": "Use dressings made to stop bleeding if you have them. Don't pack a wound in the chest or belly."
+            },
+            {
+              "text": "Keep pressing without lifting to look. If blood soaks through and keeps flowing, check that you are pressing on the exact spot and press harder."
+            },
+            {
+              "text": "When the bleeding is under control, tie a bandage firmly over the pad."
+            },
+            {
+              "text": "Lay the person down and keep them warm. Watch for signs of shock."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Arm or leg still bleeding badly: tourniquet",
+          "items": [
+            {
+              "text": "Place it 5 to 7 cm (2 to 3 in) above the wound, between the wound and the body. Never on a knee, elbow or over things in a pocket."
+            },
+            {
+              "text": "Pull it tight. Twist the rod until the bleeding stops, then lock the rod.",
+              "detail": "This hurts a lot. That is normal. A tourniquet that is too loose makes bleeding worse."
+            },
+            {
+              "text": "Write down the time you put it on. Put it on their forehead or on the strap."
+            },
+            {
+              "text": "Still bleeding: put a second tourniquet just above the first."
+            },
+            {
+              "text": "Do not loosen or remove it. Only medical staff should do that."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't pull out a knife, glass or anything stuck in the wound. Press firmly on both sides of it and pad around it."
+        },
+        {
+          "type": "text",
+          "title": "No tourniquet",
+          "text": "Press and pack first. If pressure fails, fold a scarf, tie or bandage into a band at least 5 cm (2 in) wide. Tie it, put a strong stick in the knot, twist until the bleeding stops and tie the stick down. Never use wire or thin cord. Homemade ones often slip, so keep watching it."
+        },
+        {
+          "type": "list",
+          "title": "Cut-off finger, hand or foot",
+          "items": [
+            {
+              "text": "Stop the bleeding first."
+            },
+            {
+              "text": "Wrap the part in clean damp cloth. Seal it in a plastic bag."
+            },
+            {
+              "text": "Put that bag in another bag of ice and water. Don't let ice touch the part."
+            },
+            {
+              "text": "Write the name and time on it and send it with the person."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "For babies and very small children, pressure usually works. Use a tourniquet only if pressure fails."
+        }
+      ],
+      "related": [
+        "shock",
+        "chest-wound",
+        "wounds-infection",
+        "broken-bones",
+        "first-aid-kit"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "St John Ambulance: severe bleeding",
+          "url": "https://www.sja.org.uk/first-aid-advice/severe-bleeding/"
+        },
+        {
+          "name": "Ohio State University: tourniquets and bleeding control",
+          "url": "https://health.osu.edu/health/general-health/tourniquet"
+        },
+        {
+          "name": "Uniformed Services University: Stop the Bleed",
+          "url": "https://stopthebleed.usuhs.edu/pdf/jit.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shock",
+      "title": "Shock",
+      "summary": "Pale, cold, sweaty and faint after an injury: lie flat, legs up, keep warm.",
+      "symbol": "waveform.path.ecg",
+      "urgent": true,
+      "keywords": [
+        "shock",
+        "pale",
+        "clammy",
+        "cold sweat",
+        "fainting",
+        "weak pulse",
+        "blood loss",
+        "collapse",
+        "grey skin",
+        "internal bleeding",
+        "dizzy"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number. Shock means the organs are not getting enough blood. It needs a hospital."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Pale, gray, cold or sweaty skin"
+            },
+            {
+              "text": "Fast, weak pulse and fast breathing"
+            },
+            {
+              "text": "Dizzy, thirsty, sick, restless or confused"
+            },
+            {
+              "text": "Later: sleepy, then unresponsive"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Treat the cause first: stop bleeding, cool a burn, use an adrenaline pen for an allergic reaction."
+            },
+            {
+              "text": "Lay them down on a blanket or coat."
+            },
+            {
+              "text": "Raise the legs about 30 cm (12 in).",
+              "detail": "Don't raise them if the head, neck, back, hip or leg may be injured, or if it hurts."
+            },
+            {
+              "text": "Loosen tight clothing at the neck, chest and waist."
+            },
+            {
+              "text": "Cover them to keep them warm. Don't use hot bottles."
+            },
+            {
+              "text": "Keep them still. Talk to them and check their breathing every few minutes."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "No food and no drink, even if they are thirsty. They may vomit or need surgery. Wet their lips instead."
+        },
+        {
+          "type": "list",
+          "title": "Change the position if",
+          "items": [
+            {
+              "text": "They stop responding but breathe normally: turn them on their side."
+            },
+            {
+              "text": "They stop breathing normally: start CPR."
+            },
+            {
+              "text": "They have trouble breathing or chest pain: let them half sit."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Not the same as a fright",
+          "text": "Feeling shaky after a scare is an emotional reaction. It passes with calm and rest. Medical shock gets worse and kills without treatment."
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "allergic-reaction",
+        "cpr-adult",
+        "recovery-position",
+        "burns"
+      ],
+      "sources": [
+        {
+          "name": "St John Ambulance: shock",
+          "url": "https://www.sja.org.uk/first-aid-advice/shock/"
+        },
+        {
+          "name": "MedlinePlus: shock",
+          "url": "https://medlineplus.gov/ency/article/000039.htm"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "burns",
+      "title": "Burns and scalds",
+      "summary": "Cool under running water for 20 minutes. No ice, no butter, no cream.",
+      "symbol": "flame.fill",
+      "urgent": true,
+      "keywords": [
+        "burn",
+        "burnt",
+        "burned",
+        "scald",
+        "boiling water",
+        "hot oil",
+        "fire",
+        "blister",
+        "chemical burn",
+        "acid",
+        "sunburn",
+        "steam",
+        "skin peeling"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for a burn that is deep, white or charred, bigger than the person's hand, or on the face, hands, feet, genitals or a joint. Also for any chemical or electrical burn, or if smoke was breathed in."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Stop the burning.",
+              "detail": "Clothes on fire: stop, drop and roll, or smother the flames with a blanket."
+            },
+            {
+              "text": "Take off clothes and jewelry near the burn. Leave anything stuck to the skin."
+            },
+            {
+              "text": "Cool the burn under cool running water for 20 minutes.",
+              "detail": "Lukewarm is fine. It still helps up to 3 hours after the burn. If tap water is short, pour or re-wet with any clean cool water."
+            },
+            {
+              "text": "Keep the rest of the body warm with a blanket."
+            },
+            {
+              "text": "Lay cling film (plastic wrap) or a clean plastic bag over the burn.",
+              "detail": "Lay it on in strips. Don't wrap it tightly around a limb, because burns swell."
+            },
+            {
+              "text": "Raise a burned arm or leg."
+            },
+            {
+              "text": "Give paracetamol (acetaminophen) or ibuprofen as the packet says."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never use ice, butter, toothpaste, oil or creams on a fresh burn. Don't pop blisters."
+        },
+        {
+          "type": "text",
+          "title": "Chemical burn",
+          "text": "Protect your own hands. Brush off dry powder. Take off soaked clothes, cutting them off instead of pulling them over the head. Then rinse under cool or lukewarm running water for about 1 hour, and never less than 20 minutes. Let it run away from clean skin."
+        },
+        {
+          "type": "list",
+          "title": "Danger signs",
+          "items": [
+            {
+              "text": "Hoarse voice, soot in the nose or mouth, cough or trouble breathing: the airway may swell shut. Sit them up and get help fast."
+            },
+            {
+              "text": "Signs of shock: cold, pale, sweaty, confused."
+            },
+            {
+              "text": "Later: more pain, redness, swelling, pus or fever. This means infection."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "If you can't reach a doctor",
+          "text": "Keep it covered with a clean non-stick dressing and change it when it is wet or dirty. Wash your hands first. Drink plenty. Large or deep burns can't be treated safely at home, so keep trying to reach care."
+        }
+      ],
+      "related": [
+        "shock",
+        "building-fire",
+        "electric-shock",
+        "wounds-infection",
+        "chemical-release"
+      ],
+      "sources": [
+        {
+          "name": "NHS: burns and scalds",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/"
+        },
+        {
+          "name": "NHS: acid and chemical burns",
+          "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "Ready.gov: home fires",
+          "url": "https://www.ready.gov/home-fires"
+        }
+      ]
+    },
+    {
+      "id": "heart-attack",
+      "title": "Heart attack",
+      "summary": "Crushing chest pain: call for help, sit them down, chew 300 mg of aspirin.",
+      "symbol": "bolt.heart.fill",
+      "urgent": true,
+      "keywords": [
+        "heart attack",
+        "heart atack",
+        "chest pain",
+        "chest tight",
+        "tight chest",
+        "left arm pain",
+        "jaw pain",
+        "angina",
+        "cardiac",
+        "pressure on chest",
+        "aspirin"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number now. Don't wait to see if it passes and don't let the person drive."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Pressure, squeezing or tightness in the chest that doesn't go away"
+            },
+            {
+              "text": "Pain that spreads to an arm, the neck, jaw, back or belly"
+            },
+            {
+              "text": "Short of breath, sweaty, sick, light-headed or very anxious"
+            },
+            {
+              "text": "Women, older people and people with diabetes may have little or no chest pain"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Sit them on the floor, knees bent, back supported against a wall.",
+              "detail": "On the floor they can't fall if they faint."
+            },
+            {
+              "text": "Loosen tight clothes. Keep them calm and still."
+            },
+            {
+              "text": "Give 300 mg of aspirin (acetylsalicylic acid) to chew slowly: one tablet of 300 mg (325 mg in the US), three of 100 mg, or four of 75 or 81 mg.",
+              "detail": "Not if they are allergic to aspirin. Not for anyone under 16."
+            },
+            {
+              "text": "If they have their own angina spray or tablets, help them use it."
+            },
+            {
+              "text": "Send someone for an AED and keep it next to you."
+            },
+            {
+              "text": "Watch their breathing all the time. If they collapse and don't breathe normally, start CPR."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't give aspirin if the pain could come from an injury, or if they have signs of a stroke."
+        },
+        {
+          "type": "text",
+          "title": "If help can't come",
+          "text": "Get them to a hospital by any safe transport with someone else driving. Until then: complete rest, no walking, no heavy meals. Every hour without treatment damages more of the heart."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "stroke",
+        "breathing-trouble",
+        "panic-stress"
+      ],
+      "sources": [
+        {
+          "name": "NHS: heart attack",
+          "url": "https://www.nhs.uk/conditions/heart-attack/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "stroke",
+      "title": "Stroke",
+      "summary": "Face drooping, arm weak, speech strange: note the time and get help now.",
+      "symbol": "brain.head.profile",
+      "urgent": true,
+      "keywords": [
+        "stroke",
+        "face drooping",
+        "slurred speech",
+        "arm weak",
+        "can't speak",
+        "numb one side",
+        "paralysed",
+        "paralyzed",
+        "tia",
+        "mini stroke",
+        "sudden confusion",
+        "brain bleed",
+        "fast test"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number at the first sign, even if it goes away. Treatment only works in the first hours."
+        },
+        {
+          "type": "list",
+          "title": "Check FAST",
+          "items": [
+            {
+              "text": "Face: ask them to smile. Does one side droop?"
+            },
+            {
+              "text": "Arms: ask them to lift both arms. Does one drift down?"
+            },
+            {
+              "text": "Speech: ask them to repeat a sentence. Is it slurred or strange?"
+            },
+            {
+              "text": "Time: any one of these means call now. Write down when it started."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Other sudden signs",
+          "items": [
+            {
+              "text": "Weak or numb on one side"
+            },
+            {
+              "text": "Trouble seeing"
+            },
+            {
+              "text": "Dizzy, falling, very confused"
+            },
+            {
+              "text": "Worst headache of their life"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "While you wait",
+          "items": [
+            {
+              "text": "Lay them down with head and shoulders slightly raised. Support the weak side."
+            },
+            {
+              "text": "Give no food, drink or medicine. They may not be able to swallow."
+            },
+            {
+              "text": "If they get sleepy or vomit, turn them on their side."
+            },
+            {
+              "text": "If they stop breathing normally, start CPR."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't give aspirin. Some strokes are bleeding in the brain and aspirin makes them worse. Only a scan can tell."
+        },
+        {
+          "type": "text",
+          "title": "If the signs go away",
+          "text": "It may have been a mini stroke. The risk of a full stroke is high in the next days. Get to a hospital the same day."
+        }
+      ],
+      "related": [
+        "recovery-position",
+        "cpr-adult",
+        "low-blood-sugar",
+        "caring-for-sick"
+      ],
+      "sources": [
+        {
+          "name": "NHS: stroke symptoms",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "seizure",
+      "title": "Seizure",
+      "summary": "Time it, protect the head, put nothing in the mouth.",
+      "symbol": "brain",
+      "urgent": true,
+      "keywords": [
+        "seizure",
+        "siezure",
+        "fit",
+        "fitting",
+        "epilepsy",
+        "convulsion",
+        "shaking",
+        "jerking",
+        "foaming at the mouth",
+        "tonic clonic",
+        "fever fit"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if it lasts over 5 minutes, if it is their first seizure, if another follows, or if they are hurt, pregnant, diabetic, in water or not breathing normally afterwards."
+        },
+        {
+          "type": "steps",
+          "title": "During the seizure",
+          "items": [
+            {
+              "text": "Look at a clock and time it."
+            },
+            {
+              "text": "Move hard and sharp things away. Move the person only if they are in danger."
+            },
+            {
+              "text": "Put something soft under the head. Take off glasses and loosen the collar."
+            },
+            {
+              "text": "Don't hold them down."
+            },
+            {
+              "text": "Put nothing in the mouth. They can't swallow their tongue."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When the jerking stops",
+          "items": [
+            {
+              "text": "Check breathing. Not normal: start CPR."
+            },
+            {
+              "text": "Roll them onto their side."
+            },
+            {
+              "text": "Stay until they are fully awake. Talk calmly. They may be confused for a while."
+            },
+            {
+              "text": "No food or drink until they are fully alert."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "A person whose heart has just stopped can also jerk for a few seconds. If they don't respond and don't breathe normally, start CPR."
+        },
+        {
+          "type": "tip",
+          "text": "If they have diabetes, check for low blood sugar once they are awake."
+        }
+      ],
+      "related": [
+        "recovery-position",
+        "cpr-adult",
+        "low-blood-sugar",
+        "head-neck-injury"
+      ],
+      "sources": [
+        {
+          "name": "CDC: first aid for seizures",
+          "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: adult basic life support",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "allergic-reaction",
+      "title": "Severe allergic reaction",
+      "summary": "Swelling or trouble breathing: adrenaline pen in the thigh, lie down, call.",
+      "symbol": "allergens.fill",
+      "urgent": true,
+      "keywords": [
+        "anaphylaxis",
+        "anaphilaxis",
+        "allergy",
+        "allergic",
+        "epipen",
+        "epi pen",
+        "adrenaline",
+        "epinephrine",
+        "bee sting",
+        "wasp",
+        "peanut",
+        "swelling",
+        "throat closing",
+        "hives",
+        "tongue swollen"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Use the pen first, then call your emergency number and say \"anaphylaxis\"."
+        },
+        {
+          "type": "list",
+          "title": "Signs, usually within minutes",
+          "items": [
+            {
+              "text": "Swollen face, lips, tongue or throat"
+            },
+            {
+              "text": "Wheezing, hoarse voice, hard to breathe or swallow"
+            },
+            {
+              "text": "Faint, confused, pale, cold or blue skin"
+            },
+            {
+              "text": "Itchy rash or hives, belly pain, vomiting. The rash may be missing."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Push the adrenaline pen into the outer middle thigh. It works through clothes. Hold it as long as the pen says."
+            },
+            {
+              "text": "Lay them down and raise the legs.",
+              "detail": "Hard to breathe: let them sit with legs stretched out. Pregnant: on the left side. Unresponsive but breathing: on the side."
+            },
+            {
+              "text": "Get rid of the cause. Scrape a bee sting out sideways with a card."
+            },
+            {
+              "text": "No better after 5 minutes: use a second pen in the other thigh."
+            },
+            {
+              "text": "They use an asthma inhaler and wheeze: use it after the pen, not instead of it."
+            },
+            {
+              "text": "If they stop breathing normally, start CPR."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't let them stand or walk, even if they feel better. Standing up suddenly can stop the heart."
+        },
+        {
+          "type": "text",
+          "title": "No adrenaline pen",
+          "text": "Allergy tablets (antihistamines) help itching but don't stop anaphylaxis. Lay them down, keep the airway open and get to medical care as fast as you can, lying down in the vehicle."
+        },
+        {
+          "type": "tip",
+          "text": "Signs can come back hours later. Go to a hospital even when they feel fine, or stay close and awake if you can't."
+        }
+      ],
+      "related": [
+        "breathing-trouble",
+        "cpr-adult",
+        "bites-stings",
+        "shock"
+      ],
+      "sources": [
+        {
+          "name": "NHS: anaphylaxis",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "MedlinePlus: insect bites and stings",
+          "url": "https://medlineplus.gov/ency/article/000033.htm"
+        }
+      ]
+    },
+    {
+      "id": "breathing-trouble",
+      "title": "Asthma and trouble breathing",
+      "summary": "Sit upright, stay calm, use the reliever inhaler, one puff at a time.",
+      "symbol": "lungs.fill",
+      "urgent": true,
+      "keywords": [
+        "asthma",
+        "asma",
+        "asthma attack",
+        "inhaler",
+        "can't breathe",
+        "cant breathe",
+        "wheezing",
+        "short of breath",
+        "breathless",
+        "blue inhaler",
+        "salbutamol",
+        "albuterol",
+        "ventolin",
+        "blue lips"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if there is no inhaler, if it doesn't help after 10 puffs, or if they can't finish a sentence, turn blue or gray, or get sleepy."
+        },
+        {
+          "type": "steps",
+          "title": "Asthma attack",
+          "items": [
+            {
+              "text": "Sit them upright. Leaning slightly forward can help. Don't lay them down."
+            },
+            {
+              "text": "Stay calm and slow the breathing down."
+            },
+            {
+              "text": "Give 1 puff of the reliever inhaler (usually blue) every 30 to 60 seconds, up to 10 puffs.",
+              "detail": "Use a spacer if you have one. For a combined inhaler (AIR or MART): 1 puff every 1 to 3 minutes, up to 6 puffs."
+            },
+            {
+              "text": "Not better, or worse at any time: call for help."
+            },
+            {
+              "text": "After 10 minutes with no help and no improvement, repeat the puffs and call again."
+            },
+            {
+              "text": "If they stop breathing normally, start CPR."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "No inhaler",
+          "text": "Move away from smoke, dust, cold air or animals. Sit upright, breathe slowly, lips almost closed as you breathe out. This buys time but doesn't stop an attack. Someone else's blue inhaler is better than nothing in an emergency."
+        },
+        {
+          "type": "list",
+          "title": "It could also be",
+          "items": [
+            {
+              "text": "Allergic reaction: swelling, rash, after food or a sting. Use an adrenaline pen."
+            },
+            {
+              "text": "Choking: sudden, while eating."
+            },
+            {
+              "text": "Heart attack: tight chest, sweating."
+            },
+            {
+              "text": "Panic: fast breathing, tingling fingers, fear. Slow breathing helps."
+            },
+            {
+              "text": "Carbon monoxide: headache, several people feel ill indoors. Get outside."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "allergic-reaction",
+        "choking",
+        "carbon-monoxide",
+        "panic-stress",
+        "heart-attack"
+      ],
+      "sources": [
+        {
+          "name": "NHS: asthma",
+          "url": "https://www.nhs.uk/conditions/asthma/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "St John Ambulance: hyperventilation",
+          "url": "https://www.sja.org.uk/first-aid-advice/hyperventilation/"
+        }
+      ]
+    },
+    {
+      "id": "recovery-position",
+      "title": "Recovery position",
+      "summary": "Breathing but not responding: roll them on their side and keep checking.",
+      "symbol": "figure.roll",
+      "urgent": false,
+      "keywords": [
+        "recovery position",
+        "unconscious but breathing",
+        "passed out",
+        "drunk",
+        "fainted",
+        "sleeping won't wake",
+        "on side",
+        "vomit",
+        "overdose",
+        "blacked out"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for anyone who doesn't wake up."
+        },
+        {
+          "type": "text",
+          "title": "When to use it",
+          "text": "The person doesn't respond but breathes normally. The position keeps the tongue and vomit out of the airway. If breathing is slow, gasping or noisy like snoring, start CPR instead."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Kneel beside them. Straighten the legs. Take off glasses and empty bulky pockets."
+            },
+            {
+              "text": "Put the arm nearest you out at a right angle, palm up."
+            },
+            {
+              "text": "Bring the other arm across the chest. Hold the back of that hand against the cheek nearest you."
+            },
+            {
+              "text": "With your other hand, pull up the far knee so the foot is flat."
+            },
+            {
+              "text": "Pull that knee toward you to roll them onto their side."
+            },
+            {
+              "text": "Bend the top leg at a right angle so they can't roll over."
+            },
+            {
+              "text": "Tilt the head back a little so the airway stays open. The mouth should point down."
+            },
+            {
+              "text": "Check breathing all the time until help comes. If it stops being normal, roll them back and start CPR."
+            },
+            {
+              "text": "After 30 minutes, turn them onto the other side."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "After a fall or crash, the neck may be injured. Leave them as they are if they breathe well. If they vomit or you must leave, roll head, neck and body together as one piece. An open airway always comes first."
+        },
+        {
+          "type": "tip",
+          "text": "Turn a pregnant person onto the left side. Hold a baby along your arm, face to the side, head slightly lower than the body."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "seizure",
+        "overdose",
+        "head-neck-injury"
+      ],
+      "sources": [
+        {
+          "name": "St John Ambulance: recovery position",
+          "url": "https://www.sja.org.uk/first-aid-advice/recovery-position/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "NHS: anaphylaxis",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+        }
+      ]
+    },
+    {
+      "id": "head-neck-injury",
+      "title": "Head, neck and back injury",
+      "summary": "Keep them still, hold the head in line, watch for danger signs for 24 hours.",
+      "symbol": "figure.fall",
+      "urgent": true,
+      "keywords": [
+        "head injury",
+        "concussion",
+        "hit head",
+        "neck injury",
+        "broken neck",
+        "spine",
+        "spinal",
+        "back injury",
+        "fall",
+        "car crash",
+        "knocked out",
+        "skull",
+        "whiplash",
+        "paralysed",
+        "bump on head"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for any danger sign below, or if the neck or back may be hurt."
+        },
+        {
+          "type": "list",
+          "title": "Danger signs after a blow to the head",
+          "items": [
+            {
+              "text": "Knocked out, hard to wake or very sleepy"
+            },
+            {
+              "text": "Vomiting more than once, or a headache that won't go away"
+            },
+            {
+              "text": "Confusion, slurred speech, trouble walking, seeing or remembering"
+            },
+            {
+              "text": "A seizure"
+            },
+            {
+              "text": "Clear fluid or blood from the nose or ears, or bruising behind the ears"
+            },
+            {
+              "text": "Weak or numb arms or legs"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Neck or back may be hurt",
+          "items": [
+            {
+              "text": "Tell them not to move. Kneel behind the head and hold it still in the position you found it."
+            },
+            {
+              "text": "Don't force the head straight. Don't use a stiff collar unless you are trained."
+            },
+            {
+              "text": "Move them only if they are in danger or can't breathe.",
+              "detail": "Use several people. Keep head, neck and back in one line, like a log."
+            },
+            {
+              "text": "Unresponsive: push the jaw forward from behind the corners to open the airway. If that fails, tilt the head gently."
+            },
+            {
+              "text": "Not breathing normally: start CPR. Breathing comes before the neck."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Simple bump, wide awake, no danger signs",
+          "items": [
+            {
+              "text": "Hold something cold wrapped in cloth on it for up to 20 minutes."
+            },
+            {
+              "text": "Give paracetamol (acetaminophen) for the headache. Avoid ibuprofen and aspirin at first, because they can make bleeding worse."
+            },
+            {
+              "text": "Keep someone with them for 24 hours. They can sleep. Wake them if you are worried and check that they make sense."
+            },
+            {
+              "text": "Rest for 1 to 2 days. Go back to normal slowly. No contact sport for 3 weeks."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Get help even for a mild blow if they take blood thinners, have been drinking or are older. Bleeding inside the skull can show hours later."
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "seizure",
+        "recovery-position",
+        "cpr-adult"
+      ],
+      "sources": [
+        {
+          "name": "NHS: head injury and concussion",
+          "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+        },
+        {
+          "name": "MedlinePlus: spinal injury",
+          "url": "https://medlineplus.gov/ency/article/000029.htm"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "broken-bones",
+      "title": "Broken bones and splints",
+      "summary": "Don't straighten it. Splint it as you found it and check the blood flow.",
+      "symbol": "bandage.fill",
+      "urgent": false,
+      "keywords": [
+        "broken arm",
+        "broken leg",
+        "fracture",
+        "sprain",
+        "dislocated",
+        "shoulder out",
+        "splint",
+        "sling",
+        "ankle twisted",
+        "wrist",
+        "bone sticking out",
+        "cast",
+        "can't walk"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if bone shows, if the thigh, hip or pelvis is hurt, if fingers or toes are cold, pale or numb, or if they can't be moved safely."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Stop any bleeding by pressing around the bone, not on it. Cover an open wound with a clean cloth."
+            },
+            {
+              "text": "Take off rings, watches and tight things now. It will swell."
+            },
+            {
+              "text": "Leave the limb in the position you found it."
+            },
+            {
+              "text": "Press a finger or toe nail below the injury. Color should come back within 2 seconds. Ask if they can feel you."
+            },
+            {
+              "text": "Splint it.",
+              "detail": "Use something stiff: board, branch, rolled newspaper, or tape it to the finger or leg beside it."
+            },
+            {
+              "text": "Pad it with cloth. The splint should reach past the joint above and the joint below the break."
+            },
+            {
+              "text": "Tie it above and below the break, firm but not tight. Check the nail again. Pale, numb or cold means loosen it."
+            },
+            {
+              "text": "Raise it if you can. Cool it with ice in a cloth for up to 20 minutes every 2 to 3 hours."
+            },
+            {
+              "text": "Check blood flow every 10 minutes at first."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't push a bone back in. Don't move someone with a hurt hip, pelvis or thigh unless they are in danger."
+        },
+        {
+          "type": "text",
+          "title": "Arm sling",
+          "text": "Fold a big square cloth into a triangle. Put it under the arm with the hand slightly higher than the elbow. Tie the ends behind the neck. A jacket hem pinned up works too."
+        },
+        {
+          "type": "text",
+          "title": "Help is days away and the limb is cold and numb",
+          "text": "No blood is getting through. Only in this case, gently pull the limb in line with its length until color returns, then splint it. Stop if it resists or the pain is unbearable."
+        },
+        {
+          "type": "tip",
+          "text": "No food or drink if they will reach a hospital soon. They may need an operation."
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "head-neck-injury",
+        "first-aid-kit"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus: broken bone",
+          "url": "https://medlineplus.gov/ency/article/000001.htm"
+        },
+        {
+          "name": "MedlinePlus: how to make a splint",
+          "url": "https://medlineplus.gov/ency/article/000040.htm"
+        },
+        {
+          "name": "NHS: broken arm or wrist",
+          "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/"
+        }
+      ]
+    },
+    {
+      "id": "chest-wound",
+      "title": "Chest wound",
+      "summary": "Leave an open chest wound uncovered. Help them sit and get help fast.",
+      "symbol": "lungs.fill",
+      "urgent": true,
+      "keywords": [
+        "chest wound",
+        "stabbed chest",
+        "shot in chest",
+        "gunshot",
+        "sucking chest wound",
+        "hole in chest",
+        "punctured lung",
+        "collapsed lung",
+        "broken ribs",
+        "impaled"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number now. This needs a hospital."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Let them sit up or half lie, whichever way they breathe best."
+            },
+            {
+              "text": "Leave the hole open to the air.",
+              "detail": "If you cover it, air can get trapped inside and crush the lung."
+            },
+            {
+              "text": "If the edge of the wound bleeds heavily, press just on the bleeding spot. Make sure the pad doesn't seal the hole."
+            },
+            {
+              "text": "Look at the back, sides and armpits for a second wound."
+            },
+            {
+              "text": "Leave a stuck object where it is. Pad around it."
+            },
+            {
+              "text": "Keep them warm. Give nothing to eat or drink."
+            },
+            {
+              "text": "Not breathing normally: start CPR."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't tape plastic over the wound unless you are trained and have a vented chest seal. If a cover is on and breathing gets worse, take it off at once."
+        },
+        {
+          "type": "text",
+          "title": "If you learned it differently",
+          "text": "Older courses taught taping three sides of a plastic square. Current guidelines tell untrained helpers to leave the wound open."
+        },
+        {
+          "type": "list",
+          "title": "Broken ribs without an open wound",
+          "items": [
+            {
+              "text": "Pain when breathing or pressing on the chest. Give a pain reliever and let them sit comfortably."
+            },
+            {
+              "text": "Take slow deep breaths often, and cough when you need to. Hold a pillow against the chest. Don't wrap the chest."
+            },
+            {
+              "text": "Trouble breathing or coughing blood is an emergency."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "shock",
+        "cpr-adult",
+        "war-shelling"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "NHS: broken or bruised ribs",
+          "url": "https://www.nhs.uk/conditions/broken-or-bruised-ribs/"
+        }
+      ]
+    },
+    {
+      "id": "hypothermia",
+      "title": "Hypothermia",
+      "summary": "Cold and confused: get dry, warm the chest first, handle gently.",
+      "symbol": "thermometer.snowflake",
+      "urgent": true,
+      "keywords": [
+        "hypothermia",
+        "hypothermic",
+        "freezing",
+        "too cold",
+        "shivering",
+        "cold water",
+        "body temperature low",
+        "frozen",
+        "fell in ice",
+        "numb",
+        "slurred",
+        "can't get warm"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number. Hypothermia means a body temperature below 35 °C (95 °F)."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Shivering, then no shivering when it gets worse"
+            },
+            {
+              "text": "Slurred speech, clumsy hands, confused, very tired"
+            },
+            {
+              "text": "Slow breathing, pale or bluish skin"
+            },
+            {
+              "text": "Baby: cold skin, very quiet, won't feed"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Get them out of the wind and wet, indoors if possible."
+            },
+            {
+              "text": "Take off wet clothes and dry them. Move them gently and keep them lying down."
+            },
+            {
+              "text": "Wrap them in blankets, sleeping bag and hat. Put insulation under them too."
+            },
+            {
+              "text": "Warm the chest, neck, head and groin first.",
+              "detail": "Skin to skin under blankets works well."
+            },
+            {
+              "text": "Awake and able to swallow: give a warm sweet drink and high-energy food. No alcohol."
+            },
+            {
+              "text": "Keep them covered and watched after they warm up."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "No hot bath, no hot water bottle on the skin, no heat lamp, no rubbing of arms and legs. Fast warming and rough handling can stop the heart."
+        },
+        {
+          "type": "text",
+          "title": "They look dead",
+          "text": "A very cold person can seem dead and still be saved. Breathing can be very slow, so check carefully. If they are not breathing normally, start CPR and keep warming them until help takes over."
+        }
+      ],
+      "related": [
+        "frostbite",
+        "cpr-adult",
+        "staying-warm-home",
+        "sleeping-cold",
+        "winter-storm"
+      ],
+      "sources": [
+        {
+          "name": "NHS: hypothermia",
+          "url": "https://www.nhs.uk/conditions/hypothermia/"
+        },
+        {
+          "name": "CDC: preventing hypothermia",
+          "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "frostbite",
+      "title": "Frostbite",
+      "summary": "Get indoors, then warm it in 37 to 39 °C (99 to 102 °F) water. Never rub or use dry heat.",
+      "symbol": "snowflake",
+      "urgent": false,
+      "keywords": [
+        "frostbite",
+        "frost bite",
+        "frozen fingers",
+        "frozen toes",
+        "white skin",
+        "numb fingers",
+        "black fingers",
+        "frostnip",
+        "chilblains",
+        "cold hands"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get medical care for skin that stays white, gray, hard or numb after warming, or that blisters."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Pins and needles, then numb"
+            },
+            {
+              "text": "Skin cold, hard, white, gray or waxy"
+            },
+            {
+              "text": "Later: blisters, then black skin"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Get to shelter. Treat hypothermia first if they are shivering, confused or sleepy."
+            },
+            {
+              "text": "Take off rings, wet gloves, socks and boots."
+            },
+            {
+              "text": "Slightly numb fingers: warm them in your armpits. Cover the nose or ears with a warm dry hand."
+            },
+            {
+              "text": "Hard white skin: soak it in warm water for 15 to 30 minutes, until it is soft and red.",
+              "detail": "37 to 39 °C (99 to 102 °F). Test it with your elbow: warm, not hot. Keep the water moving and top it up."
+            },
+            {
+              "text": "Give a pain reliever first if you can. Thawing hurts badly."
+            },
+            {
+              "text": "Put dry gauze between fingers and toes. Wrap loosely. Raise the limb."
+            },
+            {
+              "text": "Keep it warm from now on and get medical care."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't thaw it if it could freeze again. Freezing twice does far more damage. It is better to walk out on frozen feet than on thawed ones."
+        },
+        {
+          "type": "warning",
+          "text": "Don't rub it. Don't use snow, a fire, a heater or a heating pad. Numb skin burns without you noticing. Don't pop blisters."
+        }
+      ],
+      "related": [
+        "hypothermia",
+        "winter-storm",
+        "sleeping-cold"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus: frostbite",
+          "url": "https://medlineplus.gov/ency/article/000057.htm"
+        },
+        {
+          "name": "NHS: frostbite",
+          "url": "https://www.nhs.uk/conditions/frostbite/"
+        },
+        {
+          "name": "CDC: preventing frostbite",
+          "url": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+        },
+        {
+          "name": "Wilderness Medical Society 2024: frostbite",
+          "url": "https://journals.sagepub.com/doi/10.1177/10806032231222359"
+        }
+      ]
+    },
+    {
+      "id": "heat-stroke",
+      "title": "Heat stroke",
+      "summary": "Hot and confused: cool them with cold water right now, then transport.",
+      "symbol": "thermometer.sun.fill",
+      "urgent": true,
+      "keywords": [
+        "heatstroke",
+        "heat stroke",
+        "heat exhaustion",
+        "sunstroke",
+        "overheated",
+        "too hot",
+        "hot skin",
+        "fainted in heat",
+        "dizzy heat",
+        "dehydration",
+        "heat wave"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Hot, confused, collapsing or having a seizure: call your emergency number and start cooling before anything else."
+        },
+        {
+          "type": "table",
+          "title": "Which is it?",
+          "columns": [
+            "Heat exhaustion",
+            "Heat stroke"
+          ],
+          "rows": [
+            [
+              "Awake, tired, dizzy, sick",
+              "Confused, agitated, seizure or won't wake"
+            ],
+            [
+              "Heavy sweating, cramps, headache",
+              "Very hot. Skin may be dry or sweaty"
+            ],
+            [
+              "Better within 30 minutes of cooling",
+              "Not better, or getting worse. Can kill"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Heat stroke",
+          "items": [
+            {
+              "text": "Move them to shade. Take off outer clothes."
+            },
+            {
+              "text": "Put them in cold water up to the neck: bath, tub, stream or tarp full of water. Hold the head up all the time."
+            },
+            {
+              "text": "No tub: pour cold water over the whole body and fan hard. Put ice packs on the neck, armpits and groin."
+            },
+            {
+              "text": "Cool for at least 15 minutes, or until they act normally.",
+              "detail": "With a thermometer, stop when the core temperature is below 39 °C (102 °F)."
+            },
+            {
+              "text": "Cool first, move second."
+            },
+            {
+              "text": "Unresponsive: turn them on the side. Not breathing normally: start CPR."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Heat exhaustion",
+          "items": [
+            {
+              "text": "Move to a cool place, lie down and raise the feet."
+            },
+            {
+              "text": "Take off extra clothes. Wet the skin and fan."
+            },
+            {
+              "text": "Drink water or an electrolyte drink in small sips."
+            },
+            {
+              "text": "Not better in 30 minutes: treat it as heat stroke."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't give drinks to someone who is confused, sleepy or vomiting. They can choke. Fever medicines like paracetamol and aspirin don't help and can harm."
+        }
+      ],
+      "related": [
+        "extreme-heat",
+        "staying-cool",
+        "diarrhea-dehydration",
+        "cpr-adult"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "NHS: heat exhaustion and heatstroke",
+          "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+        },
+        {
+          "name": "CDC NIOSH: heat-related illnesses",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+        },
+        {
+          "name": "MedlinePlus: heat emergencies",
+          "url": "https://medlineplus.gov/ency/article/000056.htm"
+        }
+      ]
+    },
+    {
+      "id": "drowning",
+      "title": "Drowning",
+      "summary": "Reach or throw, don't go in. Out of the water: 5 breaths, then CPR.",
+      "symbol": "figure.pool.swim",
+      "urgent": true,
+      "tool": "cpr",
+      "keywords": [
+        "drowning",
+        "drowned",
+        "fell in water",
+        "swallowed water",
+        "pool",
+        "river",
+        "sea",
+        "lake",
+        "underwater",
+        "can't swim",
+        "cold water shock",
+        "ice",
+        "rip current"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number at once. Don't lose sight of the person."
+        },
+        {
+          "type": "steps",
+          "title": "Rescue without going in",
+          "items": [
+            {
+              "text": "Shout: \"Float on your back.\""
+            },
+            {
+              "text": "Reach out with a branch, pole or towel. Lie down so you aren't pulled in."
+            },
+            {
+              "text": "Throw something that floats: ring, ball, cool box, empty jug, rope."
+            },
+            {
+              "text": "Don't swim out. Many rescuers drown."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Out of the water",
+          "items": [
+            {
+              "text": "Check for normal breathing for up to 10 seconds."
+            },
+            {
+              "text": "Not breathing normally: give 5 rescue breaths first.",
+              "detail": "Tilt the head, pinch the nose, blow until the chest rises."
+            },
+            {
+              "text": "Then 30 chest pushes and 2 breaths. Keep going."
+            },
+            {
+              "text": "Don't try to press or drain water out. If they vomit, roll them on their side, clear the mouth and go on."
+            },
+            {
+              "text": "Dry the chest before you use an AED."
+            },
+            {
+              "text": "Breathing: turn them on their side. Take off wet clothes and keep them warm."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Everyone who was unresponsive or breathed in water needs a hospital, even if they feel fine. The lungs can fail hours later."
+        },
+        {
+          "type": "steps",
+          "title": "You are in the water",
+          "items": [
+            {
+              "text": "Fight the urge to swim. Lie back, ears in the water, and float. Keep your mouth clear."
+            },
+            {
+              "text": "Cold shock is strongest in the first minute or so. Wait until your breathing calms."
+            },
+            {
+              "text": "Hold on to anything that floats. Then call for help or swim to safety."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "cpr-child",
+        "hypothermia",
+        "flood",
+        "river-crossing"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "St John Ambulance: drowning",
+          "url": "https://www.sja.org.uk/first-aid-advice/drowning/"
+        },
+        {
+          "name": "London Fire Brigade: cold water survival and rescue",
+          "url": "https://www.london-fire.gov.uk/safety/water-safety/survival-and-rescue"
+        },
+        {
+          "name": "US National Weather Service: cold water safety",
+          "url": "https://www.weather.gov/safety/coldwater"
+        }
+      ]
+    },
+    {
+      "id": "poisoning",
+      "title": "Poisoning",
+      "summary": "Don't make them vomit. Keep the packet and get expert help.",
+      "symbol": "exclamationmark.triangle.fill",
+      "urgent": true,
+      "keywords": [
+        "poison",
+        "poisoned",
+        "poisonning",
+        "swallowed bleach",
+        "chemicals",
+        "cleaning products",
+        "tablets",
+        "too many pills",
+        "berries",
+        "mushrooms",
+        "toxic",
+        "detergent",
+        "drank",
+        "battery swallowed"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if they are sleepy, have a seizure, have trouble breathing or won't wake. Otherwise call your poison center. Call even if they seem fine."
+        },
+        {
+          "type": "steps",
+          "title": "Swallowed something",
+          "items": [
+            {
+              "text": "Take away what is left. Let them spit out what is in the mouth."
+            },
+            {
+              "text": "Find out what, how much and when. Keep the packet, plant or a sample of vomit."
+            },
+            {
+              "text": "Don't make them vomit. Things that burn going down burn again coming up."
+            },
+            {
+              "text": "Don't give food, drink, milk or salt water unless a poison expert tells you to."
+            },
+            {
+              "text": "Sleepy but breathing: turn them on the side."
+            },
+            {
+              "text": "Not breathing normally: do CPR. Wipe the mouth first and use a mask or push only."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "On the skin or in the eyes",
+          "items": [
+            {
+              "text": "Protect your hands. Take off soaked clothes."
+            },
+            {
+              "text": "Rinse with plenty of water: eyes for at least 20 minutes, skin for about 1 hour."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Breathed in",
+          "items": [
+            {
+              "text": "Get them into fresh air. Don't go into gas or fumes yourself."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "A swallowed button battery can burn through a child's throat within hours. Go to a hospital at once, even without symptoms."
+        },
+        {
+          "type": "tip",
+          "text": "Look up your country's poison center number today and write it down."
+        }
+      ],
+      "related": [
+        "carbon-monoxide",
+        "overdose",
+        "chemical-release",
+        "foraging-rules",
+        "eye-injury"
+      ],
+      "sources": [
+        {
+          "name": "NHS: poisoning",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        },
+        {
+          "name": "NHS: acid and chemical burns",
+          "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/"
+        },
+        {
+          "name": "NHS: eye injuries",
+          "url": "https://www.nhs.uk/conditions/eye-injuries/"
+        },
+        {
+          "name": "MedlinePlus: button batteries",
+          "url": "https://medlineplus.gov/ency/article/002764.htm"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "overdose",
+      "title": "Drug overdose",
+      "summary": "Slow breathing and tiny pupils: call, give naloxone, help them breathe.",
+      "symbol": "pills.fill",
+      "urgent": true,
+      "keywords": [
+        "overdose",
+        "od",
+        "opioid",
+        "opiate",
+        "heroin",
+        "fentanyl",
+        "morphine",
+        "naloxone",
+        "narcan",
+        "pills",
+        "drugs",
+        "blue lips",
+        "won't wake up",
+        "tiny pupils"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number. Say exactly what they took if you know."
+        },
+        {
+          "type": "list",
+          "title": "Signs of an opioid overdose",
+          "items": [
+            {
+              "text": "Won't wake up when you shout and rub the breastbone hard"
+            },
+            {
+              "text": "Slow, shallow, gurgling or no breathing"
+            },
+            {
+              "text": "Tiny pupils"
+            },
+            {
+              "text": "Blue or gray lips and nails"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Shout and shake. Check breathing."
+            },
+            {
+              "text": "Not breathing normally: start CPR. Give breaths if you can."
+            },
+            {
+              "text": "Give naloxone if you have it. Spray it in the nose or inject it as the pack shows. Then go back to CPR."
+            },
+            {
+              "text": "No change after 2 to 3 minutes: give another dose as the pack says."
+            },
+            {
+              "text": "Breathing normally: turn them on their side."
+            },
+            {
+              "text": "Stay. Naloxone wears off and they can stop breathing again."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't put them in a cold shower, don't make them walk or vomit, and don't leave them to sleep it off."
+        },
+        {
+          "type": "tip",
+          "text": "Naloxone does no harm if the cause turns out to be something else. If in doubt, use it."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "recovery-position",
+        "poisoning"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "American Heart Association: 2025 CPR and choking update",
+          "url": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival"
+        }
+      ]
+    },
+    {
+      "id": "carbon-monoxide",
+      "title": "Carbon monoxide",
+      "summary": "Headache or several people ill indoors: everyone out now, then call.",
+      "symbol": "carbon.monoxide.cloud.fill",
+      "urgent": true,
+      "keywords": [
+        "carbon monoxide",
+        "co",
+        "co alarm",
+        "monoxide",
+        "gas poisoning",
+        "fumes",
+        "generator",
+        "charcoal inside",
+        "heater",
+        "headache everyone sick",
+        "stove",
+        "exhaust"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get outside first. Then call your emergency number. Don't go back in."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Headache, dizzy, weak, sick, confused, short of breath"
+            },
+            {
+              "text": "Feels like flu but without a fever"
+            },
+            {
+              "text": "Better outside, worse indoors"
+            },
+            {
+              "text": "Several people or pets ill at the same time"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Get everyone and all pets out into fresh air."
+            },
+            {
+              "text": "Open doors and windows and turn off the source only if you can do it on the way out."
+            },
+            {
+              "text": "Count people. Tell rescuers if someone is still inside."
+            },
+            {
+              "text": "Unresponsive outside: check breathing. Start CPR if it is not normal."
+            },
+            {
+              "text": "Everyone who feels ill needs medical care, even if they feel better outside."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "You can't see or smell it. A sleeping person can die without waking up."
+        },
+        {
+          "type": "list",
+          "title": "Never indoors, in a garage or in a tent",
+          "items": [
+            {
+              "text": "Generator. Keep it at least 6 m (20 ft) from doors, windows and vents"
+            },
+            {
+              "text": "Charcoal or gas barbecue, camping stove or fire bowl"
+            },
+            {
+              "text": "Car engine running"
+            },
+            {
+              "text": "Gas oven or cooker used to heat a room"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Put a battery CO alarm on each floor and near bedrooms. Test it every month."
+        }
+      ],
+      "related": [
+        "generator-safety",
+        "cooking-without-power",
+        "staying-warm-home",
+        "breathing-trouble",
+        "gas-leak"
+      ],
+      "sources": [
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "NHS: carbon monoxide poisoning",
+          "url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+        },
+        {
+          "name": "American Red Cross: power outage safety",
+          "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html"
+        }
+      ]
+    },
+    {
+      "id": "electric-shock",
+      "title": "Electric shock",
+      "summary": "Don't touch them. Cut the power first, then check breathing.",
+      "symbol": "bolt.fill",
+      "urgent": true,
+      "keywords": [
+        "electrocuted",
+        "electric shock",
+        "electrocution",
+        "live wire",
+        "power line",
+        "cable down",
+        "socket",
+        "lightning strike",
+        "struck by lightning",
+        "high voltage"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for any shock that caused a burn, pain in the chest, a faint or weakness, and for any high voltage or lightning."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Stop. If you touch them while power is on, it can kill you too."
+            },
+            {
+              "text": "Switch off at the main switch or fuse box, or pull the plug."
+            },
+            {
+              "text": "Can't switch off household power: stand on something dry like a rubber mat or book. Push the source away with dry wood or plastic."
+            },
+            {
+              "text": "Power line: stay at least 10 m (33 ft) back. Call and wait until the power company says it is off."
+            },
+            {
+              "text": "When it is safe, check breathing. Not normal: start CPR."
+            },
+            {
+              "text": "Cool burns with water once the power is off. Look for two burns: where it went in and where it came out."
+            },
+            {
+              "text": "They fell or were thrown: keep the neck still."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Small skin burns can hide deep damage. The heart can go wrong later. Get a medical check."
+        },
+        {
+          "type": "text",
+          "title": "Power line on your car",
+          "text": "Stay inside, call for help and warn others away. If the car burns, jump clear with both feet together. Don't touch the car and the ground at the same time. Shuffle away without lifting your feet."
+        },
+        {
+          "type": "text",
+          "title": "Lightning",
+          "text": "A person hit by lightning holds no charge. It is safe to touch them. Start CPR at once if they don't breathe normally. Many survive. Move to shelter if the storm continues."
+        }
+      ],
+      "related": [
+        "cpr-adult",
+        "burns",
+        "thunderstorm",
+        "head-neck-injury"
+      ],
+      "sources": [
+        {
+          "name": "MedlinePlus: electrical injury",
+          "url": "https://medlineplus.gov/ency/article/000053.htm"
+        },
+        {
+          "name": "Manitoba Hydro: downed power lines",
+          "url": "https://hydro.mb.ca/safety/downed_power_lines"
+        },
+        {
+          "name": "US National Weather Service: lightning myths",
+          "url": "https://www.weather.gov/safety/lightning-myths"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "wounds-infection",
+      "title": "Clean a wound, spot infection",
+      "summary": "Press, rinse with lots of clean water, cover. Watch for spreading redness.",
+      "symbol": "cross.vial.fill",
+      "urgent": false,
+      "keywords": [
+        "cut",
+        "wound",
+        "graze",
+        "infected",
+        "infection",
+        "pus",
+        "red line",
+        "sepsis",
+        "blood poisoning",
+        "stitches",
+        "clean wound",
+        "tetanus",
+        "splinter",
+        "dirty cut",
+        "antiseptic",
+        "antibiotics"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Clean and cover",
+          "items": [
+            {
+              "text": "Wash your hands. Wear gloves if you have them."
+            },
+            {
+              "text": "Press with a clean cloth until the bleeding stops."
+            },
+            {
+              "text": "Rinse the wound with tap water, bottled water or boiled and cooled water for about 5 minutes.",
+              "detail": "Pour it or squeeze it from a clean bag with a small hole. It must be water that is safe to drink."
+            },
+            {
+              "text": "Pick out dirt with clean tweezers. Leave anything deep or large where it is and press beside it."
+            },
+            {
+              "text": "Wash the skin around it with soap and water, wiping away from the wound. Don't pour alcohol or peroxide into it."
+            },
+            {
+              "text": "Pat dry and cover it with a clean dressing."
+            },
+            {
+              "text": "Change the dressing when it gets wet or dirty, at least once a day."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Get medical care when you can",
+          "items": [
+            {
+              "text": "Longer than 5 cm (2 in), gaping or deep"
+            },
+            {
+              "text": "Bite, or very dirty"
+            },
+            {
+              "text": "On the face, hand or over a joint"
+            },
+            {
+              "text": "You can't feel or move what is below it"
+            },
+            {
+              "text": "Something is still inside"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Signs of infection",
+          "items": [
+            {
+              "text": "More pain, swelling, warmth or redness after the first day"
+            },
+            {
+              "text": "Pus or a bad smell"
+            },
+            {
+              "text": "Red streaks moving up the limb"
+            },
+            {
+              "text": "Swollen glands or a temperature of 38 °C (100.4 °F) or more"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Confused, very fast breathing, blotchy or gray skin, shivering or almost no urine means sepsis. It can kill within hours. Get to a hospital by any means."
+        },
+        {
+          "type": "text",
+          "title": "Tetanus",
+          "text": "Dirt, manure and bites can carry tetanus. If your last tetanus shot was more than 10 years ago, or you don't know, ask for one after a dirty wound. Get help at once for a stiff jaw or muscle spasms. They usually start 4 to 21 days after the injury."
+        },
+        {
+          "type": "text",
+          "title": "No care for days",
+          "text": "Don't glue or sew a dirty wound shut. It traps germs. Leave it open under a clean moist dressing and clean it daily. Mark the edge of any redness with a pen and write the time. If it grows past the line, you need antibiotics from a medical worker."
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "bites-stings",
+        "burns",
+        "first-aid-kit"
+      ],
+      "sources": [
+        {
+          "name": "NHS: cuts and grazes",
+          "url": "https://www.nhs.uk/conditions/cuts-and-grazes/"
+        },
+        {
+          "name": "NHS: tetanus",
+          "url": "https://www.nhs.uk/conditions/tetanus/"
+        },
+        {
+          "name": "NHS: sepsis",
+          "url": "https://www.nhs.uk/conditions/sepsis/"
+        },
+        {
+          "name": "Ohio State University: tourniquets and bleeding control",
+          "url": "https://health.osu.edu/health/general-health/tourniquet"
+        }
+      ]
+    },
+    {
+      "id": "snake-bite",
+      "title": "Snake bite",
+      "summary": "Keep still, take off rings, get to a hospital. Don't cut or suck.",
+      "symbol": "exclamationmark.octagon.fill",
+      "urgent": true,
+      "keywords": [
+        "snake",
+        "snakebite",
+        "venom",
+        "viper",
+        "rattlesnake",
+        "cobra",
+        "adder",
+        "bitten by snake",
+        "antivenom",
+        "poisonous snake",
+        "fang"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number for every snake bite, even if it looks small."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Move away from the snake. Don't try to catch or kill it. Remember its color and shape, or take a photo from far away."
+            },
+            {
+              "text": "Lie or sit down and keep still. Moving spreads the venom faster."
+            },
+            {
+              "text": "Take off rings, watch, shoes and tight clothes near the bite."
+            },
+            {
+              "text": "Keep the bitten arm or leg still with a splint or sling, in a comfortable position."
+            },
+            {
+              "text": "Write down the time. Mark the edge of the swelling and the time on the skin."
+            },
+            {
+              "text": "Get carried or driven to a hospital that has antivenom. Walk only if there is no other way."
+            },
+            {
+              "text": "Pain: paracetamol (acetaminophen). No aspirin or ibuprofen, because they can worsen bleeding."
+            },
+            {
+              "text": "They stop breathing normally: start CPR."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't cut, suck, ice, heat or shock the bite. Don't use a tourniquet."
+        },
+        {
+          "type": "text",
+          "title": "Australia and nearby: use a pressure bandage",
+          "text": "Snakes there mostly harm the nerves. Official advice is a firm elastic bandage over the bite, then along the whole limb from the fingers or toes up, as tight as for a sprained ankle. Splint it, stay still and don't wash the bite. Leave the bandage on until you are in a hospital."
+        },
+        {
+          "type": "text",
+          "title": "Everywhere else",
+          "text": "Don't bandage tightly, unless a local expert tells you to. Many vipers destroy tissue and a tight bandage can make that worse. You can gently wash the bite with soap and water and cover it with a clean dry cloth."
+        }
+      ],
+      "related": [
+        "bites-stings",
+        "wounds-infection",
+        "cpr-adult"
+      ],
+      "sources": [
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "NHS: snake bites",
+          "url": "https://www.nhs.uk/conditions/snake-bites/"
+        },
+        {
+          "name": "CDC NIOSH: venomous snakes",
+          "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+        },
+        {
+          "name": "healthdirect Australia: snake bites",
+          "url": "https://www.healthdirect.gov.au/snake-bites"
+        },
+        {
+          "name": "WHO: snakebite envenoming",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+        }
+      ]
+    },
+    {
+      "id": "bites-stings",
+      "title": "Animal bites and stings",
+      "summary": "Wash a bite with soap and water for 15 minutes. Think about rabies.",
+      "symbol": "pawprint.fill",
+      "urgent": false,
+      "keywords": [
+        "dog bite",
+        "cat bite",
+        "bat",
+        "monkey",
+        "rabies",
+        "rabid",
+        "animal bite",
+        "human bite",
+        "bee sting",
+        "wasp",
+        "spider",
+        "scorpion",
+        "rat bite",
+        "stung"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if a sting causes swelling of the face or trouble breathing, or if a bite bleeds heavily."
+        },
+        {
+          "type": "steps",
+          "title": "Animal or human bite",
+          "items": [
+            {
+              "text": "Get away from the animal."
+            },
+            {
+              "text": "Wash the bite with soap and running water for at least 15 minutes. This removes a lot of rabies virus."
+            },
+            {
+              "text": "If it bleeds a lot, press with a clean cloth. Then cover it."
+            },
+            {
+              "text": "Get to a clinic the same day.",
+              "detail": "Ask about rabies shots, antibiotics and a tetanus shot. Bites on the hands, feet, face or head need a doctor most."
+            },
+            {
+              "text": "Watch for infection."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Rabies is almost always fatal once symptoms start. The vaccine works if you get it soon after the bite. Go after any bite, scratch or lick on broken skin from a dog, bat or wild animal where rabies exists. Don't wait for signs."
+        },
+        {
+          "type": "steps",
+          "title": "Bee or wasp sting",
+          "items": [
+            {
+              "text": "Scrape the sting out sideways with a card or fingernail. Don't squeeze it."
+            },
+            {
+              "text": "Wash with soap and water."
+            },
+            {
+              "text": "Take off rings near the sting."
+            },
+            {
+              "text": "Cool it with ice in a cloth, 10 minutes on, 10 minutes off."
+            },
+            {
+              "text": "An antihistamine helps itching."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Go to a hospital for a spider or scorpion sting if",
+          "items": [
+            {
+              "text": "There are cramps, strong pain, sweating or trouble breathing"
+            },
+            {
+              "text": "The skin turns dark or forms an open sore"
+            },
+            {
+              "text": "The person is a small child"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "A bat bite can be too small to see. If you wake up with a bat in the room, ask about rabies shots."
+        }
+      ],
+      "related": [
+        "allergic-reaction",
+        "snake-bite",
+        "wounds-infection",
+        "pets"
+      ],
+      "sources": [
+        {
+          "name": "WHO: rabies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+        },
+        {
+          "name": "NHS: animal and human bites",
+          "url": "https://www.nhs.uk/conditions/animal-and-human-bites/"
+        },
+        {
+          "name": "MedlinePlus: insect bites and stings",
+          "url": "https://medlineplus.gov/ency/article/000033.htm"
+        }
+      ]
+    },
+    {
+      "id": "diarrhea-dehydration",
+      "title": "Diarrhea and dehydration",
+      "summary": "Drink rehydration solution in small sips, often. Keep eating.",
+      "symbol": "toilet.fill",
+      "urgent": false,
+      "keywords": [
+        "diarrhea",
+        "diarrhoea",
+        "diarhea",
+        "dehydrated",
+        "dehydration",
+        "vomiting",
+        "throwing up",
+        "ors",
+        "oral rehydration",
+        "stomach bug",
+        "cholera",
+        "food poisoning",
+        "dark urine",
+        "thirsty",
+        "salt sugar water"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get urgent medical care for blood in the stool, for a person too weak or sleepy to drink, or for no urine in 8 hours or more."
+        },
+        {
+          "type": "steps",
+          "title": "Do this",
+          "items": [
+            {
+              "text": "Start drinking at once. Use oral rehydration salts (ORS) if you have them. Mix the packet exactly as it says."
+            },
+            {
+              "text": "Take small sips all the time. After vomiting, wait 10 minutes and start again with a spoonful every few minutes."
+            },
+            {
+              "text": "Adults: drink one glass extra after every loose stool. Children: see the table below."
+            },
+            {
+              "text": "Keep eating normal food as soon as you can."
+            },
+            {
+              "text": "Keep breastfeeding. Make baby formula at normal strength, never thinner."
+            },
+            {
+              "text": "Wash your hands with soap after the toilet and before food. Keep the sick person away from cooking until 2 days after it stops."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "ORS you can make yourself",
+          "columns": [
+            "Amount",
+            "What"
+          ],
+          "rows": [
+            [
+              "1 liter (about 1 quart)",
+              "Clean, safe water"
+            ],
+            [
+              "6 level teaspoons (5 ml each)",
+              "Sugar"
+            ],
+            [
+              "½ level teaspoon (5 ml spoon)",
+              "Table salt"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Measure carefully with a level spoon. Too much salt is dangerous, above all for children. It should taste no saltier than tears. If it does, throw it away. Make fresh solution every 24 hours. Packets are better and safer. Use the homemade mix only when you have none."
+        },
+        {
+          "type": "table",
+          "title": "How much ORS after each loose stool",
+          "columns": [
+            "Age",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Under 2 years",
+              "50 to 100 ml (¼ to ½ cup)"
+            ],
+            [
+              "2 to 9 years",
+              "100 to 200 ml (½ to 1 cup)"
+            ],
+            [
+              "10 years and older",
+              "As much as they want"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Signs of dehydration",
+          "items": [
+            {
+              "text": "Thirsty, dry mouth, dizzy, tired"
+            },
+            {
+              "text": "Dark, strong-smelling urine, or very little"
+            },
+            {
+              "text": "Baby: no tears, few wet diapers, sunken eyes or soft spot"
+            },
+            {
+              "text": "Severe: very sleepy, cold hands, fast breathing, skin stays up when pinched"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't give anti-diarrhea medicine to children under 12, or to anyone with blood in the stool or a high fever."
+        },
+        {
+          "type": "list",
+          "title": "See a medical worker if",
+          "items": [
+            {
+              "text": "Diarrhea lasts over 7 days or vomiting over 2 days"
+            },
+            {
+              "text": "A baby, old person or pregnant person is getting weaker"
+            },
+            {
+              "text": "There is a lot of watery stool after dirty water. It can be cholera, which kills within hours without fluids."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "make-water-safe",
+        "waste-disease",
+        "heat-stroke",
+        "caring-for-sick"
+      ],
+      "sources": [
+        {
+          "name": "NHS: diarrhoea and vomiting",
+          "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/"
+        },
+        {
+          "name": "NHS: dehydration",
+          "url": "https://www.nhs.uk/conditions/dehydration/"
+        },
+        {
+          "name": "WHO: diarrhoeal disease",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "name": "American College of Emergency Physicians: ORS at home",
+          "url": "https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution"
+        },
+        {
+          "name": "Azim Premji Foundation: preparing ORS",
+          "url": "https://crecheprotocols.azimpremjifoundation.org/creche/623-preparation-of-ors"
+        }
+      ]
+    },
+    {
+      "id": "childbirth",
+      "title": "Birth without help",
+      "summary": "Let it happen, dry and warm the baby, don't pull on the cord.",
+      "symbol": "figure.child",
+      "urgent": true,
+      "keywords": [
+        "birth",
+        "giving birth",
+        "labor",
+        "labour",
+        "baby coming",
+        "pregnant",
+        "contractions",
+        "water broke",
+        "deliver baby",
+        "umbilical cord",
+        "placenta",
+        "childbirth",
+        "newborn"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number on speaker. They can talk you through it. Go to a hospital if there is still time."
+        },
+        {
+          "type": "list",
+          "title": "The baby is coming now if",
+          "items": [
+            {
+              "text": "There is a strong urge to push or to poop"
+            },
+            {
+              "text": "You can see the head"
+            },
+            {
+              "text": "Contractions come less than 2 minutes apart"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Get ready",
+          "items": [
+            {
+              "text": "Wash your hands well. Get towels, blankets and a clean surface. Make the room warm."
+            },
+            {
+              "text": "Let her choose a position close to the floor or bed: on her side, half sitting, or on hands and knees. Not standing and not on the toilet."
+            },
+            {
+              "text": "Put towels under her."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The birth",
+          "items": [
+            {
+              "text": "Let her push when she feels it. Ask her to pant or blow gently when the head shows, so it comes slowly."
+            },
+            {
+              "text": "Support the head with your open hands. Don't pull, twist or push it back."
+            },
+            {
+              "text": "Cord loose around the neck: slip it over the head. If it is tight, let the body come out through it. Don't cut it."
+            },
+            {
+              "text": "The shoulders and body follow with the next push. Hold on. The baby is slippery. Note the time."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The baby",
+          "items": [
+            {
+              "text": "Dry the baby at once, firmly, with a towel. Throw the wet towel away."
+            },
+            {
+              "text": "Lay the baby on the mother's bare chest, skin to skin. Cover both with dry blankets and the baby's head with a hat."
+            },
+            {
+              "text": "Not crying or breathing: rub the back firmly and wipe the mouth and nose."
+            },
+            {
+              "text": "Still not breathing after about a minute: give 5 small breaths over mouth and nose, then start baby CPR."
+            },
+            {
+              "text": "Leave the cord alone. Help the baby to the breast."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The placenta",
+          "items": [
+            {
+              "text": "It usually comes within 30 minutes to an hour, with a gush of blood and a cramp. Let her push it out. Never pull on the cord."
+            },
+            {
+              "text": "Put it in a bag or bowl, still joined to the baby, and keep it level with the baby. Show it to a medical worker."
+            },
+            {
+              "text": "Then rub her belly firmly below the navel until it feels hard like a ball. This slows the bleeding."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Some blood is normal, up to about 2 cups (500 ml). Danger: more than that, or blood that keeps pouring, soaks a thick pad within minutes, or makes her pale, dizzy or confused. Rub the belly hard, let the baby suckle, lay her flat with legs up, keep her warm and get to a hospital by any means."
+        },
+        {
+          "type": "text",
+          "title": "Cutting the cord",
+          "text": "You don't need to. It is safest to leave it for a medical worker. Only if help is many hours away: wait until it stops pulsing and turns white. Tie it tightly with boiled string 15 to 20 cm (6 to 8 in) from the baby and again 5 cm (2 in) further out. Cut between the ties with scissors boiled for several minutes."
+        },
+        {
+          "type": "warning",
+          "text": "Get to a hospital at any cost if an arm, foot, bottom or the cord comes out first, if the baby is stuck, if there are seizures, or if the placenta isn't out after an hour. Cord first: hands and knees, chest low, bottom high."
+        }
+      ],
+      "related": [
+        "cpr-child",
+        "severe-bleeding",
+        "shock",
+        "hypothermia"
+      ],
+      "sources": [
+        {
+          "name": "Ohio State University: when baby comes before the hospital",
+          "url": "https://health.osu.edu/health/womens-health/when-baby-is-coming-before-you-reach-the-hospital"
+        },
+        {
+          "name": "The Conversation: baby born before you get to hospital",
+          "url": "https://theconversation.com/what-to-do-when-the-baby-is-born-before-you-get-to-hospital-84281"
+        },
+        {
+          "name": "UT Southwestern: emergency delivery",
+          "url": "https://utswmed.org/medblog/go-into-labor-home/"
+        },
+        {
+          "name": "NHS: the stages of labour and birth",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/the-stages-of-labour-and-birth/"
+        },
+        {
+          "name": "NHS: signs that labour has begun",
+          "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: paediatric basic life support",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "toothache",
+      "title": "Toothache and broken teeth",
+      "summary": "Rinse with salt water, take a pain reliever, watch for swelling.",
+      "symbol": "mouth.fill",
+      "urgent": false,
+      "keywords": [
+        "toothache",
+        "tooth ache",
+        "dentist",
+        "tooth knocked out",
+        "broken tooth",
+        "abscess",
+        "swollen face",
+        "gum",
+        "lost filling",
+        "tooth pain",
+        "dental"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get emergency care if the face or neck swells, if you can't swallow, breathe or open your mouth, or if the eye is swollen."
+        },
+        {
+          "type": "steps",
+          "title": "Toothache",
+          "items": [
+            {
+              "text": "Take paracetamol (acetaminophen) or ibuprofen as the packet says.",
+              "detail": "Children under 16 must not have aspirin."
+            },
+            {
+              "text": "Rinse with half a teaspoon of salt in a glass of warm water. Spit it out. Not for small children."
+            },
+            {
+              "text": "Eat soft food on the other side. Avoid sweet, very hot and very cold things."
+            },
+            {
+              "text": "Keep brushing gently with a soft brush."
+            },
+            {
+              "text": "See a dentist if it lasts more than 2 days."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Adult tooth knocked out",
+          "items": [
+            {
+              "text": "Hold it by the white part. Never touch the root."
+            },
+            {
+              "text": "Dirty: rinse it for a few seconds in milk, saline or your own spit. Don't scrub."
+            },
+            {
+              "text": "Push it back into the hole at once, the right way round. Bite on a clean cloth to hold it."
+            },
+            {
+              "text": "Can't put it back: keep it in milk or in your cheek. Don't let it dry out."
+            },
+            {
+              "text": "Reach a dentist within an hour if you can."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never put a baby tooth back. It can damage the adult tooth underneath."
+        },
+        {
+          "type": "text",
+          "title": "Abscess",
+          "text": "Throbbing pain, a bad taste, swelling or fever means an infection. Pain relief and salt water don't cure it. It needs a dentist to drain it, sometimes with antibiotics. Don't cut or squeeze it. Keep looking for care because it can spread."
+        }
+      ],
+      "related": [
+        "wounds-infection",
+        "medicines-basics",
+        "first-aid-kit"
+      ],
+      "sources": [
+        {
+          "name": "NHS: toothache",
+          "url": "https://www.nhs.uk/symptoms/toothache/"
+        },
+        {
+          "name": "NHS: knocked-out tooth",
+          "url": "https://www.nhs.uk/conditions/knocked-out-tooth/"
+        },
+        {
+          "name": "NHS: dental abscess",
+          "url": "https://www.nhs.uk/conditions/dental-abscess/"
+        }
+      ]
+    },
+    {
+      "id": "eye-injury",
+      "title": "Eye injuries",
+      "summary": "Rinse chemicals for 20 minutes. Never pull anything out of the eyeball.",
+      "symbol": "eye.fill",
+      "urgent": false,
+      "keywords": [
+        "eye",
+        "something in eye",
+        "chemical in eye",
+        "bleach in eye",
+        "eye injury",
+        "scratched eye",
+        "can't see",
+        "red eye",
+        "tear gas",
+        "pepper spray",
+        "snow blindness",
+        "dust in eye"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Get emergency care for a chemical splash, a cut or stuck object, a hard blow, or any change in sight."
+        },
+        {
+          "type": "steps",
+          "title": "Chemical in the eye",
+          "items": [
+            {
+              "text": "Start rinsing now. Every second counts."
+            },
+            {
+              "text": "Hold the eye open under gently running clean water for at least 20 minutes. Tilt the head so it runs away from the other eye."
+            },
+            {
+              "text": "Take out contact lenses while you rinse."
+            },
+            {
+              "text": "Keep the packet and get medical care."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Dust or an eyelash",
+          "items": [
+            {
+              "text": "Don't rub. Wash your hands."
+            },
+            {
+              "text": "Blink. Pull the upper lid down over the lower one."
+            },
+            {
+              "text": "Rinse with clean water. It should feel better within a day."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Something stuck in the eyeball",
+          "items": [
+            {
+              "text": "Don't touch it and don't rinse."
+            },
+            {
+              "text": "Tape a clean paper cup over it without pressing. Cover the other eye loosely too, because both eyes move together."
+            },
+            {
+              "text": "Get to a hospital."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Go to a hospital if you see double, see less, see flashes, have blood in the eye, strong pain, or can't bear light."
+        },
+        {
+          "type": "tip",
+          "text": "Bright snow, water and welding can burn the eyes, and the pain starts hours later. Wear sunglasses, or cut narrow slits in cardboard. If it hurts: rest in the dark, leave out contact lenses and see a doctor."
+        }
+      ],
+      "related": [
+        "burns",
+        "chemical-release",
+        "volcano"
+      ],
+      "sources": [
+        {
+          "name": "NHS: eye injuries",
+          "url": "https://www.nhs.uk/conditions/eye-injuries/"
+        },
+        {
+          "name": "MedlinePlus: eye emergencies",
+          "url": "https://medlineplus.gov/ency/article/000054.htm"
+        },
+        {
+          "name": "Ready.gov: hazardous materials",
+          "url": "https://www.ready.gov/hazmat"
+        }
+      ]
+    },
+    {
+      "id": "low-blood-sugar",
+      "title": "Low blood sugar",
+      "summary": "Shaky, sweaty, confused with diabetes: give sugar now, repeat in 15 minutes.",
+      "symbol": "cube.fill",
+      "urgent": true,
+      "keywords": [
+        "diabetes",
+        "diabetic",
+        "hypo",
+        "hypoglycemia",
+        "hypoglycaemia",
+        "low sugar",
+        "insulin",
+        "shaky",
+        "sweating",
+        "glucose",
+        "sugar crash",
+        "diabetic coma"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Call your emergency number if they won't wake, can't swallow or are not better after two rounds of sugar."
+        },
+        {
+          "type": "list",
+          "title": "Signs",
+          "items": [
+            {
+              "text": "Shaky, sweaty, hungry, pale, heart racing"
+            },
+            {
+              "text": "Moody, confused, seems drunk"
+            },
+            {
+              "text": "Blood sugar below 4 mmol/L (70 mg/dL)"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Awake and able to swallow",
+          "items": [
+            {
+              "text": "Give 15 to 20 g of fast sugar.",
+              "detail": "5 glucose tablets, or a small glass (100 to 150 ml, about ½ cup) of juice or normal soda, or 4 big jelly sweets. Not diet drinks. Chocolate is too slow."
+            },
+            {
+              "text": "Wait 15 minutes. Test again if you can."
+            },
+            {
+              "text": "Still low or not better: repeat."
+            },
+            {
+              "text": "Better: eat a snack, like bread or a banana, or the next meal."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Won't wake up or can't swallow",
+          "items": [
+            {
+              "text": "Put nothing in the mouth. They can choke."
+            },
+            {
+              "text": "Turn them on their side."
+            },
+            {
+              "text": "Use a glucagon kit if they have one and you know how."
+            },
+            {
+              "text": "Call for help. Not breathing normally: start CPR."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Not sure if the sugar is high or low? Give sugar if they are awake. A little extra does no harm for a short time, but very low sugar can kill."
+        },
+        {
+          "type": "text",
+          "title": "Insulin without a fridge",
+          "text": "Most insulin stays usable for up to 28 days at 15 to 30 °C (59 to 86 °F). Keep it cool, dark and never frozen. Frozen insulin is ruined. If insulin that got hotter is all you have, use it and check your sugar often, because it may be weaker. Never stop insulin with type 1 diabetes."
+        }
+      ],
+      "related": [
+        "seizure",
+        "recovery-position",
+        "medicines-basics",
+        "older-disabled"
+      ],
+      "sources": [
+        {
+          "name": "NHS: low blood sugar",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        },
+        {
+          "name": "FDA: insulin storage in an emergency",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency"
+        }
+      ]
+    },
+    {
+      "id": "medicines-basics",
+      "title": "Pain, fever and medicines",
+      "summary": "Safe doses for pain and fever, and which medicines to keep at home.",
+      "symbol": "pills.fill",
+      "urgent": false,
+      "keywords": [
+        "paracetamol",
+        "acetaminophen",
+        "tylenol",
+        "ibuprofen",
+        "advil",
+        "aspirin",
+        "dose",
+        "dosage",
+        "fever",
+        "temperature",
+        "painkiller",
+        "medicine",
+        "medication",
+        "pills expired",
+        "headache"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Adult doses (16 and over)",
+          "columns": [
+            "Medicine",
+            "One dose",
+            "Most in 24 hours"
+          ],
+          "rows": [
+            [
+              "Paracetamol (acetaminophen) 500 mg",
+              "1 or 2 tablets, at least 4 hours apart",
+              "8 tablets (4 g)"
+            ],
+            [
+              "Ibuprofen 200 mg",
+              "1 or 2 tablets with food, at least 4 to 6 hours apart",
+              "6 tablets (1,200 mg)"
+            ]
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Check every packet. Many cold and flu medicines also contain paracetamol. Too much destroys the liver, and you may feel fine at first. Take less if you are light or have liver problems."
+        },
+        {
+          "type": "list",
+          "title": "Don't take ibuprofen if you",
+          "items": [
+            {
+              "text": "Are pregnant, or have had a stomach ulcer, or kidney or heart problems"
+            },
+            {
+              "text": "Get asthma or a rash from it"
+            },
+            {
+              "text": "Are badly dehydrated"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Fever in an adult",
+          "items": [
+            {
+              "text": "38 °C (100.4 °F) or more is a fever. Rest and drink plenty."
+            },
+            {
+              "text": "Take a pain reliever if you feel bad. You don't have to bring every fever down."
+            },
+            {
+              "text": "Get help if it lasts more than 3 days, or with a stiff neck, rash, confusion or trouble breathing."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Fever in a child",
+          "items": [
+            {
+              "text": "Give plenty to drink. Dress them normally. Don't sponge them with cold water."
+            },
+            {
+              "text": "Use children's medicine only, by the dose on the bottle for their age and weight."
+            },
+            {
+              "text": "No aspirin under 16. No paracetamol under 2 months. No ibuprofen under 3 months, under 5 kg (11 lb), or with chickenpox."
+            },
+            {
+              "text": "Get urgent care for a baby under 3 months with 38 °C (100.4 °F) or more, or 3 to 6 months with 39 °C (102.2 °F) or more."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Medicines after a flood, fire or power cut",
+          "items": [
+            {
+              "text": "Throw away pills that got wet or touched flood water."
+            },
+            {
+              "text": "Medicine for the fridge: after a day without power, replace it as soon as you can, unless the label says it is fine. Until then, don't stop a medicine you need to live."
+            },
+            {
+              "text": "Keep a list of your medicines, doses and allergies on paper."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "caring-for-sick",
+        "low-blood-sugar",
+        "poisoning",
+        "first-aid-kit"
+      ],
+      "sources": [
+        {
+          "name": "NHS: paracetamol for adults",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+        },
+        {
+          "name": "NHS: ibuprofen for adults",
+          "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+        },
+        {
+          "name": "NHS: high temperature in adults",
+          "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+        },
+        {
+          "name": "NHS: high temperature in children",
+          "url": "https://www.nhs.uk/symptoms/fever-in-children/"
+        },
+        {
+          "name": "FDA: safe drug use after a natural disaster",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        }
+      ]
+    },
+    {
+      "id": "first-aid-kit",
+      "title": "First aid kit",
+      "summary": "Build a kit you can find in the dark and know how to use.",
+      "symbol": "cross.case.fill",
+      "urgent": false,
+      "keywords": [
+        "first aid kit",
+        "medical kit",
+        "ifak",
+        "bandages",
+        "supplies",
+        "medicine cabinet",
+        "what to buy",
+        "gauze",
+        "trauma kit",
+        "med kit"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "For wounds",
+          "items": [
+            {
+              "text": "25 adhesive bandages (plasters), different sizes"
+            },
+            {
+              "text": "5 to 10 sterile gauze pads and 2 large pads for heavy bleeding"
+            },
+            {
+              "text": "2 roller bandages and 1 elastic bandage"
+            },
+            {
+              "text": "2 triangle bandages for slings"
+            },
+            {
+              "text": "Cloth tape"
+            },
+            {
+              "text": "1 tourniquet of a known brand, still in its wrap. Learn to use it"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Tools",
+          "items": [
+            {
+              "text": "Several pairs of gloves, not latex"
+            },
+            {
+              "text": "Scissors that cut clothes, tweezers, safety pins"
+            },
+            {
+              "text": "Digital thermometer"
+            },
+            {
+              "text": "CPR face shield"
+            },
+            {
+              "text": "Foil blanket and instant cold pack"
+            },
+            {
+              "text": "Notebook, pen and marker"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Medicines",
+          "items": [
+            {
+              "text": "Paracetamol (acetaminophen) and ibuprofen"
+            },
+            {
+              "text": "Aspirin 300 mg (US: 325 mg) for a heart attack"
+            },
+            {
+              "text": "Antihistamine for allergy"
+            },
+            {
+              "text": "Oral rehydration salts, at least 6 packets"
+            },
+            {
+              "text": "Anti-diarrhea medicine for adults"
+            },
+            {
+              "text": "Your own prescriptions, inhalers and adrenaline pens, with spares"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Keep it ready",
+          "items": [
+            {
+              "text": "Store it cool and dry, out of reach of children. Tell everyone where it is."
+            },
+            {
+              "text": "Check it every 6 months. Replace what is used or out of date."
+            },
+            {
+              "text": "Put a smaller kit in the car and in your go-bag."
+            },
+            {
+              "text": "Take a first aid course. Skills weigh nothing."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Ask your doctor or pharmacist how to keep a reserve of the medicines you can't miss."
+        }
+      ],
+      "related": [
+        "go-bag",
+        "medicines-basics",
+        "severe-bleeding",
+        "wounds-infection"
+      ],
+      "sources": [
+        {
+          "name": "American Red Cross: first aid kit contents",
+          "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/anatomy-of-a-first-aid-kit.html"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        },
+        {
+          "name": "Resuscitation Council UK 2025: first aid guidelines",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+        }
+      ]
+    }
+  ]
+}

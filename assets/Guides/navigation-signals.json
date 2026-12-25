@@ -1,0 +1,1150 @@
+{
+  "category": {
+    "id": "navigation-signals",
+    "title": "Navigation and signals",
+    "symbol": "map.fill"
+  },
+  "guides": [
+    {
+      "id": "find-north-sun",
+      "title": "Find north with the sun",
+      "summary": "Mark a stick's shadow twice, 15 minutes apart. The first mark is west.",
+      "symbol": "sun.max.fill",
+      "urgent": false,
+      "tool": "compass",
+      "keywords": [
+        "north",
+        "compass",
+        "direction",
+        "no compass",
+        "sun",
+        "shadow stick",
+        "watch",
+        "which way is north",
+        "south",
+        "east",
+        "west",
+        "orientation"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Shadow stick, works almost everywhere",
+          "items": [
+            {
+              "text": "Push a straight stick upright into flat ground. About 30 cm to 1 m (1 to 3 ft) is fine."
+            },
+            {
+              "text": "Put a stone at the tip of the shadow."
+            },
+            {
+              "text": "Wait at least 15 minutes. Longer is better."
+            },
+            {
+              "text": "Put a second stone at the new tip."
+            },
+            {
+              "text": "Draw a line between the stones. The first stone is west, the second is east."
+            },
+            {
+              "text": "Stand with the first stone at your left foot and the second at your right foot. You face north.",
+              "detail": "This is true in both hemispheres."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Watch with hands, northern hemisphere",
+          "items": [
+            {
+              "text": "Hold the watch flat. Point the hour hand at the sun."
+            },
+            {
+              "text": "Halfway between the hour hand and 12 is south. North is the other way."
+            },
+            {
+              "text": "Summer time: use 1 instead of 12."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Watch with hands, southern hemisphere",
+          "items": [
+            {
+              "text": "Point the 12 at the sun. In summer time, point the 1."
+            },
+            {
+              "text": "Halfway between the 12 and the hour hand is north."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Digital watch? Draw a clock face with the right time on paper."
+        },
+        {
+          "type": "warning",
+          "text": "The watch method is rough. It can be wrong by 30 degrees or more, and is no use near the equator. Don't walk into danger because of it."
+        },
+        {
+          "type": "list",
+          "title": "Quick checks",
+          "items": [
+            {
+              "text": "The sun rises roughly in the east and sets roughly in the west"
+            },
+            {
+              "text": "Around noon it stands south if you live north of the tropics, and north if you live south of them"
+            },
+            {
+              "text": "Moss on trees is not a compass"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "find-north-stars",
+        "reading-map",
+        "lost",
+        "distance-daylight"
+      ],
+      "sources": [
+        {
+          "name": "The Old Farmer's Almanac: find your way without a compass",
+          "url": "https://www.almanac.com/find-your-way-without-compass"
+        },
+        {
+          "name": "Trail Hiking Australia: navigate using the sun",
+          "url": "https://www.trailhiking.com.au/navigation/navigate-using-the-sun/"
+        }
+      ]
+    },
+    {
+      "id": "find-north-stars",
+      "title": "Find north or south with the stars",
+      "summary": "North: follow the Big Dipper to Polaris. South: use the Southern Cross.",
+      "symbol": "star.fill",
+      "urgent": false,
+      "tool": "sky",
+      "keywords": [
+        "stars",
+        "polaris",
+        "north star",
+        "big dipper",
+        "plough",
+        "southern cross",
+        "night navigation",
+        "direction at night",
+        "constellation",
+        "cassiopeia"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "North of the equator: the North Star",
+          "items": [
+            {
+              "text": "Find the Big Dipper (the Plough). It has seven bright stars in the shape of a saucepan."
+            },
+            {
+              "text": "Take the two stars at the front of the pan, away from the handle."
+            },
+            {
+              "text": "Follow the line through them, from the bottom of the pan out of the top. Go about 5 times their distance."
+            },
+            {
+              "text": "You reach a medium bright star that stands alone. That is Polaris, the North Star."
+            },
+            {
+              "text": "Go straight down from it to the horizon. That point is north."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "The Dipper is hidden",
+          "text": "Look for five bright stars in the shape of a W or M on the other side of Polaris. That is Cassiopeia. The middle of the W points roughly to Polaris."
+        },
+        {
+          "type": "steps",
+          "title": "South of the equator: the Southern Cross",
+          "items": [
+            {
+              "text": "Find four bright stars in the shape of a kite, with two bright stars, the Pointers, beside it.",
+              "detail": "A bigger, dimmer false cross has no Pointers next to it."
+            },
+            {
+              "text": "Follow the long side of the cross from top to foot. Go on about 4 and a half times its length."
+            },
+            {
+              "text": "That empty spot is the south pole of the sky. Go straight down to the horizon. That is south."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Any star, anywhere",
+          "items": [
+            {
+              "text": "Take a bright star high in the sky, well above halfway up. Line it up with the tip of a fixed stick or a roof edge. Wait 15 to 30 minutes."
+            },
+            {
+              "text": "It went up: you face roughly east. It went down: roughly west."
+            },
+            {
+              "text": "It moved right: you face roughly south. It moved left: roughly north. This is the same north and south of the equator. Don't use it in the far north or far south."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mark the direction on the ground with a stick and walk in daylight."
+        },
+        {
+          "type": "warning",
+          "text": "Don't walk at night in rough land. More people get hurt by falling than by waiting."
+        }
+      ],
+      "related": [
+        "find-north-sun",
+        "lost",
+        "reading-map"
+      ],
+      "sources": [
+        {
+          "name": "NASA: what is the North Star",
+          "url": "https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it/"
+        },
+        {
+          "name": "EarthSky: find south with the Southern Cross",
+          "url": "https://earthsky.org/favorite-star-patterns/how-to-use-southern-cross-to-find-south-celestial-pole/"
+        }
+      ]
+    },
+    {
+      "id": "reading-map",
+      "title": "Read a map and the land",
+      "summary": "Turn the map to match the land, find where you are, then follow edges.",
+      "symbol": "map.fill",
+      "urgent": false,
+      "keywords": [
+        "map",
+        "topographic",
+        "contour lines",
+        "scale",
+        "compass bearing",
+        "navigation",
+        "hiking map",
+        "how to read a map",
+        "where am i",
+        "handrail"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Find where you are",
+          "items": [
+            {
+              "text": "Turn the map until north on it points north. Now left on the map is left in front of you."
+            },
+            {
+              "text": "Find two or three big things you can see: peak, river bend, road, tower, church."
+            },
+            {
+              "text": "Match them with the map. You are where they fit together."
+            },
+            {
+              "text": "Check with small details: slope, bridge, path crossing."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Contour lines",
+          "items": [
+            {
+              "text": "Every line joins points of the same height"
+            },
+            {
+              "text": "Close together: steep. Very close: cliff. Far apart: flat"
+            },
+            {
+              "text": "Closed circles: hill top"
+            },
+            {
+              "text": "V shape pointing uphill: valley with a stream. V shape pointing downhill: ridge"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Map scale",
+          "columns": [
+            "Scale",
+            "1 cm on the map",
+            "1 inch on the map"
+          ],
+          "rows": [
+            [
+              "1:25,000",
+              "250 m",
+              "about 0.4 mile"
+            ],
+            [
+              "1:50,000",
+              "500 m",
+              "about 0.8 mile"
+            ],
+            [
+              "1:100,000",
+              "1 km",
+              "about 1.6 miles"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Usual colors",
+          "columns": [
+            "Color",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Blue",
+              "water"
+            ],
+            [
+              "Green",
+              "plants, forest"
+            ],
+            [
+              "Brown",
+              "contour lines"
+            ],
+            [
+              "Black",
+              "buildings, paths, names"
+            ],
+            [
+              "Red",
+              "main roads"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Walk by the map",
+          "items": [
+            {
+              "text": "Follow long lines: river, wall, power line, ridge, road."
+            },
+            {
+              "text": "Pick a point you will reach every 10 to 15 minutes and tick it off."
+            },
+            {
+              "text": "Choose a \"too far\" sign: if you reach the lake, you missed the turn."
+            },
+            {
+              "text": "Turn around when things stop matching, and go back to the last place you were sure of."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Download the offline map of your home, work and route now. GPS works without a phone network, but the map must already be on the phone."
+        }
+      ],
+      "related": [
+        "find-north-sun",
+        "lost",
+        "distance-daylight",
+        "river-crossing"
+      ],
+      "sources": [
+        {
+          "name": "USGS: topographic map symbols",
+          "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+        },
+        {
+          "name": "US National Park Service: ten essentials",
+          "url": "https://www.nps.gov/articles/10essentials.htm"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "title": "Lost outdoors",
+      "summary": "STOP. Stay where you are, get warm and visible, and signal.",
+      "symbol": "location.slash.fill",
+      "urgent": true,
+      "tool": "map-shelter",
+      "keywords": [
+        "lost",
+        "i am lost",
+        "lost in woods",
+        "forest",
+        "hiking",
+        "no signal",
+        "stranded",
+        "can't find way",
+        "missing",
+        "survival",
+        "stuck"
+      ],
+      "blocks": [
+        {
+          "type": "callFirst",
+          "text": "Try your emergency number now, even with no bars. Your phone can use other networks. In some countries, some newer phones can also text by satellite, outside under open sky. Send your location by text to someone too."
+        },
+        {
+          "type": "steps",
+          "title": "STOP",
+          "items": [
+            {
+              "text": "Stop. Sit down, drink a little, breathe slowly. You are safer the moment you stop walking."
+            },
+            {
+              "text": "Think. Where was I last sure of my place? How long ago? How much daylight is left?"
+            },
+            {
+              "text": "Observe. Look for landmarks, listen for roads and water. Check water, clothes, food, phone battery."
+            },
+            {
+              "text": "Plan. Decide to stay or go back. Then stick to it."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Stay if",
+          "items": [
+            {
+              "text": "Someone knows where you went, it is getting dark, the weather is bad, or anyone is hurt or tired."
+            },
+            {
+              "text": "Get out of the wind and put on every dry layer."
+            },
+            {
+              "text": "Choose a spot near an open place. Put out something bright."
+            },
+            {
+              "text": "Give three signals in a row, whistle or light. Wait a minute and repeat."
+            },
+            {
+              "text": "Collect wood and build a bed off the ground before dark."
+            },
+            {
+              "text": "Save the phone: Battery Saver, screen dark, keep it warm."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Go only if",
+          "items": [
+            {
+              "text": "You know the way back for sure, you have daylight, and you are fit."
+            },
+            {
+              "text": "Mark your start and your way with branches or stones."
+            },
+            {
+              "text": "Go back on your own tracks. Don't take shortcuts."
+            },
+            {
+              "text": "Not sure after 30 minutes: stop and stay."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't follow a stream down blindly. It can lead over cliffs and waterfalls. Don't walk at night."
+        },
+        {
+          "type": "list",
+          "title": "What matters first",
+          "items": [
+            {
+              "text": "Warmth and shelter: hours"
+            },
+            {
+              "text": "Water: about 3 days"
+            },
+            {
+              "text": "Food: weeks"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Before every trip tell someone where you go and when to raise the alarm."
+        }
+      ],
+      "related": [
+        "signalling-rescue",
+        "emergency-shelter",
+        "find-north-sun",
+        "finding-water",
+        "satellite-no-network"
+      ],
+      "sources": [
+        {
+          "name": "Texas Parks and Wildlife: when you are lost",
+          "url": "https://tpwd.texas.gov/education/hunter-education/online-course/preparation-and-survival/when-you-are-lost"
+        },
+        {
+          "name": "New York State DEC: lost in the woods",
+          "url": "https://extapps.dec.ny.gov/docs/legal_protection_pdf/lostinwoods.pdf"
+        },
+        {
+          "name": "US National Park Service: hike smart",
+          "url": "https://www.nps.gov/articles/hiking-safety.htm"
+        },
+        {
+          "name": "Google: Satellite SOS on Pixel phones",
+          "url": "https://support.google.com/pixelphone/answer/15254448"
+        }
+      ]
+    },
+    {
+      "id": "signalling-rescue",
+      "title": "Signal for rescue",
+      "summary": "Three of anything means help: whistle, light, fire. Be big and bright.",
+      "symbol": "light.beacon.max.fill",
+      "urgent": false,
+      "tool": "whistle",
+      "keywords": [
+        "sos",
+        "help signal",
+        "rescue",
+        "mirror",
+        "whistle",
+        "flare",
+        "helicopter",
+        "ground signal",
+        "signal fire",
+        "torch",
+        "flashlight",
+        "distress",
+        "smoke signal"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Sound and light",
+          "items": [
+            {
+              "text": "Blow a whistle or shout three times. Pause for a minute. Repeat. In the mountains of Europe, give six signals in one minute instead, wait a minute and repeat: three signals are the rescuers' answer there.",
+              "detail": "A whistle carries further than your voice and doesn't make you hoarse."
+            },
+            {
+              "text": "At night, flash a light three times, or send SOS: 3 short, 3 long, 3 short. In the mountains of Europe, flash six times in one minute instead."
+            },
+            {
+              "text": "Hear or see an answer? Keep signalling until they reach you."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Mirror",
+          "items": [
+            {
+              "text": "Use a mirror, phone screen, CD or shiny metal."
+            },
+            {
+              "text": "Hold it next to your eye. Stretch out the other arm and hold two fingers in a V around the target."
+            },
+            {
+              "text": "Tilt the mirror until the bright spot falls on your fingers. Now it hits the target."
+            },
+            {
+              "text": "Move it slowly to make it flash. Do it at the horizon even if you see nobody."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Signals for aircraft",
+          "items": [
+            {
+              "text": "Use an open flat place. Make big letters, at least 3 m (10 ft) long, of cloth, stones, branches or tracks in snow."
+            },
+            {
+              "text": "They must stand out: dark on light ground, light on dark."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ground signs",
+          "columns": [
+            "Sign",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "V",
+              "We need help"
+            ],
+            [
+              "X",
+              "We need medical help"
+            ],
+            [
+              "N",
+              "No"
+            ],
+            [
+              "Y",
+              "Yes"
+            ],
+            [
+              "Arrow",
+              "We are going this way"
+            ],
+            [
+              "SOS or HELP",
+              "Everyone understands this"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "When a helicopter comes",
+          "items": [
+            {
+              "text": "Raise both arms in a Y shape: yes, pick us up. One arm up and one down: no."
+            },
+            {
+              "text": "Stay where you are. Tie down or hold loose things."
+            },
+            {
+              "text": "Crouch and protect your eyes. Go to it only when the crew waves you in, from the front, never from behind."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Signal fire",
+          "items": [
+            {
+              "text": "Make three fires in a triangle or a line, about 30 m (100 ft) apart. One is fine if you are weak."
+            },
+            {
+              "text": "Day: green leaves make white smoke. Night: dry wood makes a bright flame."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Clear the ground well around a signal fire. A wildfire can kill you before help comes."
+        }
+      ],
+      "related": [
+        "morse-code",
+        "lost",
+        "start-fire",
+        "satellite-no-network"
+      ],
+      "sources": [
+        {
+          "name": "FAA: search and rescue, ground signals",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html"
+        },
+        {
+          "name": "Texas Parks and Wildlife: when you are lost",
+          "url": "https://tpwd.texas.gov/education/hunter-education/online-course/preparation-and-survival/when-you-are-lost"
+        },
+        {
+          "name": "Smokey Bear: campfire safety",
+          "url": "https://smokeybear.com/campfire-safety"
+        }
+      ]
+    },
+    {
+      "id": "morse-code",
+      "title": "Morse code",
+      "summary": "Send any message by light, sound or taps. SOS is ... --- ...",
+      "symbol": "dot.radiowaves.left.and.right",
+      "urgent": false,
+      "tool": "morse",
+      "keywords": [
+        "morse",
+        "sos",
+        "dots dashes",
+        "code",
+        "flashlight signal",
+        "tapping",
+        "telegraph",
+        "alphabet"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Timing",
+          "columns": [
+            "Part",
+            "Length"
+          ],
+          "rows": [
+            [
+              "Dot",
+              "1 beat"
+            ],
+            [
+              "Dash",
+              "3 beats"
+            ],
+            [
+              "Gap inside a letter",
+              "1 beat"
+            ],
+            [
+              "Gap between letters",
+              "3 beats"
+            ],
+            [
+              "Gap between words",
+              "7 beats"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Letters",
+          "columns": [
+            "Letter",
+            "Code",
+            "Letter",
+            "Code"
+          ],
+          "rows": [
+            [
+              "A",
+              ".-",
+              "N",
+              "-."
+            ],
+            [
+              "B",
+              "-...",
+              "O",
+              "---"
+            ],
+            [
+              "C",
+              "-.-.",
+              "P",
+              ".--."
+            ],
+            [
+              "D",
+              "-..",
+              "Q",
+              "--.-"
+            ],
+            [
+              "E",
+              ".",
+              "R",
+              ".-."
+            ],
+            [
+              "F",
+              "..-.",
+              "S",
+              "..."
+            ],
+            [
+              "G",
+              "--.",
+              "T",
+              "-"
+            ],
+            [
+              "H",
+              "....",
+              "U",
+              "..-"
+            ],
+            [
+              "I",
+              "..",
+              "V",
+              "...-"
+            ],
+            [
+              "J",
+              ".---",
+              "W",
+              ".--"
+            ],
+            [
+              "K",
+              "-.-",
+              "X",
+              "-..-"
+            ],
+            [
+              "L",
+              ".-..",
+              "Y",
+              "-.--"
+            ],
+            [
+              "M",
+              "--",
+              "Z",
+              "--.."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Numbers",
+          "columns": [
+            "Number",
+            "Code",
+            "Number",
+            "Code"
+          ],
+          "rows": [
+            [
+              "1",
+              ".----",
+              "6",
+              "-...."
+            ],
+            [
+              "2",
+              "..---",
+              "7",
+              "--..."
+            ],
+            [
+              "3",
+              "...--",
+              "8",
+              "---.."
+            ],
+            [
+              "4",
+              "....-",
+              "9",
+              "----."
+            ],
+            [
+              "5",
+              ".....",
+              "0",
+              "-----"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Send SOS",
+          "items": [
+            {
+              "text": "Send it as one sign without letter gaps: ...---..."
+            },
+            {
+              "text": "Wait about 5 seconds and repeat. Go on for some minutes, then rest and listen."
+            },
+            {
+              "text": "Use what you have: torch, mirror, whistle, car horn, or hits on a pipe."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Only remember one thing: 3 short, 3 long, 3 short."
+        }
+      ],
+      "related": [
+        "signalling-rescue",
+        "talking-no-network",
+        "earthquake"
+      ],
+      "sources": [
+        {
+          "name": "ITU-R M.1677-1: International Morse code",
+          "url": "https://www.johndcook.com/ITU_Morse_Code.pdf"
+        }
+      ]
+    },
+    {
+      "id": "river-crossing",
+      "title": "Cross a river",
+      "summary": "If in doubt, stay out. Wait, or find a bridge. Never cross fast deep water.",
+      "symbol": "water.waves",
+      "urgent": false,
+      "keywords": [
+        "river",
+        "stream",
+        "ford",
+        "crossing",
+        "flooded river",
+        "creek",
+        "wade",
+        "current",
+        "swept away",
+        "bridge out"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Don't cross if",
+          "items": [
+            {
+              "text": "The water is faster than you can walk. Throw in a stick and walk next to it"
+            },
+            {
+              "text": "It is deeper than your knees and moves fast"
+            },
+            {
+              "text": "It is brown, roars, carries branches, or you hear stones rolling"
+            },
+            {
+              "text": "There is a waterfall, rapid or fallen tree below"
+            },
+            {
+              "text": "You are alone, cold, tired or it is getting dark"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mountain rivers often drop overnight when rain stops or when snow stops melting. Waiting for morning can be the whole answer."
+        },
+        {
+          "type": "steps",
+          "title": "Choose the place",
+          "items": [
+            {
+              "text": "Look for a wide, straight part where the river splits into several shallow arms. Narrow means deep and fast."
+            },
+            {
+              "text": "Check that you can get out on the other side."
+            },
+            {
+              "text": "Plan where you would swim out if you fall."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Cross",
+          "items": [
+            {
+              "text": "Keep your shoes on. Take off long loose trousers. Put phone and warm clothes in a closed plastic bag."
+            },
+            {
+              "text": "Open the hip and chest belt of your pack, so you can throw it off."
+            },
+            {
+              "text": "Alone: use a strong stick on the upstream side. Always keep two points on the ground."
+            },
+            {
+              "text": "Group: hold on to each other's packs or link arms. The strongest person stands upstream. Move together."
+            },
+            {
+              "text": "Face a little upstream. Shuffle sideways and slightly downstream. Don't cross your legs."
+            },
+            {
+              "text": "Look at the far bank, not at the water."
+            },
+            {
+              "text": "Turn back early if it gets deeper than you expected."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you fall in",
+          "items": [
+            {
+              "text": "Drop the pack if it pulls you under. Hold on to it if it floats."
+            },
+            {
+              "text": "Lie on your back with your feet downstream and up."
+            },
+            {
+              "text": "Don't stand up in fast water deeper than your knees. A foot can get stuck."
+            },
+            {
+              "text": "Swim at an angle to the bank where the water is slow."
+            },
+            {
+              "text": "Get dry and warm at once."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never tie yourself to a rope to cross. If you fall, the rope holds you under water."
+        }
+      ],
+      "related": [
+        "drowning",
+        "flood",
+        "hypothermia",
+        "lost"
+      ],
+      "sources": [
+        {
+          "name": "US National Park Service: stream crossing safety",
+          "url": "https://www.nps.gov/kaww/stream-crossing-safety.htm"
+        },
+        {
+          "name": "US National Park Service: river and stream safety",
+          "url": "https://www.nps.gov/articles/river-and-stream-safety.htm"
+        },
+        {
+          "name": "US National Park Service: river crossing",
+          "url": "https://www.nps.gov/locations/alaska/river-crossing.htm"
+        },
+        {
+          "name": "New Zealand DOC: river crossing safety",
+          "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/river-crossing-safety/"
+        }
+      ]
+    },
+    {
+      "id": "distance-daylight",
+      "title": "Judge distance and daylight",
+      "summary": "Four fingers between sun and horizon is about 1 hour of light left.",
+      "symbol": "ruler.fill",
+      "urgent": false,
+      "tool": "sun",
+      "keywords": [
+        "how far",
+        "distance",
+        "thumb",
+        "daylight left",
+        "sunset",
+        "how long until dark",
+        "estimate",
+        "pace count",
+        "walking speed",
+        "how long to walk"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "How much daylight is left",
+          "items": [
+            {
+              "text": "Stretch out your arm toward the sun. Don't stare at the sun."
+            },
+            {
+              "text": "Bend your wrist so the palm faces you and the fingers lie flat, one above the other."
+            },
+            {
+              "text": "Count the fingers that fit between the sun and the horizon. Each is about 15 minutes. A hand is about 1 hour."
+            },
+            {
+              "text": "Stop and make camp when you have 2 hours left."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Near the equator it gets dark faster. Far north or south twilight lasts longer. In a valley the sun goes behind the hills early."
+        },
+        {
+          "type": "steps",
+          "title": "How far is it: your thumb",
+          "items": [
+            {
+              "text": "Stretch out your arm, thumb up. Close one eye and line up the thumb with the object."
+            },
+            {
+              "text": "Switch eyes. The thumb seems to jump sideways."
+            },
+            {
+              "text": "Guess how far it jumped at the object. Compare it with something of known size. A car is about 4.5 m (15 ft) long."
+            },
+            {
+              "text": "Multiply by 10. That is the distance to the object."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Count your steps",
+          "items": [
+            {
+              "text": "Measure 100 m (330 ft) once and count every second step."
+            },
+            {
+              "text": "Most adults need 60 to 70 double steps. Know your number and count on the way."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Walking time",
+          "columns": [
+            "Ground",
+            "Per hour"
+          ],
+          "rows": [
+            [
+              "Flat good path",
+              "4 to 5 km (2.5 to 3 miles)"
+            ],
+            [
+              "Rough ground or heavy pack",
+              "2 to 3 km (1 to 2 miles)"
+            ],
+            [
+              "Deep snow or thick bush",
+              "1 km (0.6 mile) or less"
+            ],
+            [
+              "Going up",
+              "add 1 hour for each 600 m (2,000 ft) of climb"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How far is the storm",
+          "items": [
+            {
+              "text": "Count the seconds between lightning and thunder. 3 seconds is about 1 km. 5 seconds is about 1 mile."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Thunder you can hear is close enough to hit you. Go inside."
+        }
+      ],
+      "related": [
+        "reading-map",
+        "lost",
+        "thunderstorm",
+        "evacuate"
+      ],
+      "sources": [
+        {
+          "name": "The Old Farmer's Almanac: distance with your thumb",
+          "url": "https://www.almanac.com/how-estimate-distance-your-thumb"
+        },
+        {
+          "name": "US National Park Service: measure daylight with your hand",
+          "url": "https://www.nps.gov/articles/000/lewis-and-clark-used-a-sextant-you-can-use-your-hands.htm"
+        },
+        {
+          "name": "US National Weather Service: thunder",
+          "url": "https://www.weather.gov/safety/lightning-science-thunder"
+        }
+      ]
+    }
+  ]
+}

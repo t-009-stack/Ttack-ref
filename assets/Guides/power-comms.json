@@ -1,0 +1,964 @@
+{
+  "category": {
+    "id": "power-comms",
+    "title": "Power and communication",
+    "symbol": "bolt.fill"
+  },
+  "guides": [
+    {
+      "id": "phone-battery-days",
+      "title": "Make your phone last for days",
+      "summary": "Battery Saver, dark screen, airplane mode, check in at fixed times.",
+      "symbol": "battery.25percent",
+      "urgent": false,
+      "keywords": [
+        "battery",
+        "phone dying",
+        "save battery",
+        "low battery",
+        "battery saver",
+        "charge",
+        "percent",
+        "make battery last",
+        "no charger",
+        "airplane mode"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Do this now",
+          "items": [
+            {
+              "text": "Turn on Battery Saver in Settings, Battery, or in Quick Settings."
+            },
+            {
+              "text": "Turn the screen brightness all the way down. Turn on Dark Mode."
+            },
+            {
+              "text": "No signal? Turn on airplane mode. A phone that keeps searching for a network drains fast. GPS and this app still work."
+            },
+            {
+              "text": "Turn off Wi-Fi and Bluetooth if you don't use them."
+            },
+            {
+              "text": "Close games, video and navigation. Set the screen to turn off after 30 seconds."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Check in at fixed times",
+          "items": [
+            {
+              "text": "Turn airplane mode off for 5 minutes, for example at 8 am, 12, 6 pm."
+            },
+            {
+              "text": "Send and receive texts, look at the news, then switch it on again."
+            },
+            {
+              "text": "Turn the phone off at night if nobody needs to reach you. Tell your family your times."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Keep the battery healthy",
+          "items": [
+            {
+              "text": "Use it between 0 and 35 °C (32 and 95 °F). Carry it close to your body in the cold. Keep it out of the sun and hot cars."
+            },
+            {
+              "text": "A cold phone can switch off with charge left. Warm it slowly in an inside pocket and try again."
+            },
+            {
+              "text": "Charge it whenever you have power, not just when it is empty."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "One phone for the family",
+          "items": [
+            {
+              "text": "Keep the others switched off as reserves."
+            },
+            {
+              "text": "Write key phone numbers on paper."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Keep at least 20% for an emergency call. The torch, camera and screen use the most, so use a real torch."
+        }
+      ],
+      "related": [
+        "charge-without-grid",
+        "talking-no-network",
+        "satellite-no-network",
+        "light-no-electricity"
+      ],
+      "sources": [
+        {
+          "name": "Google: Battery Saver",
+          "url": "https://support.google.com/pixelphone/answer/6187458"
+        },
+        {
+          "name": "Google: Pixel safety guide",
+          "url": "https://support.google.com/product-documentation/answer/13662136"
+        }
+      ]
+    },
+    {
+      "id": "charge-without-grid",
+      "title": "Charge without the grid",
+      "summary": "Power bank first, then the car outdoors, then a solar panel in full sun.",
+      "symbol": "battery.100percent.bolt",
+      "urgent": false,
+      "keywords": [
+        "charging",
+        "power bank",
+        "solar panel",
+        "car charger",
+        "usb",
+        "charge phone no electricity",
+        "hand crank",
+        "laptop",
+        "battery pack",
+        "solar charger"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "What gives how much",
+          "columns": [
+            "Source",
+            "About"
+          ],
+          "rows": [
+            [
+              "Power bank 10,000 mAh",
+              "2 full phone charges"
+            ],
+            [
+              "Power bank 20,000 mAh",
+              "4 full phone charges"
+            ],
+            [
+              "Laptop battery",
+              "2 to 4 phone charges through its USB port"
+            ],
+            [
+              "Folding solar panel 20 W, full sun",
+              "1 phone charge in 1.5 to 3 hours"
+            ],
+            [
+              "Hand crank",
+              "a few minutes of talking for minutes of cranking"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Power bank",
+          "items": [
+            {
+              "text": "Keep one full. Top it up every 3 months."
+            },
+            {
+              "text": "Charge the phone while it is off or in airplane mode."
+            },
+            {
+              "text": "Unplug at about 80%. The last part is slow and wastes energy."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Car",
+          "items": [
+            {
+              "text": "Take the car outside. Never run it in a garage, not even with the door open."
+            },
+            {
+              "text": "Clear snow and leaves from the exhaust pipe."
+            },
+            {
+              "text": "Use a 12 volt USB charger. With the engine off, charge only 1 or 2 phones so the car still starts."
+            },
+            {
+              "text": "Running the engine: about 30 minutes gives a good charge. Combine it with a trip or heating."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Solar panel",
+          "items": [
+            {
+              "text": "Point it straight at the sun and move it every hour. No shade, not even a small one. Not behind glass."
+            },
+            {
+              "text": "Charge a power bank by day and the phone from it at night."
+            },
+            {
+              "text": "Keep phone and power bank in the shade under the panel. Heat ruins them."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Swollen, hot, leaking or hissing battery: stop using it, take it outside away from things that burn, and don't pierce it. Don't charge wet devices or home-made packs."
+        },
+        {
+          "type": "warning",
+          "text": "Never plug a generator, battery or car into a wall socket of the house. It can kill people who repair the lines, and start a fire."
+        },
+        {
+          "type": "tip",
+          "text": "The numbers are our own estimates from normal battery sizes and losses."
+        }
+      ],
+      "related": [
+        "phone-battery-days",
+        "generator-safety",
+        "light-no-electricity",
+        "power-outage"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        },
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "Google: Pixel safety guide",
+          "url": "https://support.google.com/product-documentation/answer/13662136"
+        },
+        {
+          "name": "FAA: lithium batteries",
+          "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+        }
+      ]
+    },
+    {
+      "id": "generator-safety",
+      "title": "Use a generator safely",
+      "summary": "Outdoors only, 6 m (20 ft) from windows, dry, and cool before refuelling.",
+      "symbol": "fuelpump.fill",
+      "urgent": false,
+      "keywords": [
+        "generator",
+        "petrol",
+        "gasoline",
+        "diesel",
+        "backfeed",
+        "extension cord",
+        "inverter",
+        "fuel storage",
+        "power",
+        "genset"
+      ],
+      "blocks": [
+        {
+          "type": "warning",
+          "text": "A generator makes as much carbon monoxide as many cars. Never run it indoors, in a garage, cellar, shed, tent or on a balcony. An open door or fan doesn't make it safe."
+        },
+        {
+          "type": "steps",
+          "title": "Set it up",
+          "items": [
+            {
+              "text": "Put it outdoors, at least 6 m (20 ft) from every door, window and vent. Point the exhaust away from all houses."
+            },
+            {
+              "text": "Put battery CO alarms on every floor and near beds."
+            },
+            {
+              "text": "Keep it dry. Use an open roof that lets air through. Dry your hands before you touch it."
+            },
+            {
+              "text": "Plug devices straight into it, with a thick outdoor cable with ground pin and no cuts."
+            },
+            {
+              "text": "Start it with nothing plugged in. Then add one device at a time."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Never plug it into a wall socket. Power flows back into the street and can kill neighbors and workers. To power the house you need a transfer switch installed by an electrician."
+        },
+        {
+          "type": "steps",
+          "title": "Fuel",
+          "items": [
+            {
+              "text": "Turn it off and let it cool for at least 15 minutes before you refuel. Fuel on a hot engine catches fire."
+            },
+            {
+              "text": "Store fuel in approved cans, outside the house, away from heaters and children."
+            },
+            {
+              "text": "Label the cans and use the oldest first."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Save fuel",
+          "items": [
+            {
+              "text": "Run it a few hours, two or three times a day: fridge, freezer, charging, pumps."
+            },
+            {
+              "text": "A fridge that gets 2 to 3 hours morning and evening, and stays closed, keeps most food cold. Check with a thermometer: 4 °C (40 °F) or below."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Typical power need. The label on the device tells you",
+          "items": [
+            {
+              "text": "Phone 10 to 20 W, laptop 50 to 100 W, LED lamp 10 W"
+            },
+            {
+              "text": "Fridge 100 to 200 W running, but several times more for a second when it starts"
+            },
+            {
+              "text": "Kettle, heater, hair dryer 1,000 to 3,000 W. Too much for small generators"
+            }
+          ]
+        }
+      ],
+      "related": [
+        "carbon-monoxide",
+        "charge-without-grid",
+        "fridge-power-cut",
+        "power-outage"
+      ],
+      "sources": [
+        {
+          "name": "CDC: carbon monoxide basics",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        },
+        {
+          "name": "US EPA: power outages and indoor air",
+          "url": "https://www.epa.gov/emergencies-iaq/power-outages-and-indoor-air-quality-iaq"
+        },
+        {
+          "name": "Ready.gov: winter weather",
+          "url": "https://www.ready.gov/winter-weather"
+        }
+      ]
+    },
+    {
+      "id": "radio-basics",
+      "title": "Radio basics",
+      "summary": "Get a battery FM radio for news and a pair of walkie-talkies for family.",
+      "symbol": "radio.fill",
+      "urgent": false,
+      "keywords": [
+        "radio",
+        "walkie talkie",
+        "ham",
+        "cb",
+        "frs",
+        "gmrs",
+        "pmr446",
+        "shortwave",
+        "fm",
+        "am",
+        "noaa",
+        "emergency frequency",
+        "channel",
+        "uv-5r",
+        "baofeng"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Get news",
+          "items": [
+            {
+              "text": "Use a battery or wind-up radio. A car radio works too."
+            },
+            {
+              "text": "Scan FM first. FM reaches about 50 to 100 km (30 to 60 miles)."
+            },
+            {
+              "text": "Try AM (medium wave) after dark. It then reaches hundreds of kilometers."
+            },
+            {
+              "text": "Try shortwave for other countries. It works best around sunset and at night, with a long wire outside."
+            },
+            {
+              "text": "Write down stations and times. Listen for a few minutes on the hour, then switch off."
+            },
+            {
+              "text": "US and Canada: a weather radio has the official channels between 162.400 and 162.550 MHz."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Two-way radios without an exam",
+          "columns": [
+            "Type",
+            "Where",
+            "Real range"
+          ],
+          "rows": [
+            [
+              "FRS",
+              "US, Canada and some others",
+              "0.5 to 2 km (0.3 to 1.5 miles)"
+            ],
+            [
+              "PMR446",
+              "Europe",
+              "0.5 to 3 km (0.3 to 2 miles)"
+            ],
+            [
+              "CB",
+              "most countries, rules differ",
+              "5 to 15 km (3 to 10 miles)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Range",
+          "text": "Packets promise far more. Houses, hills and trees cut it down. Go up high and stand in the open. Height helps more than power."
+        },
+        {
+          "type": "steps",
+          "title": "Talk on a walkie-talkie",
+          "items": [
+            {
+              "text": "Agree on a channel, a second channel and fixed times before you split up."
+            },
+            {
+              "text": "Press the button, wait one second, then speak slowly across the microphone. Let go to listen."
+            },
+            {
+              "text": "Say who you call, then who you are: \"Anna, this is Ben. Over.\""
+            },
+            {
+              "text": "Keep it short: who, where, what you need."
+            },
+            {
+              "text": "In an emergency say \"Emergency\" three times, your place, what happened and how many are hurt."
+            },
+            {
+              "text": "Everyone can listen. Don't say where you store food or that you are alone."
+            },
+            {
+              "text": "Channel 9 on CB is for emergencies and travel help in the US."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Ham radio",
+          "text": "Amateur radio can reach across a country or the world without any network. You need an exam and a license to transmit. Anyone may listen. US rules let you use any means to call for help when a life is in immediate danger and nothing else works. Many countries have similar rules. Look for a local club: they help in disasters."
+        },
+        {
+          "type": "tip",
+          "text": "Buy radios approved in your country: others can be illegal there. Best are ones that take normal AA batteries. Practice with your family from home to school before you need it."
+        }
+      ],
+      "related": [
+        "talking-no-network",
+        "internet-outage",
+        "solar-storm",
+        "family-plan"
+      ],
+      "sources": [
+        {
+          "name": "US FCC rules part 95: personal radio services",
+          "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95"
+        },
+        {
+          "name": "US FCC rules part 97: amateur radio",
+          "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97"
+        },
+        {
+          "name": "Swiss OFCOM: PMR446",
+          "url": "https://www.bakom.admin.ch/en/pmr446_en"
+        },
+        {
+          "name": "ARRL: what is ham radio",
+          "url": "https://www.arrl.org/what-is-ham-radio"
+        },
+        {
+          "name": "NOAA Weather Radio",
+          "url": "https://www.weather.gov/nwr/"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        }
+      ]
+    },
+    {
+      "id": "talking-no-network",
+      "title": "Reach people when networks fail",
+      "summary": "Send a text, not a call. Keep it short and resend it later.",
+      "symbol": "antenna.radiowaves.left.and.right",
+      "urgent": false,
+      "keywords": [
+        "no signal",
+        "network down",
+        "cell tower",
+        "sms",
+        "text",
+        "call",
+        "contact family",
+        "no service",
+        "message",
+        "mesh",
+        "reach family",
+        "phone lines busy"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Try in this order",
+          "items": [
+            {
+              "text": "Send an SMS. It needs little network and waits until there is a gap. Calls block lines that others need."
+            },
+            {
+              "text": "Try chat apps over any Wi-Fi: neighbor, library, hotel, shelter."
+            },
+            {
+              "text": "Turn on Wi-Fi calling: search for it in Settings. If it isn't there, your carrier doesn't offer it. Once it is on, normal calls work over Wi-Fi."
+            },
+            {
+              "text": "Go up high or to a window, or walk a few hundred meters. Switch airplane mode on and off to find a new tower."
+            },
+            {
+              "text": "Try a landline or a neighbor's phone from another provider."
+            },
+            {
+              "text": "Go at night. Networks are less busy."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Write a good text",
+          "items": [
+            {
+              "text": "Who, where, how you are, what you do next, when you write again."
+            },
+            {
+              "text": "Example: \"Anna + kids OK. At school on Hill St. Stay tonight. Next text 8 am.\""
+            },
+            {
+              "text": "Ask one person far away to pass on news to all others. Long distance often works when local lines don't."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "No network at all",
+          "items": [
+            {
+              "text": "Go to the meeting place you agreed on."
+            },
+            {
+              "text": "Leave a paper note at home, inside the door: date, time, where you went, who is with you."
+            },
+            {
+              "text": "Use walkie-talkies, a whistle, light signals or a messenger."
+            },
+            {
+              "text": "Ask at shelters and Red Cross or Red Crescent points. They keep lists of missing people."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Emergency calls can use any network your phone can find, even when your own has no signal. Always try."
+        }
+      ],
+      "related": [
+        "satellite-no-network",
+        "radio-basics",
+        "family-plan",
+        "phone-battery-days",
+        "morse-code"
+      ],
+      "sources": [
+        {
+          "name": "Google: calls over Wi-Fi",
+          "url": "https://support.google.com/phoneapp/answer/2811843"
+        },
+        {
+          "name": "Ready.gov: make a plan",
+          "url": "https://www.ready.gov/plan"
+        },
+        {
+          "name": "UK Government: emergency alerts",
+          "url": "https://www.gov.uk/alerts"
+        }
+      ]
+    },
+    {
+      "id": "satellite-no-network",
+      "title": "Emergency text by satellite",
+      "summary": "Pixel 9 or later and some other phones: go outside, open sky, call, then text by satellite.",
+      "symbol": "iphone.radiowaves.left.and.right",
+      "urgent": false,
+      "keywords": [
+        "satellite",
+        "sos",
+        "pixel",
+        "satellite sos",
+        "no signal",
+        "off grid",
+        "text by satellite",
+        "garmin",
+        "plb",
+        "beacon",
+        "sat phone"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "title": "What you need",
+          "text": "A phone and a country with the service. Google offers Satellite SOS on Pixel 9 and later, except the Pixel 9a. On other phones it depends on the maker and the carrier. You must be outside and see a lot of sky. Trees, hills and walls block it."
+        },
+        {
+          "type": "steps",
+          "title": "On a Pixel",
+          "items": [
+            {
+              "text": "Call your emergency number first. The phone tries every network."
+            },
+            {
+              "text": "No network? Tap Satellite SOS on the call screen, then Use Satellite SOS and Start."
+            },
+            {
+              "text": "Answer the questions. Choose what fits best."
+            },
+            {
+              "text": "Hold the phone as the screen shows, until it is connected."
+            },
+            {
+              "text": "Keep pointing it. A message can take a minute or more, longer under trees."
+            },
+            {
+              "text": "Stay where you are after sending. Answer when they write back."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Other phones",
+          "items": [
+            {
+              "text": "Look in Settings under Safety and emergency, or search Settings for “satellite”."
+            },
+            {
+              "text": "Ask your carrier if your phone and plan include emergency texts by satellite."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Prepare today",
+          "items": [
+            {
+              "text": "Try the demo on a Pixel: Settings, Safety & emergency, Satellite SOS."
+            },
+            {
+              "text": "Keep Google Messages as your default messages app. Satellite SOS on a Pixel needs it."
+            },
+            {
+              "text": "Add your medical information and emergency contacts under Safety & emergency."
+            },
+            {
+              "text": "Check on Google's support page if your country is included."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The service can cost money after a free period. Check the terms before a long trip."
+        },
+        {
+          "type": "text",
+          "title": "Other tools",
+          "text": "A personal locator beacon or satellite messenger works in more countries and has its own battery. It is worth it if you often go far from roads."
+        },
+        {
+          "type": "warning",
+          "text": "Don't test it with a real emergency text. Use the demo."
+        }
+      ],
+      "related": [
+        "signalling-rescue",
+        "lost",
+        "talking-no-network",
+        "phone-battery-days"
+      ],
+      "sources": [
+        {
+          "name": "Google: Satellite SOS on Pixel phones",
+          "url": "https://support.google.com/pixelphone/answer/15254448"
+        }
+      ]
+    },
+    {
+      "id": "light-no-electricity",
+      "title": "Light without electricity",
+      "summary": "Headlamps and LED torches first. Candles only when someone is watching.",
+      "symbol": "flashlight.on.fill",
+      "urgent": false,
+      "tool": "torch",
+      "keywords": [
+        "light",
+        "candles",
+        "torch",
+        "flashlight",
+        "lamp",
+        "dark",
+        "no light",
+        "lantern",
+        "headlamp",
+        "oil lamp",
+        "candle fire"
+      ],
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Make light last",
+          "items": [
+            {
+              "text": "Give everyone their own small LED torch. A headlamp keeps both hands free."
+            },
+            {
+              "text": "Put the torch against a white ceiling, or stand it under a clear bottle of water. It lights the whole room."
+            },
+            {
+              "text": "Use the lowest level. Many run 10 times longer."
+            },
+            {
+              "text": "Put solar garden lights in the sun by day and in the hall and bathroom at night."
+            },
+            {
+              "text": "Live by daylight. Cook, wash and repair before dark."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Batteries",
+          "items": [
+            {
+              "text": "Buy lamps and radios that use the same size."
+            },
+            {
+              "text": "Store batteries dry, cool and separate from metal."
+            },
+            {
+              "text": "Take them out of things you don't use. They leak."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If you must use candles",
+          "items": [
+            {
+              "text": "Put them in a wide heavy holder or a glass with sand, on a flat hard surface."
+            },
+            {
+              "text": "Keep them 30 cm (12 in) from anything that burns. Curtains are the classic mistake."
+            },
+            {
+              "text": "Stay in the room. Put them out before you sleep or leave."
+            },
+            {
+              "text": "Keep them away from children and pets, and never in a bedroom."
+            },
+            {
+              "text": "Have water or an extinguisher near."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Don't burn cooking oil lamps, fuel or home-made burners indoors. No candles if you smell gas, or near oxygen equipment."
+        },
+        {
+          "type": "tip",
+          "text": "Put a torch at each bed, next to your shoes. Put a strip of light tape on it so you find it."
+        }
+      ],
+      "related": [
+        "power-outage",
+        "building-fire",
+        "charge-without-grid",
+        "phone-battery-days"
+      ],
+      "sources": [
+        {
+          "name": "US Fire Administration: candle safety",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/"
+        },
+        {
+          "name": "UK Government: prepare for emergencies",
+          "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+        },
+        {
+          "name": "Ready.gov: home fires",
+          "url": "https://www.ready.gov/home-fires"
+        },
+        {
+          "name": "Ready.gov: power outages",
+          "url": "https://www.ready.gov/power-outages"
+        }
+      ]
+    },
+    {
+      "id": "save-documents",
+      "title": "Save papers and data",
+      "summary": "Scan it, keep two copies in two places, and one on paper in the go-bag.",
+      "symbol": "doc.fill",
+      "urgent": false,
+      "keywords": [
+        "documents",
+        "passport",
+        "backup",
+        "photos",
+        "insurance",
+        "papers",
+        "usb stick",
+        "data",
+        "cloud",
+        "copies",
+        "birth certificate",
+        "bank"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "What to save",
+          "items": [
+            {
+              "text": "Passport, identity card, birth and marriage papers"
+            },
+            {
+              "text": "Insurance, home, car and bank papers"
+            },
+            {
+              "text": "Medical list: illnesses, medicines with doses, allergies, blood group, doctor"
+            },
+            {
+              "text": "Vaccination records, also of pets"
+            },
+            {
+              "text": "Phone numbers and addresses of family, doctor, school, bank"
+            },
+            {
+              "text": "Photos of each room and of valuable things, for insurance"
+            },
+            {
+              "text": "A recent photo of each person and pet"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Make copies",
+          "items": [
+            {
+              "text": "Scan with your phone: tap the camera button in the Google Drive app."
+            },
+            {
+              "text": "Save them on the phone so they open without internet."
+            },
+            {
+              "text": "Copy them to a USB stick or drive protected by a password. Store it away from home, for example with family."
+            },
+            {
+              "text": "Keep a second copy in a cloud you trust."
+            },
+            {
+              "text": "Print the most important ones. Put them in a waterproof bag in the go-bag."
+            },
+            {
+              "text": "Update every year and after every big change."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Save data",
+          "items": [
+            {
+              "text": "Rule 3-2-1: three copies, on two kinds of storage, one in another place."
+            },
+            {
+              "text": "Unplug the backup drive when you are done, so a surge or virus can't reach it."
+            },
+            {
+              "text": "Write your main passwords on paper and lock it away. Not in the go-bag."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Papers or photos got wet",
+          "items": [
+            {
+              "text": "Rinse off dirt gently with clean cold water."
+            },
+            {
+              "text": "Lay them flat on clean cloth or paper in moving air, not in the sun."
+            },
+            {
+              "text": "Too many at once: put them in bags in the freezer and dry them later."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "text": "Papers show who you are. Hide the copies well, and don't send them to anyone who contacts you first."
+        }
+      ],
+      "related": [
+        "go-bag",
+        "internet-outage",
+        "rumors-scams",
+        "family-plan"
+      ],
+      "sources": [
+        {
+          "name": "Ready.gov: financial preparedness",
+          "url": "https://www.ready.gov/financial-preparedness"
+        },
+        {
+          "name": "Ready.gov: build a kit",
+          "url": "https://www.ready.gov/kit"
+        },
+        {
+          "name": "UK NCSC: phishing and scams",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams"
+        }
+      ]
+    }
+  ]
+}
